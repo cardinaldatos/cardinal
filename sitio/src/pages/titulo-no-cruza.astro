@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import Base from "../layouts/Base.astro";
 import TituloNoCruza from "../components/TituloNoCruza.jsx";
+import Relacionado from "../components/Relacionado.astro";
 
 // data/ vive en la raíz del repo, un nivel por encima de sitio/. Esto se
 // lee en el servidor durante `astro build` (código de Node en el
@@ -21,9 +22,11 @@ const redondeada = extraUE ? Math.round(extraUE.v2024) : null;
 
 <Base
   titulo="El título no cruza"
+  tituloSeo="Sobrecualificación de migrantes en Europa (Eurostat): el título no cruza"
   descripcion={`${redondeada} de cada 100 migrantes de fuera de la UE con título universitario trabajan por debajo de su formación. Datos de Eurostat, ${datos.anios[datos.anios.length - 1]}.`}
 >
   <TituloNoCruza client:load datos={datos} />
+  <Relacionado slug="titulo-no-cruza" fondo="claro" />
 </Base>
 
 <style is:global>

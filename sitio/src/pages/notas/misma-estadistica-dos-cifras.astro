@@ -23,7 +23,7 @@ const nota = NOTAS.find((n) => n.slug === "misma-estadistica-dos-cifras");
 const pieza = PIEZAS.find((p) => p.slug === nota.pieza);
 ---
 
-<Base titulo={nota.titulo} descripcion={nota.resumen}>
+<Base titulo={nota.titulo} tituloSeo="Tasa de sobrecualificación de Eurostat: la misma estadística, dos cifras distintas" descripcion={nota.resumen}>
   <div class="pieza" data-fondo="oscuro">
     <div class="marco">
       <p class="cejilla">Cardinal Datos · Nota</p>

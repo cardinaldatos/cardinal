@@ -6,8 +6,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "verificar": "node ../auditoria/auditar.mjs && astro build",
-    "verificar:estricto": "node ../auditoria/auditar.mjs --estricto && astro build"
+    "verificar": "node ../auditoria/auditar.mjs --estricto && astro build"
   },
   "dependencies": {
     "astro": "^7.4.7",

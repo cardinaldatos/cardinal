@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import Base from "../layouts/Base.astro";
 import DesplazamientoVenezolano from "../components/DesplazamientoVenezolano.jsx";
+import Relacionado from "../components/Relacionado.astro";
 
 // data/ vive en la raíz del repo, un nivel por encima de sitio/. Esto se
 // lee en el servidor durante `astro build` (código de Node en el
@@ -39,9 +40,11 @@ const vecesOVez = cambiosDeNombre === 1 ? "vez" : "veces";
 
 <Base
   titulo="Cuando cambia la etiqueta, cambia el pasado"
+  tituloSeo="Desplazamiento venezolano según ACNUR: cuando cambia la etiqueta, cambia el pasado"
   descripcion={`ACNUR cuenta a ${fueraDeRefugio} de cada 100 personas venezolanas desplazadas bajo categorías que no son la de refugiada. La categoría mayoritaria cambió de nombre ${cambiosEnLetra} ${vecesOVez} y la serie se rehízo hasta ${datos.anio_inicio}. Datos de ACNUR, ${datos.anio}.`}
 >
   <DesplazamientoVenezolano client:load datos={datos} />
+  <Relacionado slug="desplazamiento-venezolano" fondo="claro" />
 </Base>
 
 <style is:global>

@@ -129,15 +129,19 @@
 // copiar y pegar, y el archivo llega al repositorio roto sin que se note
 // hasta que falla la compilación.
 
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import "../styles/sistema.css";
 import { PIEZAS } from "../datos/piezas.js";
 import { NOTAS } from "../datos/notas.js";
 
 const {
   titulo,
+  tituloSeo = null,
   descripcion = "Estadísticas públicas sobre migración y diáspora, en español.",
 } = Astro.props;
 
+const sitioRaiz = String(Astro.site).replace(/\/$/, "");
 const canonica = new URL(Astro.url.pathname, Astro.site).href;
 
 // El sitio se compila con trailingSlash: "always", así que la ruta de una
@@ -146,22 +150,146 @@ const canonica = new URL(Astro.url.pathname, Astro.site).href;
 // artículo— pero conviene saber por qué está escrita así.
 // Las piezas viven en la raíz (/<slug>/) y las notas bajo /notas/. Las dos
 // son artículos con fecha de publicación; el resto del sitio —portada,
-// método, licencia, correcciones— es "website". Si esta búsqueda no
-// encontrara nada, la consecuencia sería suave (la página se anunciaría
-// como sitio y no como artículo), pero conviene saber por qué está escrita
-// contra los dos registros y no solo contra uno.
-const publicado =
-  PIEZAS.find((p) => Astro.url.pathname === `/${p.slug}/`) ??
-  NOTAS.find((n) => Astro.url.pathname === `/notas/${n.slug}/`);
+// método, licencia, correcciones— es "website".
+const piezaActual = PIEZAS.find((p) => Astro.url.pathname === `/${p.slug}/`) ?? null;
+const notaActual = NOTAS.find((n) => Astro.url.pathname === `/notas/${n.slug}/`) ?? null;
+const publicado = piezaActual ?? notaActual;
 
 const tipoOg = publicado ? "article" : "website";
 const tituloOg = titulo ?? "Cardinal Datos";
+const tituloNavegador = tituloSeo
+  ? `${tituloSeo} — Cardinal Datos`
+  : titulo
+    ? `${titulo} — Cardinal Datos`
+    : "Cardinal Datos — Estadísticas de migración y diáspora en español";
 
 // Los rastreadores de Open Graph exigen URL absoluta: una ruta relativa
 // como "/og.png" la ignoran en silencio y la tarjeta sale sin imagen. Se
 // construye desde Astro.site, igual que la canónica, así que el dominio
 // sigue sin escribirse en este archivo.
 const imagenOg = new URL("/og.png", Astro.site).href;
+
+// Datos estructurados (schema.org / JSON-LD). Se calculan desde los mismos
+// registros del proyecto (piezas.js, notas.js, data/fuentes.json y metodo.md)
+// para que no exista ninguna metadato repetido a mano.
+const CARPETA_DATOS = path.join(process.cwd(), "..", "data");
+const LICENCIA_CC = "https://creativecommons.org/licenses/by/4.0/";
+const RAW_DATA_BASE = "https://raw.githubusercontent.com/cardinaldatos/cardinal/main/data";
+
+const organizacionLd = {
+  "@type": "Organization",
+  "@id": `${sitioRaiz}/#organizacion`,
+  name: "Cardinal Datos",
+  url: `${sitioRaiz}/`,
+  logo: {
+    "@type": "ImageObject",
+    url: imagenOg,
+  },
+  sameAs: [
+    "https://www.instagram.com/cardinaldatos",
+    "https://github.com/cardinaldatos/cardinal",
+  ],
+};
+
+const autoraLd = {
+  "@type": "Person",
+  name: "Mafer Córdova",
+};
+
+const grafoLd = [organizacionLd];
+
+if (piezaActual) {
+  let fechaModificacion = piezaActual.publicado;
+  let enlaceFuente = null;
+
+  if (piezaActual.metodo) {
+    try {
+      const md = await readFile(path.join(CARPETA_DATOS, piezaActual.metodo, "metodo.md"), "utf-8");
+      const m = md.match(/\*\*Fecha de extracción:\*\*\s*(\d{4}-\d{2}-\d{2})/);
+      if (m && m[1] > fechaModificacion) fechaModificacion = m[1];
+    } catch {
+      // Si no hay metodo.md, se conserva la fecha de publicación.
+    }
+  }
+
+  try {
+    const registro = JSON.parse(await readFile(path.join(CARPETA_DATOS, "fuentes.json"), "utf-8"));
+    const fuenteObj = (registro.fuentes ?? []).find((f) => f.nombre === piezaActual.fuente);
+    enlaceFuente = fuenteObj?.enlace ?? null;
+  } catch {
+    enlaceFuente = null;
+  }
+
+  grafoLd.push({
+    "@type": "Article",
+    headline: piezaActual.titulo,
+    ...(tituloSeo ? { alternativeHeadline: tituloSeo } : {}),
+    description: descripcion,
+    url: canonica,
+    mainEntityOfPage: canonica,
+    image: imagenOg,
+    inLanguage: "es",
+    datePublished: piezaActual.publicado,
+    dateModified: fechaModificacion,
+    author: autoraLd,
+    publisher: { "@id": `${sitioRaiz}/#organizacion` },
+    license: LICENCIA_CC,
+    isAccessibleForFree: true,
+  });
+
+  if (piezaActual.metodo) {
+    grafoLd.push({
+      "@type": "Dataset",
+      name: `${piezaActual.titulo} (${piezaActual.fuente}, ${piezaActual.anio})`,
+      description: descripcion,
+      url: canonica,
+      inLanguage: "es",
+      license: LICENCIA_CC,
+      isAccessibleForFree: true,
+      creator: { "@id": `${sitioRaiz}/#organizacion` },
+      ...(enlaceFuente ? { isBasedOn: enlaceFuente } : {}),
+      distribution: [
+        {
+          "@type": "DataDownload",
+          encodingFormat: "application/json",
+          contentUrl: `${RAW_DATA_BASE}/${piezaActual.metodo}/limpio.json`,
+        },
+      ],
+    });
+  }
+} else if (notaActual) {
+  grafoLd.push({
+    "@type": "Article",
+    headline: notaActual.titulo,
+    ...(tituloSeo ? { alternativeHeadline: tituloSeo } : {}),
+    description: descripcion,
+    url: canonica,
+    mainEntityOfPage: canonica,
+    image: imagenOg,
+    inLanguage: "es",
+    datePublished: notaActual.publicado,
+    author: autoraLd,
+    publisher: { "@id": `${sitioRaiz}/#organizacion` },
+    license: LICENCIA_CC,
+    isAccessibleForFree: true,
+  });
+} else {
+  grafoLd.push({
+    "@type": "WebSite",
+    "@id": `${sitioRaiz}/#sitio`,
+    name: "Cardinal Datos",
+    url: `${sitioRaiz}/`,
+    inLanguage: "es",
+    description:
+      "Recogemos estadísticas públicas sobre migración y diáspora que existen, pero casi nadie puede leer. Las volvemos comprensibles, en español.",
+    publisher: { "@id": `${sitioRaiz}/#organizacion` },
+  });
+}
+
+const jsonLdSeguro = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": grafoLd,
+}).replace(/</g, "\\u003c");
 ---
 
 <!doctype html>
@@ -169,7 +297,7 @@ const imagenOg = new URL("/og.png", Astro.site).href;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{titulo ? `${titulo} — Cardinal Datos` : "Cardinal Datos"}</title>
+    <title>{tituloNavegador}</title>
     <meta name="description" content={descripcion} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonica} />
@@ -192,9 +320,12 @@ const imagenOg = new URL("/og.png", Astro.site).href;
     <meta name="twitter:image" content={imagenOg} />
 
     <link rel="alternate" type="application/rss+xml" title="Cardinal Datos" href="/rss.xml" />
+    <link rel="sitemap" href="/sitemap.xml" />
 
     <link rel="preload" href="/archivo-v25-latin-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/ibm-plex-sans-v23-latin-regular.woff2" as="font" type="font/woff2" crossorigin />
+
+    <script type="application/ld+json" set:html={jsonLdSeguro} />
   </head>
 
   <body>

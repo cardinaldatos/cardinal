@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import Base from "../layouts/Base.astro";
 import RemesasCostoLatam from "../components/RemesasCostoLatam.jsx";
+import Relacionado from "../components/Relacionado.astro";
 
 // data/ vive en la raíz del repo, un nivel por encima de sitio/. Esto se
 // lee en el servidor durante `astro build` (código de Node en el
@@ -25,7 +26,9 @@ const monto = datos.monto_referencia_usd;
 
 <Base
   titulo="Cuánto se queda en el camino"
+  tituloSeo="Costo de enviar remesas a América Latina: cuánto se queda en el camino"
   descripcion={`Lo que cuesta enviar ${monto} dólares a ${conDato} países de América Latina, y los ${sinDato} que no aparecen en la estadística. Banco Mundial, ${anioSerie}.`}
 >
   <RemesasCostoLatam client:load datos={datos} />
+  <Relacionado slug="remesas-costo-latam" fondo="oscuro" />
 </Base>

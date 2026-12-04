@@ -34,13 +34,10 @@ jobs:
 
       # Sin `npm install`: auditar.mjs no tiene dependencias, solo módulos
       # que vienen con Node. Nada que instalar y nada que actualizar.
-      #
-      # Cuando se vuelva a ejecutar el workflow «Construir remesas» para
-      # regenerar data/remesas-costo-latam/limpio.json con el campo `motivo`,
-      # los últimos tres avisos desaparecen y esta línea puede pasar a:
-      #   node auditoria/auditar.mjs --estricto
+      # Modo estricto activado: cualquier cifra a mano o campo faltante
+      # tumba la ejecución antes de mezclar.
       - name: Auditar
-        run: node auditoria/auditar.mjs
+        run: node auditoria/auditar.mjs --estricto
 
   # Comprueba que el sitio compila antes de mezclar un PR (incluidos los de
   # Dependabot). No despliega ni toca el repositorio: solo valida que Astro

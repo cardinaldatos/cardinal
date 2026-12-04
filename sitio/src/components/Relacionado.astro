@@ -1,0 +1,156 @@
+---
+import { piezasPorFecha } from "../datos/piezas.js";
+import { notasPorFecha } from "../datos/notas.js";
+
+/* ==========================================================================
+   Enlazado interno automático al pie de cada pieza
+
+   Lee piezas.js y notas.js en tiempo de compilación:
+   - Si existe alguna nota derivada de esta pieza (n.pieza === slug), la
+     muestra en primer lugar.
+   - Debajo enlaza al resto de piezas publicadas para que el lector (y los
+     buscadores) puedan recorrer el catálogo sin volver a la portada.
+
+   Hereda data-fondo de la pieza («claro» u «oscuro») para integrarse sin
+   corte visual antes del pie oscuro del sitio.
+   ========================================================================== */
+
+const { slug, fondo = "oscuro" } = Astro.props;
+
+const notasRelacionadas = notasPorFecha().filter((n) => n.pieza === slug);
+const otrasPiezas = piezasPorFecha().filter((p) => p.slug !== slug);
+---
+
+<section class="pieza relacionado" data-fondo={fondo} aria-label="Lecturas relacionadas">
+  <div class="marco">
+    {
+      notasRelacionadas.length > 0 && (
+        <div class="rel-bloque">
+          <h2>
+            {notasRelacionadas.length === 1
+              ? "Nota sobre este indicador"
+              : "Notas sobre este indicador"}
+          </h2>
+          {notasRelacionadas.map((n) => (
+            <article class="rel-entrada">
+              <p class="cejilla rel-origen">Nota</p>
+              <h3>
+                <a href={`/notas/${n.slug}/`}>{n.titulo}</a>
+              </h3>
+              <p class="rel-resumen">{n.resumen}</p>
+            </article>
+          ))}
+        </div>
+      )
+    }
+
+    {
+      otrasPiezas.length > 0 && (
+        <div class="rel-bloque">
+          <h2>Otras piezas</h2>
+          {otrasPiezas.map((p) => (
+            <article class="rel-entrada">
+              <p class="cejilla rel-origen">
+                {p.fuente} · {p.anio}
+              </p>
+              <h3>
+                <a href={`/${p.slug}/`}>{p.titulo}</a>
+              </h3>
+              <p class="rel-resumen">{p.resumen}</p>
+            </article>
+          ))}
+        </div>
+      )
+    }
+
+    <p class="rel-nav">
+      <a href="/metodo/">Método y fuentes</a>
+      <a href="/notas/">Notas</a>
+      <a href="/">Todas las piezas</a>
+    </p>
+  </div>
+</section>
+
+<style>
+  .relacionado {
+    min-height: auto;
+    padding-top: 0;
+    padding-bottom: 56px;
+  }
+
+  .rel-bloque {
+    border-top: 1px solid var(--linea);
+    padding-top: 28px;
+    margin-top: 28px;
+  }
+
+  .rel-bloque:first-child {
+    margin-top: 0;
+  }
+
+  .rel-bloque h2 {
+    font-family: var(--fuente-titular);
+    font-weight: 700;
+    font-size: 17px;
+    margin: 0 0 14px;
+    letter-spacing: -0.015em;
+  }
+
+  .rel-entrada {
+    border-top: 1px solid var(--linea);
+    padding: 14px 0 4px;
+  }
+
+  .rel-origen {
+    margin-bottom: 6px;
+  }
+
+  .rel-entrada h3 {
+    font-family: var(--fuente-titular);
+    font-weight: 700;
+    font-size: 15.5px;
+    margin: 0 0 6px;
+    letter-spacing: -0.01em;
+  }
+
+  .rel-entrada h3 a {
+    color: inherit;
+    text-decoration-color: var(--pizarra);
+    text-underline-offset: 4px;
+  }
+
+  .rel-entrada h3 a:hover {
+    text-decoration-color: var(--rojo);
+  }
+
+  .rel-resumen {
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--texto-2);
+    margin: 0 0 8px;
+    max-width: 50ch;
+  }
+
+  .rel-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    align-items: baseline;
+    font-family: var(--fuente-cifra);
+    font-size: 12px;
+    margin: 22px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--linea);
+  }
+
+  .rel-nav a {
+    color: var(--texto-2);
+    text-decoration-color: var(--pizarra);
+    text-underline-offset: 4px;
+  }
+
+  .rel-nav a:hover {
+    color: var(--rojo);
+    text-decoration-color: var(--rojo);
+  }
+</style>
