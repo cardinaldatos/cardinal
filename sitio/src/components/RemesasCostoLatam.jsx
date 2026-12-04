@@ -31,7 +31,10 @@ export default function RemesasCostoLatam({ datos }) {
   const monto = datos.monto_referencia_usd;
   const llega = monto - pais.sobre_200_usd;
   const maxCosto = paises[0].costo_pct;
-  const sinDato = datos.sin_dato.map((p) => p.pais);
+  const sinDato = datos.sin_dato;
+  const sinIndicador = sinDato.filter((p) => p.motivo === "sin_indicador").map((p) => p.pais);
+  const valorNulo = sinDato.filter((p) => p.motivo === "valor_nulo").map((p) => p.pais);
+  const tieneMotivos = sinIndicador.length > 0 || valorNulo.length > 0;
 
   // El año de la serie, no el del país que esté seleccionado. Se toma del
   // nivel superior de limpio.json; si algún día no estuviera, cae al del
@@ -135,7 +138,28 @@ export default function RemesasCostoLatam({ datos }) {
           <div className="bloque">
             <h2>{sinDato.length} países no están aquí</h2>
             <p className="detalle">
-              {sinDato.join(", ")} no tienen valor en esta serie para {anioSerie}.
+              {tieneMotivos ? (
+                <>
+                  {sinIndicador.length > 0 && (
+                    <>
+                      Sin serie publicada para este indicador:{" "}
+                      {sinIndicador.join(", ")} — la consulta al Banco Mundial
+                      no devuelve ningún registro.{" "}
+                    </>
+                  )}
+                  {valorNulo.length > 0 && (
+                    <>
+                      Con serie publicada pero sin valor para {anioSerie}:{" "}
+                      {valorNulo.join(", ")}.{" "}
+                    </>
+                  )}
+                </>
+              ) : (
+                <>
+                  {sinDato.map((p) => p.pais).join(", ")} no tienen valor en
+                  esta serie para {anioSerie}.{" "}
+                </>
+              )}
               No es que enviarles cueste cero. La serie del Banco Mundial se
               construye a partir de los proveedores que rastrea Remittance
               Prices Worldwide, y un país queda fuera cuando no hay suficientes

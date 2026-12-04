@@ -116,7 +116,7 @@ function plantillaPresentacion() {
   </p>
 
   <p class="pie">
-    Proyecto colectivo · método siempre declarado<br />
+    Proyecto independiente · método siempre declarado<br />
     cardinaldatos.org
   </p>
 </body>

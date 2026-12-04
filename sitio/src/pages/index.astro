@@ -1,14 +1,17 @@
 ---
 import Base from "../layouts/Base.astro";
 import { piezasPorFecha } from "../datos/piezas.js";
+import { notasPorFecha } from "../datos/notas.js";
 
 // La lista de piezas no vive aquí: está en src/datos/piezas.js, el mismo
 // archivo que leen el feed RSS y la página de método. Añadir una pieza
-// allí la hace aparecer en las tres a la vez.
+// allí la hace aparecer en las tres a la vez. Lo mismo ocurre con las
+// notas en src/datos/notas.js.
 //
 // El pie institucional tampoco vive aquí: es fijo para todo el sitio y
 // está en layouts/Base.astro, junto a la cabecera.
 const PIEZAS = piezasPorFecha();
+const NOTAS = notasPorFecha();
 ---
 
 <Base titulo={null}>
@@ -46,6 +49,33 @@ const PIEZAS = piezasPorFecha();
           ))
         }
       </div>
+
+      {
+        NOTAS.length > 0 && (
+          <div class="bloque">
+            <h2>Notas</h2>
+            <p class="intro">
+              Lo que se aprende haciendo las piezas: cómo se define un indicador,
+              por qué una cifra oficial cambia después de salir y qué decisiones
+              hay detrás de una consulta.
+            </p>
+
+            {NOTAS.map((n) => (
+              <article class="entrada">
+                <p class="cejilla origen">Nota</p>
+                <h3>
+                  <a href={`/notas/${n.slug}/`}>{n.titulo}</a>
+                </h3>
+                <p class="resumen">{n.resumen}</p>
+              </article>
+            ))}
+
+            <p class="enlaces enlaces-bloque">
+              <a href="/notas/">Ver todas las notas</a>
+            </p>
+          </div>
+        )
+      }
 
       <div class="bloque">
         <h2>Sigue las piezas nuevas</h2>
@@ -108,6 +138,10 @@ const PIEZAS = piezasPorFecha();
     margin: 0;
     padding-top: 14px;
     border-top: 1px solid var(--linea);
+  }
+
+  .enlaces-bloque {
+    margin-top: 16px;
   }
 
   .enlaces a {

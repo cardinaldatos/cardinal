@@ -6,33 +6,52 @@ import react from "@astrojs/react";
 // hace falta adaptador de Cloudflare.
 //
 // `site` es el dominio propio, no el subdominio .workers.dev. El Worker
-// sigue llamándose "www" y respondiendo también en workers.dev; esto solo
+// se llama "cardinal" y el dominio se asigna como Custom Domain; esto solo
 // fija la forma canónica que usan las URLs absolutas del sitio.
 //
-// CAMBIO: sacamos de la página el poco de JavaScript en línea que Astro
-// genera para arrancar las islas de React. Por defecto ese arranque va
-// incrustado en el HTML como <script> sin archivo, y un CSP estricto
-// (script-src 'self') lo bloquea: sin él, las piezas interactivas —las
-// fichas de país, los botones de año— dejan de responder.
+// CSP gestionada por Astro 7 (`security.csp`): calcula automáticamente los
+// hashes SHA-256 de los dos <script> en línea que Astro genera para hidratar
+// las islas de React (`astro-island`), y los emite en una etiqueta <meta> por
+// página. Así no hace falta recapturar hashes a mano cuando Astro se
+// actualiza ni habilitar `'unsafe-inline'` en `script-src`.
 //
-// La alternativa habitual sería autorizar ese script por su hash sha256.
-// No lo hacemos: el hash cambia cada vez que Astro se actualiza o se toca
-// una isla, y habría que recapturarlo a mano cada vez o la pieza se rompe
-// en silencio. Sacar el script a un archivo .js servido desde nuestro
-// propio dominio lo vuelve innecesario: 'self' ya lo cubre, y no queda
-// ninguna huella que mantener.
+// La única directiva que los navegadores ignoran en <meta> es
+// `frame-ancestors`: esa vive en `sitio/public/_headers` como cabecera HTTP.
 //
-//   - inlineStylesheets: "never"  -> los estilos también salen a archivo,
-//     no incrustados. Coherente con lo anterior y hace el CSP de estilos
-//     más estricto a futuro.
-//   - build.assetsInlineLimit: 0  -> nada se incrusta por ser "pequeño";
-//     todo activo va a archivo. Es la regla de Vite (el empaquetador que
-//     Astro usa por debajo) que evita los <script> y las imágenes en línea.
+//   - inlineStylesheets: "never"  -> los estilos salen siempre a archivo .css,
+//     lo que permite restringir `style-src-elem` a `'self'` y dejar
+//     `'unsafe-inline'` solo para atributos `style="..."` de React.
+//   - build.assetsInlineLimit: 0  -> nada se incrusta en base64 por ser pequeño.
 export default defineConfig({
   site: "https://cardinaldatos.org",
   output: "static",
   trailingSlash: "always",
   integrations: [react()],
+  markdown: {
+    syntaxHighlight: false,
+  },
+  security: {
+    csp: {
+      directives: [
+        "default-src 'self'",
+        "font-src 'self'",
+        "img-src 'self' data:",
+        "connect-src 'self' https://cloudflareinsights.com",
+        "base-uri 'self'",
+        "form-action 'self'",
+        "object-src 'none'",
+      ],
+      scriptDirective: {
+        resources: ["'self'", "https://static.cloudflareinsights.com"],
+      },
+      styleDirective: {
+        resources: [
+          { resource: "'self'", kind: "element" },
+          { resource: "'unsafe-inline'", kind: "attribute" },
+        ],
+      },
+    },
+  },
   build: {
     inlineStylesheets: "never",
   },

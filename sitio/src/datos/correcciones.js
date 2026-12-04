@@ -49,6 +49,42 @@
 
 export const CORRECCIONES = [
   {
+    fecha: "2026-12-03",
+    pieza: null,
+    nivel: "correccion",
+    decia:
+      "La página de licencia afirmaba que el archivo limpio.json de cada pieza estaba enlazado desde el método de esa pieza.",
+    dice:
+      "Cada ficha de /metodo/ enlaza directamente a su limpio.json, a su crudo.json y al script del pipeline que los produce en el repositorio.",
+    por_que:
+      "Al escribir /licencia/ se dio por hecho que cada ficha de método ya incluía los enlaces directos a los archivos del repositorio. La página de método publicaba el texto de metodo.md, pero sin enlaces clicables a limpio.json, crudo.json ni al script. Se añadieron esos enlaces en sitio/src/pages/metodo.astro leyendo los datos de piezas.js. Ninguna cifra ni dato cambió.",
+    aviso: null,
+  },
+  {
+    fecha: "2026-12-03",
+    pieza: null,
+    nivel: "correccion",
+    decia:
+      "La página de correcciones titulaba «Tres tipos de cambio» sobre una lista que ya mostraba cuatro.",
+    dice:
+      "El subtítulo cuenta las categorías del registro en lugar de llevar el número escrito a mano: hoy dice cuatro y cambia solo si el registro cambia.",
+    por_que:
+      "Cuando se añadió el cuarto tipo de cambio («Interrupción») en sitio/src/datos/correcciones.js, el listado se actualizó solo pero el encabezado de sitio/src/pages/correcciones.astro conservó «Tres» escrito en texto literal. La auditoría de la regla de oro no revisaba páginas institucionales, así que el desfase pasó sin aviso. Se derivó el encabezado directamente del objeto NIVELES.",
+    aviso: null,
+  },
+  {
+    fecha: "2026-12-03",
+    pieza: null,
+    nivel: "correccion",
+    decia:
+      "El pie de todas las páginas del sitio seguía describiendo a Cardinal Datos como «Proyecto colectivo».",
+    dice:
+      "Lo describe como proyecto independiente, con código y datos abiertos, en línea con la autoría individual declarada en /ia/, /licencia/ y LICENSE.",
+    por_que:
+      "Cuando en agosto de 2026 se cerró la decisión de firmar el proyecto a título personal y se actualizaron /ia/, /licencia/, README.md, EDITORIAL.md y LICENSE, el párrafo del pie en sitio/src/layouts/Base.astro quedó sin editar y contradecía al resto del sitio. Se corrigió el pie. Ninguna cifra ni dato cambió.",
+    aviso: null,
+  },
+  {
     fecha: "2026-08-19",
     pieza: null,
     nivel: "correccion",
@@ -153,8 +189,8 @@ export const CORRECCIONES = [
   },
 ];
 
-/* Los tres tipos de cambio que se registran. La página los publica desde
-   aquí: si mañana se añade un cuarto, aparece solo. */
+/* Los tipos de cambio que se registran. La página los publica y los cuenta
+   desde aquí: si mañana se añade otro, aparece y se recuenta solo. */
 export const NIVELES = {
   correccion: {
     etiqueta: "Corrección",

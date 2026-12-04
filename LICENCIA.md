@@ -13,7 +13,7 @@ Identificador SPDX: `MIT`.
 ## El contenido y los datos: CC BY 4.0
 
 Los textos publicados, las piezas, los gráficos, las imágenes y los
-archivos que produce el pipeline en `data/` —`crudo.json`, `limpio.json` y
+archivos que produce el pipeline en `data/` —`limpio.json` y
 `metodo.md`— están bajo [Creative Commons Atribución 4.0
 Internacional](https://creativecommons.org/licenses/by/4.0/deed.es).
 

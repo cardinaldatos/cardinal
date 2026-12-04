@@ -37,6 +37,7 @@ import { piezasPorFecha } from "../datos/piezas.js";
    ========================================================================== */
 
 const CARPETA_DATOS = path.join(process.cwd(), "..", "data");
+const REPO_BLOB = "https://github.com/cardinaldatos/cardinal/blob/main";
 
 const DESCRIPCION =
   "Cómo se obtiene, se limpia y se comprueba cada cifra que publica Cardinal Datos. El método de cada pieza, tal como lo escribe el pipeline.";
@@ -205,7 +206,7 @@ const ETIQUETAS = {
         <div class="paso">
           <span class="paso-n">2</span>
           <span class="paso-t">
-            El mismo script limpia esa respuesta y produce
+            El mismo script limpia esa respuesta y produce{" "}
             <code>limpio.json</code>. Las celdas vacías no se rellenan ni se
             estiman: los huecos se conservan y se declaran.
           </span>
@@ -246,9 +247,19 @@ const ETIQUETAS = {
 
         {
           fichas.map((f) => (
-            <div class="ficha">
+            <div class="ficha-metodo">
               <p class="cejilla origen">{f.pieza.fuente} · Datos de {f.pieza.anio}</p>
               <h3 class="ficha-titulo"><a href={`/${f.pieza.slug}/`}>{f.pieza.titulo}</a></h3>
+              {f.pieza.metodo && (
+                <p class="ficha-archivos">
+                  <a href={`${REPO_BLOB}/data/${f.pieza.metodo}/limpio.json`} target="_blank" rel="noopener">limpio.json ↗</a>
+                  <a href={`${REPO_BLOB}/data/${f.pieza.metodo}/crudo.json`} target="_blank" rel="noopener">crudo.json ↗</a>
+                  <a href={`${REPO_BLOB}/data/${f.pieza.metodo}/metodo.md`} target="_blank" rel="noopener">metodo.md ↗</a>
+                  {f.pieza.script && (
+                    <a href={`${REPO_BLOB}/${f.pieza.script}`} target="_blank" rel="noopener">{f.pieza.script} ↗</a>
+                  )}
+                </p>
+              )}
               {f.html ? (
                 <div class="metodo-cuerpo" set:html={f.html} />
               ) : f.motivo === "sin-pipeline" ? (
@@ -358,9 +369,11 @@ const ETIQUETAS = {
   </div>
 </Base>
 
-<style is:global>
-  /* is:global porque el cuerpo del método se inyecta con set:html y los
-     estilos con ámbito de Astro no alcanzan al HTML generado. */
+<style>
+  /* Estilos con ámbito propio de /metodo/. Solo los descendientes de
+     .metodo-cuerpo usan :global() porque ese bloque viene de set:html.
+     La clase se llama .ficha-metodo (y no .ficha) para no colisionar con
+     los botones interactivos .ficha definidos en sistema.css. */
 
   .paso {
     display: grid;
@@ -479,12 +492,12 @@ const ETIQUETAS = {
     color: var(--pizarra);
   }
 
-  .ficha {
+  .ficha-metodo {
     border-top: 1px solid var(--linea);
     padding: 18px 0 4px;
   }
 
-  .ficha .origen {
+  .ficha-metodo .origen {
     margin-bottom: 8px;
   }
 
@@ -506,6 +519,26 @@ const ETIQUETAS = {
     text-decoration-color: var(--rojo);
   }
 
+  .ficha-archivos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin: 0 0 16px;
+    font-family: var(--fuente-cifra);
+    font-size: 11.5px;
+  }
+
+  .ficha-archivos a {
+    color: var(--texto-2);
+    text-decoration-color: var(--pizarra);
+    text-underline-offset: 3px;
+  }
+
+  .ficha-archivos a:hover {
+    color: var(--rojo);
+    text-decoration-color: var(--rojo);
+  }
+
   .pendiente {
     font-size: 12.5px;
     line-height: 1.6;
@@ -516,7 +549,7 @@ const ETIQUETAS = {
     border-left: 2px solid var(--rojo);
   }
 
-  .metodo-cuerpo p {
+  .metodo-cuerpo :global(p) {
     font-size: 12.5px;
     line-height: 1.65;
     color: var(--texto-2);
@@ -524,7 +557,7 @@ const ETIQUETAS = {
     max-width: 52ch;
   }
 
-  .metodo-cuerpo h3 {
+  .metodo-cuerpo :global(h3) {
     font-family: var(--fuente-titular);
     font-weight: 700;
     font-size: 13.5px;
@@ -533,12 +566,12 @@ const ETIQUETAS = {
     margin: 18px 0 8px;
   }
 
-  .metodo-cuerpo strong {
+  .metodo-cuerpo :global(strong) {
     color: var(--texto);
     font-weight: 600;
   }
 
-  .metodo-cuerpo code,
+  .metodo-cuerpo :global(code),
   .paso-t code,
   .bloque .intro code {
     font-family: var(--fuente-cifra);

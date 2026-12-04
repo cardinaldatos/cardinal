@@ -15,7 +15,7 @@
   "_campos_sonda": {
     "url": "endpoint que se pide para comprobar que sigue viva",
     "params": "parámetros de la consulta de prueba",
-    "tipo": "parser que sabe leerla: 'jsonstat' o 'banco_mundial'",
+    "tipo": "parser que sabe leerla: 'jsonstat', 'banco_mundial' o 'acnur'",
     "meses_tolerados": "meses de antigüedad admitidos antes de dar aviso. null = la consulta fija un periodo concreto y medir frescura no tiene sentido."
   },
   "fuentes": [

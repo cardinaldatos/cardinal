@@ -21,6 +21,15 @@ const CORREO = "correcciones@cardinaldatos.org";
 const registro = correccionesPorFecha();
 const niveles = Object.entries(NIVELES);
 
+const LETRAS = {
+  2: "dos", 3: "tres", 4: "cuatro", 5: "cinco", 6: "seis",
+  7: "siete", 8: "ocho", 9: "nueve", 10: "diez",
+};
+const enLetraMayuscula = (n) => {
+  const palabra = LETRAS[n] ?? String(n);
+  return palabra.charAt(0).toUpperCase() + palabra.slice(1);
+};
+
 const tituloDePieza = (slug) =>
   PIEZAS.find((p) => p.slug === slug)?.titulo ?? null;
 
@@ -127,7 +136,7 @@ const fechaLarga = (iso) =>
       </div>
 
       <div class="bloque">
-        <h2>Tres tipos de cambio</h2>
+        <h2>{enLetraMayuscula(niveles.length)} tipos de cambio</h2>
         <p class="intro">
           No todo lo que se corrige es un error de dato. Distinguirlos
           importa: mezclarlos haría ilegible el registro.

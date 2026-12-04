@@ -26,6 +26,9 @@
                metodo.md, o null si la pieza todavía no tiene método
                reproducible. null no es un error: se declara como tal en
                la página de método.
+   script      ruta relativa del script en pipeline/ que produce los datos,
+               o null si aún no existe. La usa /metodo/ para enlazar al
+               código junto a limpio.json y crudo.json.
    ========================================================================== */
 
 export const PIEZAS = [
@@ -38,6 +41,7 @@ export const PIEZAS = [
     anio: "2023",
     publicado: "2026-08-07",
     metodo: "remesas-costo-latam",
+    script: "pipeline/remesas.py",
   },
   {
     slug: "desplazamiento-venezolano",
@@ -48,6 +52,7 @@ export const PIEZAS = [
     anio: "2025",
     publicado: "2026-09-17",
     metodo: "desplazamiento-venezolano",
+    script: "pipeline/acnur.py",
   },
   {
     slug: "titulo-no-cruza",
@@ -58,6 +63,7 @@ export const PIEZAS = [
     anio: "2024",
     publicado: "2026-07-28",
     metodo: "sobrecualificacion-ue",
+    script: "pipeline/sobrecualificacion.py",
   },
 ];
 
