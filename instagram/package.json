@@ -3,7 +3,8 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "generar": "node generar.mjs"
+    "generar": "node generar.mjs",
+    "pobreza-ue": "node generar-pobreza-ue.mjs"
   },
   "dependencies": {
     "playwright": "^1.63.0"
