@@ -1,5 +1,6 @@
 {
   "serie": "SI.RMT.COST.IB.ZS",
+  "anio": "2023",
   "monto_referencia_usd": 200,
   "con_dato": [
     {
@@ -86,15 +87,21 @@
   "sin_dato": [
     {
       "iso3": "ARG",
-      "pais": "Argentina"
+      "pais": "Argentina",
+      "motivo": "valor_nulo",
+      "motivo_texto": "El Banco Mundial publica la serie para el país, pero todos los años consultados vienen sin valor."
     },
     {
       "iso3": "CHL",
-      "pais": "Chile"
+      "pais": "Chile",
+      "motivo": "valor_nulo",
+      "motivo_texto": "El Banco Mundial publica la serie para el país, pero todos los años consultados vienen sin valor."
     },
     {
       "iso3": "VEN",
-      "pais": "Venezuela"
+      "pais": "Venezuela",
+      "motivo": "sin_indicador",
+      "motivo_texto": "El Banco Mundial no publica esta serie para el país: la consulta no devuelve ningún registro."
     }
   ]
 }
