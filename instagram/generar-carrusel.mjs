@@ -12,7 +12,15 @@
 import { chromium } from "playwright";
 import { readFile, mkdir } from "node:fs/promises";
 import path from "node:path";
-import { FUENTES, coma, CSS_MINI_RANKING, renderMiniRanking } from "./comun.mjs";
+import {
+  FUENTES,
+  coma,
+  enLetra,
+  conMayuscula,
+  anioDeSerie,
+  CSS_MINI_RANKING,
+  renderMiniRanking,
+} from "./comun.mjs";
 
 const RAIZ = path.resolve(import.meta.dirname, "..");
 const SALIDA = path.join(import.meta.dirname, "salida");
@@ -120,13 +128,13 @@ function documento({ cejilla, indice, total, cuerpo, pie, cssExtra = "" }) {
    LÁMINA 1 — Gancho
    -------------------------------------------------------------------- */
 
-function laminaPortada(total) {
+function laminaPortada({ total, conDato, monto }) {
   const cuerpo = `
     <p class="titular-carrusel">
-      Diez países.<br />Un mismo envío.<br /><em>¿Cuánto se queda</em><br /><em>en el camino?</em>
+      ${conMayuscula(enLetra(conDato))} países.<br />Un mismo envío.<br /><em>¿Cuánto se queda</em><br /><em>en el camino?</em>
     </p>
     <p class="subida">
-      200 dólares enviados a América Latina. Esto es lo que se pierde antes
+      ${coma(monto, 0)} dólares enviados a América Latina. Esto es lo que se pierde antes
       de llegar.
     </p>
   `;
@@ -161,7 +169,7 @@ function laminaPortada(total) {
    Ahora con el mini-ranking de los diez países debajo del dato.
    -------------------------------------------------------------------- */
 
-function laminaExtremo({ indice, total, etiqueta, pais, datoValor, costoPct, todosLosPaises }) {
+function laminaExtremo({ indice, total, anio, etiqueta, pais, datoValor, costoPct, todosLosPaises }) {
   const cuerpo = `
     <p class="kicker">${etiqueta}</p>
     <p class="titular-extremo">${pais.pais}</p>
@@ -170,7 +178,7 @@ function laminaExtremo({ indice, total, etiqueta, pais, datoValor, costoPct, tod
     ${renderMiniRanking(todosLosPaises, pais.iso3)}
   `;
   return documento({
-    cejilla: "BANCO MUNDIAL · 2023",
+    cejilla: `BANCO MUNDIAL · ${anio}`,
     indice,
     total,
     cuerpo,
@@ -216,16 +224,20 @@ function laminaExtremo({ indice, total, etiqueta, pais, datoValor, costoPct, tod
    LÁMINA 4 — El hallazgo del hueco
    -------------------------------------------------------------------- */
 
-function laminaHallazgo({ indice, total, paises }) {
+function laminaHallazgo({ indice, total, anio, paises }) {
+  const titular =
+    paises.length === 1
+      ? `${conMayuscula(enLetra(paises.length))} país no<br />está en esta<br />estadística`
+      : `${conMayuscula(enLetra(paises.length))} países no<br />están en esta<br />estadística`;
   const cuerpo = `
-    <p class="titular-hallazgo">Tres países no<br />están en esta<br />estadística</p>
+    <p class="titular-hallazgo">${titular}</p>
     <div class="lista-hueco">
       ${paises.map((p) => `<p class="item-hueco">${p}</p>`).join("\n")}
     </div>
-    <p class="dato-nota">Sin datos suficientes en esta serie para 2023.</p>
+    <p class="dato-nota">Sin datos suficientes en esta serie para ${anio}.</p>
   `;
   return documento({
-    cejilla: "BANCO MUNDIAL · 2023",
+    cejilla: `BANCO MUNDIAL · ${anio}`,
     indice,
     total,
     cuerpo,
@@ -308,17 +320,24 @@ async function construirCarrusel() {
   const [masCaro] = datos.con_dato;
   const masBarato = datos.con_dato[datos.con_dato.length - 1];
   const nombresSinDato = datos.sin_dato.map((p) => p.pais);
+  const anio = anioDeSerie(datos);
+  const conDato = datos.con_dato.length;
+  const monto = datos.monto_referencia_usd;
 
   const TOTAL = 5;
 
   const paginas = [
-    { archivo: "carrusel-1-portada.png", html: laminaPortada(TOTAL) },
+    {
+      archivo: "carrusel-1-portada.png",
+      html: laminaPortada({ total: TOTAL, conDato, monto }),
+    },
     {
       archivo: "carrusel-2-mas-caro.png",
       html: laminaExtremo({
         indice: 2,
         total: TOTAL,
-        etiqueta: "El más caro de los diez",
+        anio: masCaro.anio ?? anio,
+        etiqueta: `El más caro de los ${enLetra(conDato)}`,
         pais: masCaro,
         datoValor: coma(masCaro.sobre_200_usd),
         costoPct: masCaro.costo_pct,
@@ -330,7 +349,8 @@ async function construirCarrusel() {
       html: laminaExtremo({
         indice: 3,
         total: TOTAL,
-        etiqueta: "El más barato de los diez",
+        anio: masBarato.anio ?? anio,
+        etiqueta: `El más barato de los ${enLetra(conDato)}`,
         pais: masBarato,
         datoValor: coma(masBarato.sobre_200_usd),
         costoPct: masBarato.costo_pct,
@@ -339,13 +359,18 @@ async function construirCarrusel() {
     },
     {
       archivo: "carrusel-4-hallazgo.png",
-      html: laminaHallazgo({ indice: 4, total: TOTAL, paises: nombresSinDato }),
+      html: laminaHallazgo({
+        indice: 4,
+        total: TOTAL,
+        anio,
+        paises: nombresSinDato,
+      }),
     },
     {
       archivo: "carrusel-5-cierre.png",
       html: laminaCierre({
         total: TOTAL,
-        pie: `Costo promedio de enviar ${coma(datos.monto_referencia_usd, 0)} dólares, según el Banco Mundial (World Development Indicators). Cardinal Datos, 2023.`,
+        pie: `Costo promedio de enviar ${coma(monto, 0)} dólares, según el Banco Mundial (World Development Indicators). Cardinal Datos, ${anio}.`,
       }),
     },
   ];

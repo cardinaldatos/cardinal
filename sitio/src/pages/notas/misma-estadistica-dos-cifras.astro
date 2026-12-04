@@ -29,6 +29,7 @@ const pieza = PIEZAS.find((p) => p.slug === nota.pieza);
       <p class="cejilla">Cardinal Datos · Nota</p>
 
       <h1 class="titular">
+        {/* auditoria-ok: «dos» es prosa conceptual del titular, no un valor estadístico */}
         La misma estadística,<br /><em>dos cifras distintas</em>
       </h1>
 
@@ -64,6 +65,7 @@ const pieza = PIEZAS.find((p) => p.slug === nota.pieza);
           el tono de un titular.
         </p>
 
+        {/* auditoria-ok: veinte a sesenta y cuatro describe la definición fija de la franja Y20-64 de Eurostat, no un dato */}
         <p class="cuerpo">
           Tiene sentido que difieran. Una franja amplia, que va de los
           veinte a los sesenta y cuatro años, incluye a gente que lleva
@@ -73,6 +75,7 @@ const pieza = PIEZAS.find((p) => p.slug === nota.pieza);
           no hay ninguna razón para que coincidan.
         </p>
 
+        {/* auditoria-ok: «dos notas de prensa» es un ejemplo conceptual, no un conteo */}
         <p class="cuerpo">
           El problema no es que existan varias franjas. El problema es que
           el titular no dice cuál usó. Y sin eso, dos notas de prensa
@@ -82,6 +85,7 @@ const pieza = PIEZAS.find((p) => p.slug === nota.pieza);
 
         <h2>Por qué esto importa al leer cualquier estadística</h2>
 
+        {/* auditoria-ok: «las dos series» alude a las dos clasificaciones fijas (ciudadanía y país de nacimiento), no a un dato */}
         <p class="cuerpo">
           La franja de edad es un caso de algo más general. Casi todo
           indicador oficial exige elegir: qué edades, qué años, qué
@@ -93,6 +97,7 @@ const pieza = PIEZAS.find((p) => p.slug === nota.pieza);
           en un lado y no en el otro.
         </p>
 
+        {/* auditoria-ok: «dos cifras» es prosa general sobre comparabilidad, no un dato */}
         <p class="cuerpo">
           Ninguna de esas elecciones es neutra, y ninguna es incorrecta.
           Lo incorrecto es no declararlas, porque entonces el lector no
@@ -100,6 +105,7 @@ const pieza = PIEZAS.find((p) => p.slug === nota.pieza);
           cifras.
         </p>
 
+        {/* auditoria-ok: «dos cifras» es prosa general sobre comparabilidad, no un dato */}
         <p class="cuerpo">
           Por eso cada pieza de Cardinal publica la consulta exacta que
           hizo, con sus parámetros, y no solo el resultado. No es

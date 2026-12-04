@@ -14,7 +14,13 @@
 import { chromium } from "playwright";
 import { readFile, mkdir } from "node:fs/promises";
 import path from "node:path";
-import { FUENTES, coma, CSS_MINI_RANKING, renderMiniRanking } from "./comun.mjs";
+import {
+  FUENTES,
+  coma,
+  anioDeSerie,
+  CSS_MINI_RANKING,
+  renderMiniRanking,
+} from "./comun.mjs";
 
 const RAIZ = path.resolve(import.meta.dirname, "..");
 const SALIDA = path.join(import.meta.dirname, "salida");
@@ -141,17 +147,18 @@ async function construirPiezasRemesas() {
 
   const [masCaro] = datos.con_dato;
   const masBarato = datos.con_dato[datos.con_dato.length - 1];
+  const anioSerie = anioDeSerie(datos);
 
   const piezaDe = (pais) => ({
     archivo: `remesas-${pais.iso3.toLowerCase()}.png`,
     fuente: "BANCO MUNDIAL",
-    anio: pais.anio,
+    anio: pais.anio ?? anioSerie,
     titular: `Mandar ${coma(datos.monto_referencia_usd, 0)} dólares a ${pais.pais} cuesta`,
     moneda: "$",
     datoValor: coma(pais.sobre_200_usd),
     datoNota: `${coma(pais.costo_pct)} % del monto enviado — el costo promedio de transacción`,
     miniRankingHtml: renderMiniRanking(datos.con_dato, pais.iso3),
-    pie: `Costo promedio de enviar remesas, según el Banco Mundial (World Development Indicators). Cardinal Datos, ${pais.anio}.`,
+    pie: `Costo promedio de enviar remesas, según el Banco Mundial (World Development Indicators). Cardinal Datos, ${pais.anio ?? anioSerie}.`,
   });
 
   return [piezaDe(masCaro), piezaDe(masBarato)];

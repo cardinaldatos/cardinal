@@ -85,6 +85,11 @@ revisarla. El razonamiento completo está en `EDITORIAL.md`.
 ## Puesta en marcha
 
 ```bash
+# Verificar auditoría y compilación del sitio en un solo paso
+npm --prefix sitio ci
+npm --prefix sitio run verificar
+
+# Pipeline de datos (Python)
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -163,13 +168,15 @@ actualizarse—, así que cada sonda declara cuántos meses de antigüedad toler
 antes de dar aviso.
 
 **Coherencia del repositorio.** `auditoria/auditar.mjs` comprueba lo que a un
-ojo humano se le pasa: que cada pieza tenga su página y sus archivos de datos,
-que ninguna carpeta de `data/` quede huérfana, que las fuentes marcadas «en
-uso» sostengan de verdad una pieza publicada, que los enlaces internos lleven a
-algún sitio, que las cifras derivadas cuadren con las de origen, y que no se
-haya colado un número escrito a mano en el texto de una pieza —con letra o con
-dígito, porque el fallo real que lo motivó fue una palabra, no un número.
-Corre sin dependencias: `node auditoria/auditar.mjs`.
+ojo humano se le pasa: que cada pieza y cada nota tengan su página y sus
+archivos de datos, que ninguna carpeta de `data/` quede huérfana, que las
+fuentes marcadas «en uso» sostengan de verdad una pieza publicada, que los
+enlaces internos lleven a algún sitio, que las cifras derivadas cuadren con
+las de origen (remesas, sobrecualificación y desplazamiento), y que no se haya
+colado un número escrito a mano en el texto visible de piezas, notas ni
+plantillas de Instagram —con letra o con dígito, porque el fallo real que lo
+motivó fue una palabra, no un número. Corre sin dependencias:
+`node auditoria/auditar.mjs`.
 
 La segunda existe porque la primera no bastaba. Una fuente puede seguir
 respondiendo perfectamente mientras la pieza que la usa lleva un año mostrando
@@ -192,8 +199,9 @@ sospechosa.
 
 El sitio es estático y se despliega en Cloudflare con activos estáticos; el
 contenido de `sitio/` es lo que se sube. Cada `push` a `main` que toque
-`sitio/**` dispara el despliegue. Las dependencias están fijadas con lockfiles
-y se instalan con `npm ci`, de modo que cada compilación es reproducible.
+`sitio/**` o `data/**` —y cada ejecución exitosa de los workflows de datos—
+dispara el despliegue. Las dependencias están fijadas con lockfiles y se
+instalan con `npm ci`, de modo que cada compilación es reproducible.
 
 ## Autoría
 

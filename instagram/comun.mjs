@@ -9,6 +9,18 @@ export const coma = (v, decimales = 2) =>
     maximumFractionDigits: decimales,
   });
 
+const LETRAS = {
+  2: "dos", 3: "tres", 4: "cuatro", 5: "cinco", 6: "seis",
+  7: "siete", 8: "ocho", 9: "nueve", 10: "diez",
+};
+
+export const enLetra = (n) => LETRAS[n] ?? String(n);
+export const conMayuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+
+// Año común de la serie en el nivel superior de limpio.json, con caída al año
+// del primer país para mantener compatibilidad mientras se regenera el archivo.
+export const anioDeSerie = (datos) => datos.anio ?? datos.con_dato[0].anio;
+
 /* --------------------------------------------------------------------
    MINI-RANKING — los diez países, uno resaltado
 
@@ -95,5 +107,5 @@ export function renderMiniRanking(paises, isoDestacado) {
     })
     .join("");
 
-  return `<div class="mini-ranking"><p class="mini-titulo">Los diez países</p>${filas}</div>`;
+  return `<div class="mini-ranking"><p class="mini-titulo">Los ${enLetra(paises.length)} países</p>${filas}</div>`;
 }

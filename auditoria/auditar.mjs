@@ -113,9 +113,43 @@ async function auditarPiezas(piezas) {
         error("piezas", `falta data/${p.metodo}/${archivo}, que necesita «${p.slug}»`);
       }
     }
+
+    if (p.script && !(await existe(enRaiz(p.script)))) {
+      error("piezas", `«${p.slug}» declara el script ${p.script}, que no existe`);
+    }
   }
 
   return slugs;
+}
+
+/* Notas editoriales: catálogo independiente de piezas.js, pero sujeto a las
+   mismas garantías de trazabilidad y enlaces válidos. */
+async function auditarNotas(notas, slugsPiezas) {
+  const slugs = notas.map((n) => n.slug);
+
+  const repetidos = slugs.filter((s, i) => slugs.indexOf(s) !== i);
+  for (const s of new Set(repetidos)) {
+    error("notas", `el slug «${s}» aparece más de una vez en notas.js`);
+  }
+
+  const hoy = new Date().toISOString().slice(0, 10);
+
+  for (const n of notas) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(n.publicado)) {
+      error("notas", `«${n.slug}» tiene una fecha mal formada: ${n.publicado}`);
+    } else if (n.publicado > hoy) {
+      error("notas", `«${n.slug}» dice publicarse el ${n.publicado}, que es futuro`);
+    }
+
+    const pagina = enRaiz("sitio", "src", "pages", "notas", `${n.slug}.astro`);
+    if (!(await existe(pagina))) {
+      error("notas", `«${n.slug}» no tiene página en sitio/src/pages/notas/${n.slug}.astro`);
+    }
+
+    if (n.pieza !== null && !slugsPiezas.includes(n.pieza)) {
+      error("notas", `«${n.slug}» apunta a la pieza «${n.pieza}», que no existe en piezas.js`);
+    }
+  }
 }
 
 /* Al revés: carpetas de data/ que ninguna pieza reclama. Es la que se
@@ -280,6 +314,87 @@ async function auditarSobrecualificacion() {
   }
 }
 
+async function auditarDesplazamiento() {
+  const ruta = enRaiz("data", "desplazamiento-venezolano", "limpio.json");
+  if (!(await existe(ruta))) return;
+
+  const d = await leerJson(ruta);
+  const poblacionIds = (d.categorias ?? [])
+    .filter((c) => c.tipo === "poblacion")
+    .map((c) => c.id);
+  const refKey = d.categoria_refugio;
+
+  const seriePorAnio = new Map();
+  for (const s of d.serie ?? []) {
+    seriePorAnio.set(s.anio, s);
+    const suma = poblacionIds.reduce((acc, id) => acc + (s.por_categoria?.[id] ?? 0), 0);
+    if (suma !== s.total) {
+      error(
+        "datos",
+        `desplazamiento (${s.anio}): total declarado ${s.total}, pero la suma de categorías de población es ${suma}`
+      );
+    }
+    if (s.total > 0 && s.parte_refugio !== null && s.parte_refugio !== undefined) {
+      const esperado = ((s.por_categoria?.[refKey] ?? 0) / s.total) * 100;
+      if (Math.abs(esperado - s.parte_refugio) > 0.06) {
+        error(
+          "datos",
+          `desplazamiento (${s.anio}): parte_refugio declarada ${s.parte_refugio} %, esperado ${esperado.toFixed(1)} %`
+        );
+      }
+    }
+  }
+
+  for (const dest of d.destinos ?? []) {
+    const suma = poblacionIds.reduce((acc, id) => {
+      const v = dest.categorias?.[id];
+      return acc + (typeof v === "number" ? v : 0);
+    }, 0);
+    if (suma !== dest.total) {
+      error(
+        "datos",
+        `desplazamiento (${dest.pais ?? dest.coa}): total ${dest.total}, pero la suma de categorías es ${suma}`
+      );
+    }
+    if (!dest.pais_fuente) {
+      aviso("datos", `desplazamiento: ${dest.coa} no conserva pais_fuente`);
+    }
+  }
+
+  if (d.ausencia) {
+    const { paises_en_catalogo, destinos_con_fila, sin_fila } = d.ausencia;
+    if (paises_en_catalogo - destinos_con_fila !== sin_fila) {
+      error(
+        "datos",
+        `desplazamiento: ausencia declara ${paises_en_catalogo} − ${destinos_con_fila} ≠ ${sin_fila}`
+      );
+    }
+    if (destinos_con_fila !== (d.destinos ?? []).length) {
+      error(
+        "datos",
+        `desplazamiento: ausencia declara ${destinos_con_fila} destinos con fila, pero destinos[] tiene ${(d.destinos ?? []).length}`
+      );
+    }
+  }
+
+  for (const o of d.origen_como_destino?.por_anio ?? []) {
+    const s = seriePorAnio.get(o.anio);
+    if (!s) {
+      error("datos", `desplazamiento: origen_como_destino incluye el año ${o.anio}, ausente en serie`);
+      continue;
+    }
+    if (s.total > 0) {
+      const esperado = (o.total / s.total) * 100;
+      if (Math.abs(esperado - o.parte) > 0.06) {
+        error(
+          "datos",
+          `desplazamiento (origen ${o.anio}): parte declarada ${o.parte} %, esperado ${esperado.toFixed(1)} %`
+        );
+      }
+    }
+  }
+}
+
 /* ==========================================================================
    5. ENLACES INTERNOS
 
@@ -383,13 +498,22 @@ function sinComentarios(texto) {
     .replace(/^(\s*)\/\/.*$/gm, "$1");
 }
 
-async function auditarReglaDeOro(piezas) {
+async function auditarReglaDeOro(piezas, notas) {
   const objetivos = [];
   for (const p of piezas) {
     objetivos.push(path.join("sitio", "src", "pages", `${p.slug}.astro`));
   }
+  for (const n of notas) {
+    objetivos.push(path.join("sitio", "src", "pages", "notas", `${n.slug}.astro`));
+  }
   for (const c of await archivosDe("sitio/src/components", [".jsx"])) {
     objetivos.push(path.relative(RAIZ, c));
+  }
+  // Instagram es la tercera superficie que publica cifras — y una lámina no
+  // se recompila sola cuando cambian los datos, así que un número escrito a
+  // mano ahí envejece sin que nadie lo note.
+  for (const ig of await archivosDe("instagram", [".mjs"])) {
+    objetivos.push(path.relative(RAIZ, ig));
   }
 
   for (const rel of objetivos) {
@@ -432,20 +556,26 @@ async function auditarReglaDeOro(piezas) {
 
 async function main() {
   const { piezasPorFecha } = await importar("sitio/src/datos/piezas.js");
+  const { notasPorFecha } = await importar("sitio/src/datos/notas.js");
   const { correccionesPorFecha, NIVELES } = await importar("sitio/src/datos/correcciones.js");
 
   const piezas = piezasPorFecha();
+  const notas = notasPorFecha();
 
   const slugs = await auditarPiezas(piezas);
+  await auditarNotas(notas, slugs);
   await auditarCarpetasHuerfanas(piezas);
   auditarCorrecciones(correccionesPorFecha(), NIVELES, slugs);
   await auditarFuentes(piezas);
   await auditarRemesas();
   await auditarSobrecualificacion();
+  await auditarDesplazamiento();
   await auditarEnlaces();
-  await auditarReglaDeOro(piezas);
+  await auditarReglaDeOro(piezas, notas);
 
-  console.log(`Auditoría de Cardinal Datos — ${piezas.length} piezas revisadas`);
+  console.log(
+    `Auditoría de Cardinal Datos — ${piezas.length} ${piezas.length === 1 ? "pieza" : "piezas"} y ${notas.length} ${notas.length === 1 ? "nota" : "notas"} revisadas`
+  );
   console.log(ESTRICTO ? "Modo estricto: los avisos cuentan como errores.\n" : "");
 
   if (avisos.length) {

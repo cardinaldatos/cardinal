@@ -4,7 +4,7 @@ name: Explorar Eurostat
 # el paso previo a escribir el script definitivo de la pieza «El título no
 # cruza». Se lanza a mano desde la pestaña Actions.
 #
-# A diferencia de explorar-rpw.yml, este NO confirma nada al repositorio:
+# A diferencia de remesas.yml, este NO confirma nada al repositorio:
 # lo que produce es material de diagnóstico, no datos publicables. Los JSON
 # quedan como artifact descargable y el hallazgo importante —qué franja de
 # edad usa el artículo— se lee directamente en el log de la ejecución.

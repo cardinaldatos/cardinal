@@ -1,15 +1,22 @@
-name: Explorar RPW
+name: Construir remesas
+
+# Construye los datos de la pieza «Cuánto se queda en el camino» desde el
+# API del Banco Mundial (WDI, serie SI.RMT.COST.IB.ZS) y los confirma al
+# repositorio.
+#
+# Sustituye al antiguo explorar-rpw.yml para que su nombre refleje lo que
+# realmente hace y quede conectado a desplegar.yml igual que los otros dos
+# pipelines (Construir sobrecualificación y Construir desplazamiento
+# venezolano).
 
 on:
   workflow_dispatch:
 
-# El paso nuevo hace un commit al repo. Sin este permiso, GitHub deniega el
-# push aunque el resto del workflow funcione perfecto.
 permissions:
   contents: write
 
 jobs:
-  explorar:
+  construir:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -20,7 +27,7 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Construir la pieza de remesas
+      - name: Construir la pieza
         run: cd pipeline && python remesas.py
 
       - name: Guardar los JSON para descargar
@@ -31,14 +38,12 @@ jobs:
           path: data/remesas-costo-latam/
           if-no-files-found: warn
 
-      # Sin este paso, crudo.json, limpio.json y metodo.md solo existen
-      # dentro de esta ejecución y desaparecen en 90 días. Cualquier otra
-      # pieza o herramienta que los necesite (como Instagram) no los
-      # encuentra, porque el checkout descarga el repo, no los artifacts.
       - name: Guardar los datos en el repositorio
         run: |
           git config user.name "cardinal-bot"
           git config user.email "actions@github.com"
           git add data/remesas-costo-latam/
-          git diff --staged --quiet && echo "Sin cambios en los datos." || git commit -m "Actualizar datos: remesas-costo-latam"
-          git push
+          git diff --staged --quiet && echo "Sin cambios en los datos." || {
+            git commit -m "Actualizar datos: remesas-costo-latam"
+            git push
+          }
