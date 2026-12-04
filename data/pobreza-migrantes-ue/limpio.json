@@ -1,0 +1,579 @@
+{
+  "conjunto": "ilc_peps05n",
+  "conjunto_nacimiento": "ilc_peps06n",
+  "edad": "Y_GE18",
+  "agregado": "EU27_2020",
+  "anio": "2025",
+  "anios": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "actualizado_fuente": "2026-10-20T23:00:00+0200",
+  "grupos": [
+    {
+      "id": "NAT",
+      "corto": "Nacionales",
+      "largo": "Ciudadanos del país donde viven"
+    },
+    {
+      "id": "EU27_2020_FOR",
+      "corto": "De otro país de la UE",
+      "largo": "Ciudadanos de otro Estado miembro"
+    },
+    {
+      "id": "NEU27_2020_FOR",
+      "corto": "De fuera de la UE",
+      "largo": "Ciudadanos de un país no comunitario"
+    }
+  ],
+  "serie": [
+    {
+      "anio": "2015",
+      "por_grupo": {
+        "NAT": 22.3,
+        "EU27_2020_FOR": 31.2,
+        "NEU27_2020_FOR": 49.9
+      },
+      "miles": {
+        "NAT": 74479,
+        "EU27_2020_FOR": 2020,
+        "NEU27_2020_FOR": 5000
+      },
+      "banderas": {
+        "EU27_2020_FOR": "u"
+      },
+      "brecha_extra_nat": 27.6
+    },
+    {
+      "anio": "2016",
+      "por_grupo": {
+        "NAT": 21.8,
+        "EU27_2020_FOR": 32.1,
+        "NEU27_2020_FOR": 50.5
+      },
+      "miles": {
+        "NAT": 72776,
+        "EU27_2020_FOR": 2209,
+        "NEU27_2020_FOR": 5428
+      },
+      "banderas": {
+        "EU27_2020_FOR": "u"
+      },
+      "brecha_extra_nat": 28.7
+    },
+    {
+      "anio": "2017",
+      "por_grupo": {
+        "NAT": 20.8,
+        "EU27_2020_FOR": 28.7,
+        "NEU27_2020_FOR": 49.1
+      },
+      "miles": {
+        "NAT": 69350,
+        "EU27_2020_FOR": 1961,
+        "NEU27_2020_FOR": 5333
+      },
+      "banderas": {
+        "EU27_2020_FOR": "u"
+      },
+      "brecha_extra_nat": 28.3
+    },
+    {
+      "anio": "2018",
+      "por_grupo": {
+        "NAT": 20.3,
+        "EU27_2020_FOR": 28.7,
+        "NEU27_2020_FOR": 45.4
+      },
+      "miles": {
+        "NAT": 67473,
+        "EU27_2020_FOR": 2061,
+        "NEU27_2020_FOR": 4980
+      },
+      "banderas": {
+        "EU27_2020_FOR": "u"
+      },
+      "brecha_extra_nat": 25.1
+    },
+    {
+      "anio": "2019",
+      "por_grupo": {
+        "NAT": 19.7,
+        "EU27_2020_FOR": 27.2,
+        "NEU27_2020_FOR": 45.4
+      },
+      "miles": {
+        "NAT": 65160,
+        "EU27_2020_FOR": 2003,
+        "NEU27_2020_FOR": 5238
+      },
+      "banderas": {
+        "EU27_2020_FOR": "u"
+      },
+      "brecha_extra_nat": 25.7
+    },
+    {
+      "anio": "2020",
+      "por_grupo": {
+        "NAT": 19.4,
+        "EU27_2020_FOR": 29.1,
+        "NEU27_2020_FOR": 48.5
+      },
+      "miles": {
+        "NAT": 63720,
+        "EU27_2020_FOR": 2844,
+        "NEU27_2020_FOR": 7643
+      },
+      "banderas": {
+        "EU27_2020_FOR": "u"
+      },
+      "brecha_extra_nat": 29.1
+    },
+    {
+      "anio": "2021",
+      "por_grupo": {
+        "NAT": 19.5,
+        "EU27_2020_FOR": 27.5,
+        "NEU27_2020_FOR": 48.5
+      },
+      "miles": {
+        "NAT": 64877,
+        "EU27_2020_FOR": 2766,
+        "NEU27_2020_FOR": 7768
+      },
+      "banderas": {},
+      "brecha_extra_nat": 29
+    },
+    {
+      "anio": "2022",
+      "por_grupo": {
+        "NAT": 19.3,
+        "EU27_2020_FOR": 27.6,
+        "NEU27_2020_FOR": 46.2
+      },
+      "miles": {
+        "NAT": 64124,
+        "EU27_2020_FOR": 2854,
+        "NEU27_2020_FOR": 7959
+      },
+      "banderas": {},
+      "brecha_extra_nat": 26.9
+    },
+    {
+      "anio": "2023",
+      "por_grupo": {
+        "NAT": 18.9,
+        "EU27_2020_FOR": 27.8,
+        "NEU27_2020_FOR": 45.4
+      },
+      "miles": {
+        "NAT": 62742,
+        "EU27_2020_FOR": 3047,
+        "NEU27_2020_FOR": 8493
+      },
+      "banderas": {},
+      "brecha_extra_nat": 26.5
+    },
+    {
+      "anio": "2024",
+      "por_grupo": {
+        "NAT": 18.5,
+        "EU27_2020_FOR": 26.9,
+        "NEU27_2020_FOR": 43.8
+      },
+      "miles": {
+        "NAT": 61360,
+        "EU27_2020_FOR": 3039,
+        "NEU27_2020_FOR": 9086
+      },
+      "banderas": {},
+      "brecha_extra_nat": 25.3
+    },
+    {
+      "anio": "2025",
+      "por_grupo": {
+        "NAT": 18.2,
+        "EU27_2020_FOR": 27.6,
+        "NEU27_2020_FOR": 45.3
+      },
+      "miles": {
+        "NAT": 60420,
+        "EU27_2020_FOR": 3099,
+        "NEU27_2020_FOR": 9776
+      },
+      "banderas": {},
+      "brecha_extra_nat": 27.1
+    }
+  ],
+  "paises": [
+    {
+      "geo": "ES",
+      "pais": "España",
+      "pais_fuente": "ES",
+      "extra_ue": 53.1,
+      "nacionales": 20.3,
+      "otros_ue": 36.3,
+      "brecha": 32.8,
+      "banderas": {}
+    },
+    {
+      "geo": "NL",
+      "pais": "Países Bajos",
+      "pais_fuente": "NL",
+      "extra_ue": 52.2,
+      "nacionales": 14.7,
+      "otros_ue": 20.4,
+      "brecha": 37.5,
+      "banderas": {}
+    },
+    {
+      "geo": "FR",
+      "pais": "Francia",
+      "pais_fuente": "FR",
+      "extra_ue": 50.1,
+      "nacionales": 17,
+      "otros_ue": 20.1,
+      "brecha": 33.1,
+      "banderas": {}
+    },
+    {
+      "geo": "AT",
+      "pais": "Austria",
+      "pais_fuente": "AT",
+      "extra_ue": 47.5,
+      "nacionales": 12.3,
+      "otros_ue": 32.2,
+      "brecha": 35.2,
+      "banderas": {}
+    },
+    {
+      "geo": "IT",
+      "pais": "Italia",
+      "pais_fuente": "IT",
+      "extra_ue": 45.5,
+      "nacionales": 19.9,
+      "otros_ue": 37.9,
+      "brecha": 25.6,
+      "banderas": {}
+    },
+    {
+      "geo": "DE",
+      "pais": "Alemania",
+      "pais_fuente": "DE",
+      "extra_ue": 45,
+      "nacionales": 17.7,
+      "otros_ue": 25.9,
+      "brecha": 27.3,
+      "banderas": {}
+    },
+    {
+      "geo": "SE",
+      "pais": "Suecia",
+      "pais_fuente": "SE",
+      "extra_ue": 43.9,
+      "nacionales": 15.1,
+      "otros_ue": 32.4,
+      "brecha": 28.8,
+      "banderas": {}
+    },
+    {
+      "geo": "BG",
+      "pais": "Bulgaria",
+      "pais_fuente": "BG",
+      "extra_ue": 42.5,
+      "nacionales": 28.1,
+      "otros_ue": null,
+      "brecha": 14.4,
+      "banderas": {
+        "extra_ue": "u"
+      }
+    },
+    {
+      "geo": "EL",
+      "pais": "Grecia",
+      "pais_fuente": "EL",
+      "extra_ue": 42.5,
+      "nacionales": 26.3,
+      "otros_ue": 24.2,
+      "brecha": 16.2,
+      "banderas": {}
+    },
+    {
+      "geo": "BE",
+      "pais": "Bélgica",
+      "pais_fuente": "BE",
+      "extra_ue": 39.1,
+      "nacionales": 14,
+      "otros_ue": 24.8,
+      "brecha": 25.1,
+      "banderas": {}
+    },
+    {
+      "geo": "LV",
+      "pais": "Letonia",
+      "pais_fuente": "LV",
+      "extra_ue": 38,
+      "nacionales": 24.7,
+      "otros_ue": 29.7,
+      "brecha": 13.3,
+      "banderas": {
+        "otros_ue": "u"
+      }
+    },
+    {
+      "geo": "FI",
+      "pais": "Finlandia",
+      "pais_fuente": "FI",
+      "extra_ue": 38,
+      "nacionales": 16.1,
+      "otros_ue": 27,
+      "brecha": 21.9,
+      "banderas": {}
+    },
+    {
+      "geo": "DK",
+      "pais": "Dinamarca",
+      "pais_fuente": "DK",
+      "extra_ue": 37.4,
+      "nacionales": 17.6,
+      "otros_ue": 25.5,
+      "brecha": 19.8,
+      "banderas": {}
+    },
+    {
+      "geo": "SK",
+      "pais": "Eslovaquia",
+      "pais_fuente": "SK",
+      "extra_ue": 36.4,
+      "nacionales": 15.1,
+      "otros_ue": 0,
+      "brecha": 21.3,
+      "banderas": {
+        "extra_ue": "bu",
+        "nacionales": "b",
+        "otros_ue": "bu"
+      }
+    },
+    {
+      "geo": "EE",
+      "pais": "Estonia",
+      "pais_fuente": "EE",
+      "extra_ue": 35.8,
+      "nacionales": 19.9,
+      "otros_ue": 23.4,
+      "brecha": 15.9,
+      "banderas": {}
+    },
+    {
+      "geo": "CY",
+      "pais": "Chipre",
+      "pais_fuente": "CY",
+      "extra_ue": 34.4,
+      "nacionales": 16,
+      "otros_ue": 16.1,
+      "brecha": 18.4,
+      "banderas": {}
+    },
+    {
+      "geo": "RO",
+      "pais": "Rumanía",
+      "pais_fuente": "RO",
+      "extra_ue": 31.5,
+      "nacionales": 26.2,
+      "otros_ue": null,
+      "brecha": 5.3,
+      "banderas": {
+        "extra_ue": "u"
+      }
+    },
+    {
+      "geo": "HR",
+      "pais": "Croacia",
+      "pais_fuente": "HR",
+      "extra_ue": 30.4,
+      "nacionales": 21.7,
+      "otros_ue": 29.6,
+      "brecha": 8.7,
+      "banderas": {
+        "otros_ue": "u"
+      }
+    },
+    {
+      "geo": "MT",
+      "pais": "Malta",
+      "pais_fuente": "MT",
+      "extra_ue": 29.7,
+      "nacionales": 15.8,
+      "otros_ue": 12.9,
+      "brecha": 13.9,
+      "banderas": {}
+    },
+    {
+      "geo": "PT",
+      "pais": "Portugal",
+      "pais_fuente": "PT",
+      "extra_ue": 28.3,
+      "nacionales": 18,
+      "otros_ue": 15.4,
+      "brecha": 10.3,
+      "banderas": {}
+    },
+    {
+      "geo": "LT",
+      "pais": "Lituania",
+      "pais_fuente": "LT",
+      "extra_ue": 27.9,
+      "nacionales": 27.7,
+      "otros_ue": null,
+      "brecha": 0.2,
+      "banderas": {
+        "extra_ue": "p",
+        "nacionales": "p"
+      }
+    },
+    {
+      "geo": "LU",
+      "pais": "Luxemburgo",
+      "pais_fuente": "LU",
+      "extra_ue": 27.7,
+      "nacionales": 12.6,
+      "otros_ue": 19.6,
+      "brecha": 15.1,
+      "banderas": {
+        "extra_ue": "b",
+        "nacionales": "b",
+        "otros_ue": "b"
+      }
+    },
+    {
+      "geo": "IE",
+      "pais": "Irlanda",
+      "pais_fuente": "IE",
+      "extra_ue": 26.3,
+      "nacionales": 15.8,
+      "otros_ue": 25,
+      "brecha": 10.5,
+      "banderas": {}
+    },
+    {
+      "geo": "SI",
+      "pais": "Eslovenia",
+      "pais_fuente": "SI",
+      "extra_ue": 24.7,
+      "nacionales": 15.5,
+      "otros_ue": 20,
+      "brecha": 9.2,
+      "banderas": {}
+    },
+    {
+      "geo": "CZ",
+      "pais": "Chequia",
+      "pais_fuente": "CZ",
+      "extra_ue": 20.7,
+      "nacionales": 10.3,
+      "otros_ue": 12.6,
+      "brecha": 10.4,
+      "banderas": {}
+    },
+    {
+      "geo": "PL",
+      "pais": "Polonia",
+      "pais_fuente": "PL",
+      "extra_ue": 13.5,
+      "nacionales": 14.9,
+      "otros_ue": 11.3,
+      "brecha": -1.4,
+      "banderas": {
+        "otros_ue": "u"
+      }
+    },
+    {
+      "geo": "HU",
+      "pais": "Hungría",
+      "pais_fuente": "HU",
+      "extra_ue": 13.2,
+      "nacionales": 18.5,
+      "otros_ue": 15.7,
+      "brecha": -5.3,
+      "banderas": {
+        "extra_ue": "u",
+        "otros_ue": "u"
+      }
+    }
+  ],
+  "sin_dato": [],
+  "contraste_nacimiento": [
+    {
+      "id": "NAT",
+      "etiqueta_ciudadania": "Nacionales",
+      "etiqueta_nacimiento": "Nacidos en el país",
+      "por_ciudadania": 18.2,
+      "por_nacimiento": 17.6,
+      "diferencia": 0.6
+    },
+    {
+      "id": "EU27_2020_FOR",
+      "etiqueta_ciudadania": "De otro país de la UE",
+      "etiqueta_nacimiento": "Nacidos en otro país de la UE",
+      "por_ciudadania": 27.6,
+      "por_nacimiento": 24.3,
+      "diferencia": 3.3
+    },
+    {
+      "id": "NEU27_2020_FOR",
+      "etiqueta_ciudadania": "De fuera de la UE",
+      "etiqueta_nacimiento": "Nacidos fuera de la UE",
+      "por_ciudadania": 45.3,
+      "por_nacimiento": 38.9,
+      "diferencia": 6.4
+    }
+  ],
+  "por_edad": [
+    {
+      "codigo": "Y16-29",
+      "etiqueta": "16 a 29 años",
+      "extra_ue": 49.7,
+      "nacionales": 21.2,
+      "brecha": 28.5,
+      "bandera_extra_ue": null
+    },
+    {
+      "codigo": "Y25-54",
+      "etiqueta": "25 a 54 años",
+      "extra_ue": 41.7,
+      "nacionales": 16.8,
+      "brecha": 24.9,
+      "bandera_extra_ue": null
+    },
+    {
+      "codigo": "Y_GE18",
+      "etiqueta": "18 años o más (referencia)",
+      "extra_ue": 45.3,
+      "nacionales": 18.2,
+      "brecha": 27.1,
+      "bandera_extra_ue": null
+    },
+    {
+      "codigo": "Y_GE65",
+      "etiqueta": "65 años o más",
+      "extra_ue": 54.3,
+      "nacionales": 17.8,
+      "brecha": 36.5,
+      "bandera_extra_ue": "u"
+    }
+  ],
+  "banderas_leyenda": {
+    "b": "Ruptura en la serie temporal.",
+    "p": "Dato provisional.",
+    "u": "Baja fiabilidad (muestra pequeña en la encuesta)."
+  }
+}

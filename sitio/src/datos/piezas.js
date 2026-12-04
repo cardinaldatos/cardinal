@@ -33,6 +33,17 @@
 
 export const PIEZAS = [
   {
+    slug: "pobreza-migrantes-ue",
+    titulo: "Vivir al borde",
+    resumen:
+      "Casi la mitad de las personas adultas de fuera de la UE vive en riesgo de pobreza o exclusión social, más del doble que los nacionales. Con las banderas de fiabilidad de cada país y el contraste frente al criterio de país de nacimiento.",
+    fuente: "Eurostat",
+    anio: "2025",
+    publicado: "2026-12-04",
+    metodo: "pobreza-migrantes-ue",
+    script: "pipeline/pobreza_ue.py",
+  },
+  {
     slug: "remesas-costo-latam",
     titulo: "Cuánto se queda en el camino",
     resumen:

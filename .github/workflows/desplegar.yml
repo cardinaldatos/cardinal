@@ -39,6 +39,7 @@ on:
       - "Construir desplazamiento venezolano"
       - "Construir sobrecualificación"
       - "Construir remesas"
+      - "Construir pobreza UE"
     types: [completed]
     branches: [main]
 

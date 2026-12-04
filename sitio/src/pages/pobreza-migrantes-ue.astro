@@ -1,0 +1,217 @@
+---
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import Base from "../layouts/Base.astro";
+import PobrezaMigrantesUe from "../components/PobrezaMigrantesUe.jsx";
+import Relacionado from "../components/Relacionado.astro";
+
+const rutaDatos = path.join(process.cwd(), "..", "data", "pobreza-migrantes-ue", "limpio.json");
+const datos = JSON.parse(await readFile(rutaDatos, "utf-8"));
+
+const ultimo = datos.serie[datos.serie.length - 1];
+const extra = ultimo.por_grupo.NEU27_2020_FOR;
+const nat = ultimo.por_grupo.NAT;
+const coma = (v) =>
+  Number(v).toLocaleString("es", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+---
+
+<Base
+  titulo="Vivir al borde"
+  tituloSeo="Riesgo de pobreza de migrantes en Europa (Eurostat): vivir al borde"
+  descripcion={`El ${coma(extra)} % de las personas adultas de fuera de la UE vive en riesgo de pobreza o exclusión social, frente al ${coma(nat)} % de los nacionales. Datos de Eurostat (${datos.conjunto}), ${datos.anio}.`}
+>
+  <PobrezaMigrantesUe client:load datos={datos} />
+  <Relacionado slug="pobreza-migrantes-ue" fondo="oscuro" />
+</Base>
+
+<style is:global>
+  .deslizador-cab {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 6px;
+  }
+
+  .deslizador-cab .etiqueta {
+    margin-bottom: 0;
+  }
+
+  .anio-activo {
+    font-family: var(--fuente-cifra);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--texto);
+  }
+
+  .deslizador-extremos {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--fuente-cifra);
+    font-size: 10.5px;
+    color: var(--pizarra);
+    margin-top: 4px;
+  }
+
+  .tarjeta-oscura {
+    background: var(--superficie);
+    border: 1px solid var(--linea);
+    padding: 22px 20px 20px;
+  }
+
+  .lectura-pob {
+    font-size: 14.5px;
+    line-height: 1.45;
+    margin: 0 0 18px;
+    max-width: 46ch;
+    color: var(--texto);
+  }
+
+  .lectura-pob .dato-central {
+    margin-bottom: 6px;
+  }
+
+  .comparativa-anio {
+    margin-bottom: 18px;
+  }
+
+  .resumen-cifras .caja {
+    background: var(--fondo);
+  }
+
+  /* Ejes de brecha por país */
+  .leyenda-ejes {
+    display: flex;
+    gap: 18px;
+    font-size: 11.5px;
+    color: var(--texto-2);
+    margin-bottom: 14px;
+  }
+
+  .muestra-punto {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: -1px;
+  }
+
+  .muestra-punto.ref {
+    background: var(--fondo);
+    border: 1.5px solid var(--texto);
+  }
+
+  .muestra-punto.pri {
+    background: var(--texto);
+  }
+
+  .eje-pais {
+    margin-bottom: 16px;
+  }
+
+  .eje-cab {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+
+  .eje-nombre {
+    color: var(--texto);
+    font-weight: 500;
+  }
+
+  .eje-resumen {
+    font-family: var(--fuente-cifra);
+    font-size: 11px;
+    color: var(--texto-2);
+    white-space: nowrap;
+  }
+
+  .puente-inverso {
+    background: var(--pizarra);
+  }
+
+  .valor-izq {
+    transform: translateX(-100%);
+    margin-left: -6px;
+  }
+
+  .valor-der {
+    transform: translateX(0);
+    margin-left: 6px;
+  }
+
+  .bandera {
+    display: inline-block;
+    font-family: var(--fuente-cifra);
+    font-size: 10px;
+    color: var(--acento);
+    margin-left: 6px;
+    letter-spacing: 0.04em;
+  }
+
+  .btn-expandir {
+    margin-top: 6px;
+  }
+
+  .detalle-banderas strong {
+    color: var(--texto);
+    font-weight: 600;
+  }
+
+  .lista-banderas {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+    display: grid;
+    gap: 4px;
+  }
+
+  .lista-banderas code {
+    font-family: var(--fuente-cifra);
+    color: var(--acento);
+    margin-right: 4px;
+  }
+
+  /* Barras dobles para contraste de criterio y edades */
+  .contraste-fila,
+  .edad-fila {
+    margin-bottom: 14px;
+  }
+
+  .pista-doble {
+    height: 20px;
+  }
+
+  .pista-doble .relleno.tenue {
+    position: absolute;
+    inset: 0 auto 0 0;
+    background: var(--linea);
+  }
+
+  .pista-doble .relleno.encima {
+    position: absolute;
+    left: 0;
+    top: 4px;
+    height: 12px;
+  }
+
+  .barra-pie {
+    font-size: 11px;
+    color: var(--pizarra);
+    margin: 4px 0 0;
+  }
+
+  .pie a {
+    color: inherit;
+    text-decoration-color: var(--pizarra);
+    text-underline-offset: 3px;
+  }
+
+  .pie a:hover {
+    text-decoration-color: var(--rojo);
+  }
+</style>

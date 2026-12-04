@@ -1,0 +1,44 @@
+name: Construir pobreza UE
+
+# Construye los datos de la pieza «Vivir al borde» (riesgo de pobreza o
+# exclusión social en la UE por ciudadanía y contraste por país de
+# nacimiento) desde el API de Eurostat y los confirma al repositorio.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Construir la pieza
+        run: cd pipeline && python pobreza_ue.py
+
+      - name: Guardar los JSON para descargar
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: pobreza-migrantes-ue
+          path: data/pobreza-migrantes-ue/
+          if-no-files-found: warn
+
+      - name: Guardar los datos en el repositorio
+        run: |
+          git config user.name "cardinal-bot"
+          git config user.email "actions@github.com"
+          git add data/pobreza-migrantes-ue/
+          git diff --staged --quiet && echo "Sin cambios en los datos." || {
+            git commit -m "Actualizar datos: pobreza-migrantes-ue"
+            git push
+          }

@@ -395,6 +395,71 @@ async function auditarDesplazamiento() {
   }
 }
 
+async function auditarPobrezaUe() {
+  const ruta = enRaiz("data", "pobreza-migrantes-ue", "limpio.json");
+  if (!(await existe(ruta))) return;
+
+  const d = await leerJson(ruta);
+
+  for (const s of d.serie ?? []) {
+    const neu = s.por_grupo?.NEU27_2020_FOR;
+    const nat = s.por_grupo?.NAT;
+    if (neu !== null && neu !== undefined && nat !== null && nat !== undefined && s.brecha_extra_nat !== null) {
+      const esperado = neu - nat;
+      if (Math.abs(esperado - s.brecha_extra_nat) > 0.06) {
+        error(
+          "datos",
+          `pobreza UE (${s.anio}): brecha declarada ${s.brecha_extra_nat}; ${neu} − ${nat} = ${esperado.toFixed(1)}`
+        );
+      }
+    }
+  }
+
+  for (const p of d.paises ?? []) {
+    if (p.nacionales !== null && p.brecha !== null) {
+      const esperado = p.extra_ue - p.nacionales;
+      if (Math.abs(esperado - p.brecha) > 0.06) {
+        error(
+          "datos",
+          `pobreza UE (${p.pais}): brecha declarada ${p.brecha}; ${p.extra_ue} − ${p.nacionales} = ${esperado.toFixed(1)}`
+        );
+      }
+    }
+    if (!p.pais_fuente) {
+      aviso("datos", `pobreza UE: ${p.geo} no conserva pais_fuente`);
+    }
+  }
+
+  const totalUe = (d.paises ?? []).length + (d.sin_dato ?? []).length;
+  if (totalUe !== 27) {
+    error("datos", `pobreza UE: suma de países (${totalUe}) no coincide con los 27 Estados miembros`);
+  }
+
+  for (const c of d.contraste_nacimiento ?? []) {
+    if (c.por_ciudadania !== null && c.por_nacimiento !== null && c.diferencia !== null) {
+      const esperado = c.por_ciudadania - c.por_nacimiento;
+      if (Math.abs(esperado - c.diferencia) > 0.06) {
+        error(
+          "datos",
+          `pobreza UE (contraste ${c.id}): diferencia declarada ${c.diferencia}, esperado ${esperado.toFixed(1)}`
+        );
+      }
+    }
+  }
+
+  for (const e of d.por_edad ?? []) {
+    if (e.extra_ue !== null && e.nacionales !== null && e.brecha !== null) {
+      const esperado = e.extra_ue - e.nacionales;
+      if (Math.abs(esperado - e.brecha) > 0.06) {
+        error(
+          "datos",
+          `pobreza UE (edad ${e.codigo}): brecha declarada ${e.brecha}, esperado ${esperado.toFixed(1)}`
+        );
+      }
+    }
+  }
+}
+
 /* ==========================================================================
    5. ENLACES INTERNOS
 
@@ -570,6 +635,7 @@ async function main() {
   await auditarRemesas();
   await auditarSobrecualificacion();
   await auditarDesplazamiento();
+  await auditarPobrezaUe();
   await auditarEnlaces();
   await auditarReglaDeOro(piezas, notas);
 
