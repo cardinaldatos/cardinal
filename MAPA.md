@@ -32,9 +32,9 @@ contenido del árbol, así que dos huellas distintas son dos árboles
 distintos.
 
 
-**85 archivos indexados, 1479071 bytes en total.**
+**92 archivos indexados, 1612909 bytes en total.**
 
-**Huella del repositorio: `af0ed3d47794bf43`**
+**Huella del repositorio: `60bfc99efce0a682`**
 
 
 ## Raíz
@@ -54,18 +54,19 @@ distintos.
 - [acnur.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/acnur.yml) — 2257 B · `3c1b693c`
 - [auditar.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/auditar.yml) — 1851 B · `9c9fb825`
 - [datos.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/datos.yml) — 711 B · `1eaf4f6d`
-- [desplegar.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/desplegar.yml) — 5876 B · `c12fe974`
+- [desplegar.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/desplegar.yml) — 5907 B · `880485a4`
 - [explorar-acnur.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/explorar-acnur.yml) — 1508 B · `58bda68c`
 - [explorar-eurostat.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/explorar-eurostat.yml) — 1206 B · `f4dea115`
 - [generar-lockfiles.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/generar-lockfiles.yml) — 1810 B · `f00bc72a`
 - [instagram.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/instagram.yml) — 1254 B · `339a392f`
 - [mapa.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/mapa.yml) — 1691 B · `ffeba6e6`
+- [pobreza-ue.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/pobreza-ue.yml) — 1231 B · `22da2cd1`
 - [remesas.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/remesas.yml) — 1408 B · `4770afe5`
 - [sobrecualificacion.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/sobrecualificacion.yml) — 1466 B · `238de87a`
 
 ## `auditoria/`
 
-- [auditar.mjs](https://github.com/cardinaldatos/cardinal/blob/main/auditoria/auditar.mjs) — 22908 B · `5f15fbaf`
+- [auditar.mjs](https://github.com/cardinaldatos/cardinal/blob/main/auditoria/auditar.mjs) — 25123 B · `11182f54`
 
 ## `data/`
 
@@ -76,6 +77,12 @@ distintos.
 - [crudo.json](https://github.com/cardinaldatos/cardinal/blob/main/data/desplazamiento-venezolano/crudo.json) — 537612 B · `7a250b41`
 - [limpio.json](https://github.com/cardinaldatos/cardinal/blob/main/data/desplazamiento-venezolano/limpio.json) — 42843 B · `7d82ccc6`
 - [metodo.md](https://github.com/cardinaldatos/cardinal/blob/main/data/desplazamiento-venezolano/metodo.md) — 4518 B · `98877142`
+
+## `data/pobreza-migrantes-ue/`
+
+- [crudo.json](https://github.com/cardinaldatos/cardinal/blob/main/data/pobreza-migrantes-ue/crudo.json) — 73955 B · `66ba336c`
+- [limpio.json](https://github.com/cardinaldatos/cardinal/blob/main/data/pobreza-migrantes-ue/limpio.json) — 11904 B · `e3896057`
+- [metodo.md](https://github.com/cardinaldatos/cardinal/blob/main/data/pobreza-migrantes-ue/metodo.md) — 2852 B · `1a13648d`
 
 ## `data/remesas-costo-latam/`
 
@@ -109,6 +116,7 @@ distintos.
 - [explorar_rpw.py](https://github.com/cardinaldatos/cardinal/blob/main/pipeline/explorar_rpw.py) — 3701 B · `d736855d`
 - [mapa.py](https://github.com/cardinaldatos/cardinal/blob/main/pipeline/mapa.py) — 8623 B · `15b7827a`
 - [og.py](https://github.com/cardinaldatos/cardinal/blob/main/pipeline/og.py) — 7466 B · `df95f895`
+- [pobreza_ue.py](https://github.com/cardinaldatos/cardinal/blob/main/pipeline/pobreza_ue.py) — 16469 B · `163e8131`
 - [remesas.py](https://github.com/cardinaldatos/cardinal/blob/main/pipeline/remesas.py) — 12369 B · `0cb4090d`
 - [sobrecualificacion.py](https://github.com/cardinaldatos/cardinal/blob/main/pipeline/sobrecualificacion.py) — 10439 B · `fbce478a`
 - [verificar.py](https://github.com/cardinaldatos/cardinal/blob/main/pipeline/verificar.py) — 6281 B · `671ecae9`
@@ -139,6 +147,7 @@ distintos.
 ## `sitio/src/components/`
 
 - [DesplazamientoVenezolano.jsx](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/DesplazamientoVenezolano.jsx) — 22804 B · `60adcc92`
+- [PobrezaMigrantesUe.jsx](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/PobrezaMigrantesUe.jsx) — 20335 B · `66923e0b`
 - [Relacionado.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/Relacionado.astro) — 3846 B · `1a0c3fc4`
 - [RemesasCostoLatam.jsx](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/RemesasCostoLatam.jsx) — 7978 B · `ae7f7338`
 - [TituloNoCruza.jsx](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/TituloNoCruza.jsx) — 12866 B · `e52ca96d`
@@ -147,7 +156,7 @@ distintos.
 
 - [correcciones.js](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/datos/correcciones.js) — 11205 B · `b931d5e4`
 - [notas.js](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/datos/notas.js) — 3060 B · `311a0d62`
-- [piezas.js](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/datos/piezas.js) — 3168 B · `7f2e596b`
+- [piezas.js](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/datos/piezas.js) — 3649 B · `1859b76f`
 
 ## `sitio/src/layouts/`
 
@@ -162,6 +171,7 @@ distintos.
 - [index.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/index.astro) — 3932 B · `855279ae`
 - [licencia.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/licencia.astro) — 13625 B · `35437be9`
 - [metodo.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/metodo.astro) — 18237 B · `4dd60187`
+- [pobreza-migrantes-ue.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/pobreza-migrantes-ue.astro) — 4365 B · `8b55d569`
 - [remesas-costo-latam.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/remesas-costo-latam.astro) — 1710 B · `813b80aa`
 - [rss.xml.js](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/rss.xml.js) — 5155 B · `5bb4ffbe`
 - [sitemap.xml.js](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/sitemap.xml.js) — 3407 B · `78e79cae`
