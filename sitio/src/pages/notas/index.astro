@@ -55,11 +55,14 @@ const notas = notasPorFecha().map((n) => ({
               <p class="cejilla origen">Nota</p>
               <h3><a href={`/notas/${nota.slug}/`}>{nota.titulo}</a></h3>
               <p class="resumen">{nota.resumen}</p>
-              {pieza && (
-                <p class="vinculo">
-                  Sale de <a href={`/${pieza.slug}/`}>{pieza.titulo}</a>
-                </p>
-              )}
+              <div class="acciones-nota">
+                <a class="cta-nota" href={`/notas/${nota.slug}/`}>Leer nota →</a>
+                {pieza && (
+                  <span class="vinculo">
+                    Sale de <a href={`/${pieza.slug}/`}>{pieza.titulo}</a>
+                  </span>
+                )}
+              </div>
             </article>
           ))
         }
@@ -116,11 +119,33 @@ const notas = notasPorFecha().map((n) => ({
     max-width: 48ch;
   }
 
+  .acciones-nota {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 18px;
+    margin-top: 12px;
+  }
+
+  .cta-nota {
+    font-family: var(--fuente-cifra);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--rojo);
+    text-decoration: none;
+    letter-spacing: 0.03em;
+  }
+
+  .cta-nota:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
   .vinculo {
     font-size: 12px;
     line-height: 1.6;
     color: var(--pizarra);
-    margin: 8px 0 0;
+    margin: 0;
   }
 
   .vinculo a {

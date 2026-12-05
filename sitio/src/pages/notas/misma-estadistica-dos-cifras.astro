@@ -118,11 +118,12 @@ const pieza = PIEZAS.find((p) => p.slug === nota.pieza);
         pieza && (
           <div class="bloque">
             <h2>La pieza de la que salió esta nota</h2>
-            <article class="entrada">
+            <a class="tarjeta-pieza" href={`/${pieza.slug}/`}>
               <p class="cejilla origen">{pieza.fuente} · Datos de {pieza.anio}</p>
-              <h3><a href={`/${pieza.slug}/`}>{pieza.titulo}</a></h3>
+              <h3>{pieza.titulo}</h3>
               <p class="resumen">{pieza.resumen}</p>
-            </article>
+              <span class="cta-pieza">Abrir pieza interactiva <span class="flecha" aria-hidden="true">→</span></span>
+            </a>
             <p class="enlaces">
               <a href="/metodo/">Cómo se hizo</a>
               <a href="/notas/">Todas las notas</a>
@@ -144,39 +145,71 @@ const pieza = PIEZAS.find((p) => p.slug === nota.pieza);
     max-width: 52ch;
   }
 
-  .entrada {
-    border-top: 1px solid var(--linea);
-    padding: 18px 0 6px;
+  .tarjeta-pieza {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: var(--superficie);
+    border: 1px solid var(--linea);
+    border-left: 3px solid var(--rojo);
+    padding: 16px 18px;
+    transition: border-color 0.15s;
+  }
+
+  .tarjeta-pieza:hover,
+  .tarjeta-pieza:focus-visible {
+    border-color: var(--rojo);
+    outline: none;
+  }
+
+  .tarjeta-pieza:focus-visible {
+    outline: 2px solid var(--rojo);
+    outline-offset: 2px;
   }
 
   .origen {
-    margin-bottom: 8px;
+    margin-bottom: 6px;
   }
 
-  .entrada h3 {
+  .tarjeta-pieza h3 {
     font-family: var(--fuente-titular);
     font-weight: 700;
     font-size: 17px;
     margin: 0 0 8px;
     letter-spacing: -0.01em;
+    transition: color 0.15s;
   }
 
-  .entrada h3 a {
-    color: inherit;
-    text-decoration-color: var(--pizarra);
-    text-underline-offset: 4px;
-  }
-
-  .entrada h3 a:hover {
-    text-decoration-color: var(--rojo);
+  .tarjeta-pieza:hover h3 {
+    color: var(--rojo);
   }
 
   .resumen {
     font-size: 13px;
     line-height: 1.6;
     color: var(--texto-2);
-    margin: 0;
-    max-width: 48ch;
+    margin: 0 0 12px;
+    max-width: 50ch;
+  }
+
+  .cta-pieza {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--fuente-cifra);
+    font-size: 11.5px;
+    font-weight: 500;
+    color: var(--rojo);
+    letter-spacing: 0.03em;
+  }
+
+  .cta-pieza .flecha {
+    display: inline-block;
+    transition: transform 0.15s;
+  }
+
+  .tarjeta-pieza:hover .cta-pieza .flecha {
+    transform: translateX(3px);
   }
 
   .enlaces {

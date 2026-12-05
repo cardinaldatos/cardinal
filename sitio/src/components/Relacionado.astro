@@ -32,13 +32,12 @@ const otrasPiezas = piezasPorFecha().filter((p) => p.slug !== slug);
               : "Notas sobre este indicador"}
           </h2>
           {notasRelacionadas.map((n) => (
-            <article class="rel-entrada">
+            <a class="rel-tarjeta rel-nota" href={`/notas/${n.slug}/`}>
               <p class="cejilla rel-origen">Nota</p>
-              <h3>
-                <a href={`/notas/${n.slug}/`}>{n.titulo}</a>
-              </h3>
+              <h3>{n.titulo}</h3>
               <p class="rel-resumen">{n.resumen}</p>
-            </article>
+              <span class="rel-cta">Leer nota <span class="flecha" aria-hidden="true">→</span></span>
+            </a>
           ))}
         </div>
       )
@@ -49,15 +48,14 @@ const otrasPiezas = piezasPorFecha().filter((p) => p.slug !== slug);
         <div class="rel-bloque">
           <h2>Otras piezas</h2>
           {otrasPiezas.map((p) => (
-            <article class="rel-entrada">
+            <a class="rel-tarjeta" href={`/${p.slug}/`}>
               <p class="cejilla rel-origen">
                 {p.fuente} · {p.anio}
               </p>
-              <h3>
-                <a href={`/${p.slug}/`}>{p.titulo}</a>
-              </h3>
+              <h3>{p.titulo}</h3>
               <p class="rel-resumen">{p.resumen}</p>
-            </article>
+              <span class="rel-cta">Abrir pieza <span class="flecha" aria-hidden="true">→</span></span>
+            </a>
           ))}
         </div>
       )
@@ -96,39 +94,79 @@ const otrasPiezas = piezasPorFecha().filter((p) => p.slug !== slug);
     letter-spacing: -0.015em;
   }
 
-  .rel-entrada {
-    border-top: 1px solid var(--linea);
-    padding: 14px 0 4px;
+  .rel-tarjeta {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: var(--superficie);
+    border: 1px solid var(--linea);
+    padding: 16px 18px;
+    margin-bottom: 12px;
+    transition: border-color 0.15s;
+  }
+
+  .rel-tarjeta:last-child {
+    margin-bottom: 0;
+  }
+
+  .rel-tarjeta.rel-nota {
+    border-left: 3px solid var(--rojo);
+  }
+
+  .rel-tarjeta:hover,
+  .rel-tarjeta:focus-visible {
+    border-color: var(--rojo);
+    outline: none;
+  }
+
+  .rel-tarjeta:focus-visible {
+    outline: 2px solid var(--rojo);
+    outline-offset: 2px;
   }
 
   .rel-origen {
     margin-bottom: 6px;
   }
 
-  .rel-entrada h3 {
+  .rel-tarjeta h3 {
     font-family: var(--fuente-titular);
     font-weight: 700;
-    font-size: 15.5px;
+    font-size: 16px;
     margin: 0 0 6px;
     letter-spacing: -0.01em;
+    transition: color 0.15s;
   }
 
-  .rel-entrada h3 a {
-    color: inherit;
-    text-decoration-color: var(--pizarra);
-    text-underline-offset: 4px;
-  }
-
-  .rel-entrada h3 a:hover {
-    text-decoration-color: var(--rojo);
+  .rel-tarjeta:hover h3 {
+    color: var(--rojo);
   }
 
   .rel-resumen {
     font-size: 12.5px;
     line-height: 1.55;
     color: var(--texto-2);
-    margin: 0 0 8px;
-    max-width: 50ch;
+    margin: 0 0 12px;
+    max-width: 52ch;
+  }
+
+  .rel-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--fuente-cifra);
+    font-size: 11.5px;
+    font-weight: 500;
+    color: var(--rojo);
+    letter-spacing: 0.03em;
+  }
+
+  .rel-cta .flecha {
+    display: inline-block;
+    transition: transform 0.15s;
+  }
+
+  .rel-tarjeta:hover .rel-cta .flecha {
+    transform: translateX(3px);
   }
 
   .rel-nav {
