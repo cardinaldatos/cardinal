@@ -41,6 +41,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ESTRICTO = process.argv.includes("--estricto");
+const PERMITIR_FUTURO = process.env.CARDINAL_PERMITIR_FUTURO === "1";
 
 const errores = [];
 const avisos = [];
@@ -87,7 +88,7 @@ async function auditarPiezas(piezas) {
   for (const p of piezas) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(p.publicado)) {
       error("piezas", `«${p.slug}» tiene una fecha mal formada: ${p.publicado}`);
-    } else if (p.publicado > hoy) {
+    } else if (p.publicado > hoy && !PERMITIR_FUTURO) {
       error("piezas", `«${p.slug}» dice publicarse el ${p.publicado}, que es futuro`);
     }
 
@@ -137,7 +138,7 @@ async function auditarNotas(notas, slugsPiezas) {
   for (const n of notas) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(n.publicado)) {
       error("notas", `«${n.slug}» tiene una fecha mal formada: ${n.publicado}`);
-    } else if (n.publicado > hoy) {
+    } else if (n.publicado > hoy && !PERMITIR_FUTURO) {
       error("notas", `«${n.slug}» dice publicarse el ${n.publicado}, que es futuro`);
     }
 

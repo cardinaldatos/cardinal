@@ -36,7 +36,17 @@ jobs:
       # que vienen con Node. Nada que instalar y nada que actualizar.
       # Modo estricto activado: cualquier cifra a mano o campo faltante
       # tumba la ejecución antes de mezclar.
+      # En PRs programados (rama `programado/...` o etiqueta `publicar:...`)
+      # se permite fecha de publicación futura hasta el día del merge.
       - name: Auditar
+        env:
+          CARDINAL_PERMITIR_FUTURO: >-
+            ${{
+              github.event_name == 'pull_request' && (
+                startsWith(github.head_ref, 'programado/') ||
+                contains(join(github.event.pull_request.labels.*.name, ','), 'publicar:')
+              ) && '1' || '0'
+            }}
         run: node auditoria/auditar.mjs --estricto
 
   # Comprueba que el sitio compila antes de mezclar un PR (incluidos los de

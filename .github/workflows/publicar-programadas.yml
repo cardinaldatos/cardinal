@@ -1,0 +1,138 @@
+name: Publicar piezas programadas
+
+# Publica automáticamente Pull Requests listos cuando llega su fecha.
+#
+# CÓMO PROGRAMAR UNA PIEZA O NOTA:
+#   1. Sube la pieza lista a una rama y abre un Pull Request hacia `main`
+#      (sin marcarlo como borrador / draft).
+#   2. Indica la fecha de publicación de cualquiera de estas dos formas:
+#        - Nombre de rama: `programado/AAAA-MM-DD-tema`
+#        - Etiqueta en el PR: `publicar:AAAA-MM-DD` (tiene prioridad si
+#          existen ambas, útil para reprogramar desde GitHub sin tocar git)
+#   3. Todos los días a las 08:00 hora Venezuela (12:00 UTC), este workflow
+#      revisa si hay PRs cuya fecha ya llegó, ejecuta la auditoría estricta
+#      y compila el sitio. Si todo pasa, mezcla a `main`, borra la rama y
+#      dispara `desplegar.yml` para publicar en cardinaldatos.org.
+
+on:
+  schedule:
+    # 12:00 UTC = 08:00 hora de Venezuela (UTC-4), todos los días.
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: Revisar y publicar PRs vencidos hoy
+        id: revisar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ASTRO_TELEMETRY_DISABLED: "1"
+        run: |
+          set -euo pipefail
+
+          HOY=$(TZ="America/Caracas" date +%Y-%m-%d)
+          echo "Fecha actual (America/Caracas): $HOY"
+
+          PRS_JSON=$(gh pr list --base main --state open --json number,headRefName,isDraft,labels,title)
+
+          PENDIENTES=$(node -e '
+            const hoy = process.argv[1];
+            const prs = JSON.parse(process.argv[2]);
+            const reEtiqueta = /^publicar:(\d{4}-\d{2}-\d{2})$/;
+            const reRama = /^programado\/(\d{4}-\d{2}-\d{2})(?:[-/].*)?$/;
+
+            const listos = [];
+            for (const pr of prs) {
+              if (pr.isDraft) continue;
+              let fecha = null;
+              for (const l of pr.labels || []) {
+                const m = l.name.match(reEtiqueta);
+                if (m) { fecha = m[1]; break; }
+              }
+              if (!fecha) {
+                const m = (pr.headRefName || "").match(reRama);
+                if (m) fecha = m[1];
+              }
+              if (fecha && fecha <= hoy) {
+                listos.push({ number: pr.number, fecha, head: pr.headRefName, title: pr.title });
+              }
+            }
+            listos.sort((a, b) => a.fecha.localeCompare(b.fecha) || a.number - b.number);
+            for (const p of listos) {
+              console.log(`${p.number}\t${p.fecha}\t${p.head}`);
+            }
+          ' "$HOY" "$PRS_JSON")
+
+          if [ -z "$PENDIENTES" ]; then
+            echo "No hay piezas programadas para publicar hoy ($HOY)."
+            echo "publicado=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          git config user.name "cardinal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          PUBLICADOS=0
+          FALLOS=0
+
+          while IFS=$'\t' read -r NUM FECHA RAMA; do
+            echo "=== Procesando PR #$NUM ($RAMA, fecha programada: $FECHA) ==="
+
+            git fetch origin main
+            git fetch origin "pull/$NUM/head:pr-$NUM"
+            git checkout -B "verificar-pr-$NUM" origin/main
+
+            if ! git merge --no-edit "pr-$NUM"; then
+              git merge --abort || true
+              gh pr comment "$NUM" --body "No se pudo publicar automáticamente el $HOY: hay conflictos al mezclar con \`main\`. Resuelve los conflictos y vuelve a ejecutar el workflow."
+              FALLOS=$((FALLOS + 1))
+              continue
+            fi
+
+            if ! node auditoria/auditar.mjs --estricto; then
+              gh pr comment "$NUM" --body "No se pudo publicar automáticamente el $HOY: \`node auditoria/auditar.mjs --estricto\` reportó errores. Revisa el registro del workflow."
+              FALLOS=$((FALLOS + 1))
+              continue
+            fi
+
+            if ! (cd sitio && npm ci && npm run build); then
+              gh pr comment "$NUM" --body "No se pudo publicar automáticamente el $HOY: falló la compilación del sitio (\`npm run build\`). Revisa el registro del workflow."
+              FALLOS=$((FALLOS + 1))
+              continue
+            fi
+
+            gh pr merge "$NUM" --merge --delete-branch
+            PUBLICADOS=$((PUBLICADOS + 1))
+            echo "PR #$NUM publicado en main."
+          done <<< "$PENDIENTES"
+
+          if [ "$PUBLICADOS" -gt 0 ]; then
+            echo "publicado=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "publicado=false" >> "$GITHUB_OUTPUT"
+          fi
+
+          if [ "$FALLOS" -gt 0 ]; then
+            exit 1
+          fi
+
+      - name: Disparar despliegue en Cloudflare
+        if: steps.revisar.outputs.publicado == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run desplegar.yml --ref main
