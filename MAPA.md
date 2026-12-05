@@ -32,9 +32,9 @@ contenido del árbol, así que dos huellas distintas son dos árboles
 distintos.
 
 
-**95 archivos indexados, 1661412 bytes en total.**
+**96 archivos indexados, 1667101 bytes en total.**
 
-**Huella del repositorio: `cefa52fbf9f8b732`**
+**Huella del repositorio: `c1eca077ef3aced3`**
 
 
 ## Raíz
@@ -52,7 +52,7 @@ distintos.
 ## `.github/workflows/`
 
 - [acnur.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/acnur.yml) — 2257 B · `3c1b693c`
-- [auditar.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/auditar.yml) — 1851 B · `9c9fb825`
+- [auditar.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/auditar.yml) — 2321 B · `303b0ff2`
 - [datos.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/datos.yml) — 711 B · `1eaf4f6d`
 - [desplegar.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/desplegar.yml) — 5907 B · `880485a4`
 - [explorar-acnur.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/explorar-acnur.yml) — 1508 B · `58bda68c`
@@ -61,12 +61,13 @@ distintos.
 - [instagram.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/instagram.yml) — 1480 B · `fc79ded8`
 - [mapa.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/mapa.yml) — 1691 B · `ffeba6e6`
 - [pobreza-ue.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/pobreza-ue.yml) — 1231 B · `22da2cd1`
+- [publicar-programadas.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/publicar-programadas.yml) — 5109 B · `55b9ca85`
 - [remesas.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/remesas.yml) — 1408 B · `4770afe5`
 - [sobrecualificacion.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/sobrecualificacion.yml) — 1466 B · `238de87a`
 
 ## `auditoria/`
 
-- [auditar.mjs](https://github.com/cardinaldatos/cardinal/blob/main/auditoria/auditar.mjs) — 26650 B · `3fa86f9f`
+- [auditar.mjs](https://github.com/cardinaldatos/cardinal/blob/main/auditoria/auditar.mjs) — 26760 B · `e4860dc4`
 
 ## `data/`
 
