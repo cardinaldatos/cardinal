@@ -32,14 +32,14 @@ contenido del árbol, así que dos huellas distintas son dos árboles
 distintos.
 
 
-**94 archivos indexados, 1635821 bytes en total.**
+**95 archivos indexados, 1657243 bytes en total.**
 
-**Huella del repositorio: `9944a3875f36c318`**
+**Huella del repositorio: `af6fcc04dd45110b`**
 
 
 ## Raíz
 
-- [EDITORIAL.md](https://github.com/cardinaldatos/cardinal/blob/main/EDITORIAL.md) — 11442 B · `2648f123`
+- [EDITORIAL.md](https://github.com/cardinaldatos/cardinal/blob/main/EDITORIAL.md) — 11840 B · `1d8420fc`
 - [LICENCIA.md](https://github.com/cardinaldatos/cardinal/blob/main/LICENCIA.md) — 3326 B · `8489f8b4`
 - [LICENSE](https://github.com/cardinaldatos/cardinal/blob/main/LICENSE) — 1071 B · `033671ef`
 - [README.md](https://github.com/cardinaldatos/cardinal/blob/main/README.md) — 11075 B · `7df9002d`
@@ -58,7 +58,7 @@ distintos.
 - [explorar-acnur.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/explorar-acnur.yml) — 1508 B · `58bda68c`
 - [explorar-eurostat.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/explorar-eurostat.yml) — 1206 B · `f4dea115`
 - [generar-lockfiles.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/generar-lockfiles.yml) — 1810 B · `f00bc72a`
-- [instagram.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/instagram.yml) — 1368 B · `ce719649`
+- [instagram.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/instagram.yml) — 1480 B · `fc79ded8`
 - [mapa.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/mapa.yml) — 1691 B · `ffeba6e6`
 - [pobreza-ue.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/pobreza-ue.yml) — 1231 B · `22da2cd1`
 - [remesas.yml](https://github.com/cardinaldatos/cardinal/blob/main/.github/workflows/remesas.yml) — 1408 B · `4770afe5`
@@ -102,11 +102,12 @@ distintos.
 - [comun.mjs](https://github.com/cardinaldatos/cardinal/blob/main/instagram/comun.mjs) — 3640 B · `1528ea8c`
 - [generar-carrusel.mjs](https://github.com/cardinaldatos/cardinal/blob/main/instagram/generar-carrusel.mjs) — 11307 B · `c24c183a`
 - [generar-dominio.mjs](https://github.com/cardinaldatos/cardinal/blob/main/instagram/generar-dominio.mjs) — 4602 B · `23da1a6f`
-- [generar-pobreza-ue.mjs](https://github.com/cardinaldatos/cardinal/blob/main/instagram/generar-pobreza-ue.mjs) — 22727 B · `23190e94`
+- [generar-pobreza-ue.mjs](https://github.com/cardinaldatos/cardinal/blob/main/instagram/generar-pobreza-ue.mjs) — 22735 B · `526571f6`
 - [generar-presentacion.mjs](https://github.com/cardinaldatos/cardinal/blob/main/instagram/generar-presentacion.mjs) — 4128 B · `fc772f04`
+- [generar-sobre-cardinal.mjs](https://github.com/cardinaldatos/cardinal/blob/main/instagram/generar-sobre-cardinal.mjs) — 20847 B · `57628cd5`
 - [generar.mjs](https://github.com/cardinaldatos/cardinal/blob/main/instagram/generar.mjs) — 5252 B · `5bca1bac`
 - [package-lock.json](https://github.com/cardinaldatos/cardinal/blob/main/instagram/package-lock.json) — 1113 B · `730433ca`
-- [package.json](https://github.com/cardinaldatos/cardinal/blob/main/instagram/package.json) — 230 B · `a755a098`
+- [package.json](https://github.com/cardinaldatos/cardinal/blob/main/instagram/package.json) — 287 B · `f6591318`
 
 ## `pipeline/`
 
