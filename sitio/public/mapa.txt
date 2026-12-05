@@ -32,9 +32,9 @@ contenido del árbol, así que dos huellas distintas son dos árboles
 distintos.
 
 
-**96 archivos indexados, 1667101 bytes en total.**
+**96 archivos indexados, 1669331 bytes en total.**
 
-**Huella del repositorio: `c1eca077ef3aced3`**
+**Huella del repositorio: `0ea24390335e90b7`**
 
 
 ## Raíz
@@ -152,7 +152,7 @@ distintos.
 
 - [DesplazamientoVenezolano.jsx](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/DesplazamientoVenezolano.jsx) — 22800 B · `17b147f4`
 - [PobrezaMigrantesUe.jsx](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/PobrezaMigrantesUe.jsx) — 20333 B · `31757032`
-- [Relacionado.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/Relacionado.astro) — 3846 B · `1a0c3fc4`
+- [Relacionado.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/Relacionado.astro) — 4721 B · `8b62c146`
 - [RemesasCostoLatam.jsx](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/RemesasCostoLatam.jsx) — 7972 B · `34ada33d`
 - [TituloNoCruza.jsx](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/components/TituloNoCruza.jsx) — 12866 B · `e52ca96d`
 
@@ -183,8 +183,8 @@ distintos.
 
 ## `sitio/src/pages/notas/`
 
-- [index.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/notas/index.astro) — 4283 B · `3a57b638`
-- [misma-estadistica-dos-cifras.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/notas/misma-estadistica-dos-cifras.astro) — 7595 B · `e510856a`
+- [index.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/notas/index.astro) — 4840 B · `95a54a5f`
+- [misma-estadistica-dos-cifras.astro](https://github.com/cardinaldatos/cardinal/blob/main/sitio/src/pages/notas/misma-estadistica-dos-cifras.astro) — 8393 B · `77e4fd02`
 
 ## `sitio/src/styles/`
 
