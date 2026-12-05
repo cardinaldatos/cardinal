@@ -7,7 +7,7 @@
 ## Definición
 Costo total de transacción de enviar 200 USD hacia el país, como porcentaje del monto enviado, promediado entre todos los proveedores de servicios de remesas incluidos en la base Remittance Prices Worldwide para ese destino.
 
-La cifra en dólares de esta pieza devuelve ese porcentaje al monto sobre el que el indicador está definido: no es una extrapolación. Tampoco es la tarifa de ningún proveedor concreto — es el promedio del mercado rastreado.
+La cifra en dólares de esta pieza devuelve ese porcentaje al monto sobre el que el indicador está definido: no es una extrapolación. Tampoco es la tarifa de ningún proveedor concreto, es el promedio del mercado rastreado.
 
 ## Límites declarados
 1. Los valores latinoamericanos (2–3,5 %) quedan muy por debajo del promedio global del RPW (6,36 %). No es una discrepancia de método: ambos miden lo mismo, y América Latina es la región más barata del mundo para recibir remesas. Pendiente menor: contrastar contra el promedio regional del informe, no contra el global.
@@ -16,7 +16,7 @@ La cifra en dólares de esta pieza devuelve ese porcentaje al monto sobre el que
 
 3. Es un promedio entre los corredores rastreados hacia cada país. En países con pocos corredores el promedio salta fuerte de un año a otro sin que cambie el mercado real. No usar la serie temporal de un país como si fuera una tendencia.
 
-4. Ausencias, que no son todas iguales. Sin serie publicada para este indicador: Venezuela — la consulta no devuelve ningún registro. Con serie publicada pero sin valor en los años consultados: Argentina, Chile. Que un organismo no mida un país y que lo mida sin obtener valor son dos cosas distintas, y solo la primera dice algo sobre qué se decide contar. La distinción queda en el campo `motivo` de cada entrada de `sin_dato` en limpio.json. Este párrafo lo genera el script a partir de la respuesta del API: no está escrito a mano.
+4. Ausencias, que no son todas iguales. Sin serie publicada para este indicador: Venezuela (la consulta no devuelve ningún registro). Con serie publicada pero sin valor en los años consultados: Argentina, Chile. Que un organismo no mida un país y que lo mida sin obtener valor son dos cosas distintas, y solo la primera dice algo sobre qué se decide contar. La distinción queda en el campo `motivo` de cada entrada de `sin_dato` en limpio.json. Este párrafo lo genera el script a partir de la respuesta del API: no está escrito a mano.
 
 5. No hay desglose entre comisión y margen de tipo de cambio, ni por país emisor, ni por tipo de proveedor. Ese detalle solo existe en el Excel trimestral de Remittance Prices Worldwide.
 

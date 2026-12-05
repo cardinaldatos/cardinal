@@ -216,7 +216,7 @@ def limite_de_ausencias(limpio):
     if sin_indicador:
         trozos.append(
             f"Sin serie publicada para este indicador: {', '.join(sin_indicador)} "
-            f"— la consulta no devuelve ningún registro. "
+            f"(la consulta no devuelve ningún registro). "
         )
     if nulos:
         trozos.append(
@@ -260,7 +260,7 @@ def main():
             f"Worldwide para ese destino.\n\n"
             f"La cifra en dólares de esta pieza devuelve ese porcentaje al monto "
             f"sobre el que el indicador está definido: no es una extrapolación. "
-            f"Tampoco es la tarifa de ningún proveedor concreto — es el promedio "
+            f"Tampoco es la tarifa de ningún proveedor concreto, es el promedio "
             f"del mercado rastreado."
         ),
         limites=(

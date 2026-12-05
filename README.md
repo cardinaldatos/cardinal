@@ -205,7 +205,7 @@ instalan con `npm ci`, de modo que cada compilación es reproducible.
 
 ## Autoría
 
-Cardinal Datos lo hace Mafer Córdova, venezolana. Estudié economía en
+Cardinal Datos lo hace María Córdova, venezolana. Estudié economía en
 Venezuela y trabajo con datos administrativos.
 
 No vengo del periodismo, y pesa poco acá: ninguna cifra de este sitio se

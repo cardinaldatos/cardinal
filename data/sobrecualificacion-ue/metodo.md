@@ -16,7 +16,7 @@ Franja de edad: Y20-64 (de 20 a 64 años).
 
 2. Los valores de la serie se revisan. Las cifras de 2024 que esta pieza publicó por primera vez en julio de 2025 (39,6 % y 30,3 %) ya no son las que devuelve el API (39,8 % y 30,2 %). Por eso la pieza se reconstruye desde la fuente en cada ejecución y no conserva cifras transcritas.
 
-3. El ranking por país incluye solo los 27 Estados miembros. El conjunto también devuelve países de la AELC y candidatos —Islandia aparece con una tasa alta—, que quedan fuera porque el ranking se presenta como europeo comunitario.
+3. El ranking por país incluye solo los 27 Estados miembros. El conjunto también devuelve países de la AELC y candidatos (Islandia aparece con una tasa alta), que quedan fuera porque el ranking se presenta como europeo comunitario.
 
 4. No todos los países tienen dato cada año. Los que faltan se listan en limpio.json como sin_dato; no se estiman ni se rellenan con el año anterior.
 

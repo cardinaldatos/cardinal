@@ -178,7 +178,7 @@ reproducible— y eso sí es material publicable.
 
 ## Autoría y seguridad
 
-Cerrado en agosto de 2026: **Cardinal Datos lo firma Mafer Córdova**. Con
+Cerrado en agosto de 2026: **Cardinal Datos lo firma María Córdova**. Con
 nombre propio y el mismo en todas las superficies — titular del copyright
 en `LICENSE`, firma de las respuestas a `correcciones@`, y persona que
 asume la responsabilidad editorial de lo publicado.
@@ -235,8 +235,12 @@ de cuánto pesan:
 
 ## Estilo y puntuación
 
-- **Sin guiones largos (`—`) ni dobles guiones (`--`) en textos editoriales.**
-  En artículos, notas, fichas visibles, láminas y copies de redes sociales no
-  se usan rayas ni guiones largos para incisos o pausas. En su lugar se usa
-  coma, punto, dos puntos o paréntesis según corresponda.
+- **Sin guiones largos (`—`) ni dobles guiones (`--`) en ningún texto visible.**
+  La regla aplica a toda la web (piezas publicadas, piezas futuras, notas,
+  páginas institucionales, fichas y títulos) y a todas las láminas y copies
+  de redes sociales. Para incisos o pausas se usa coma, punto, dos puntos o
+  paréntesis según corresponda.
+- **Fechas y revisión visibles en cada pieza y nota.** Toda pieza publicada
+  muestra su fecha de publicación, su última actualización (solo cuando es
+  posterior a la publicación) y la firma «Revisado por María Córdova».
 - **Coma decimal en español** en todas las cifras (`45,3 %`, no `45.3%`).

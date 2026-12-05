@@ -231,7 +231,7 @@ def main():
             "ejecución y no conserva cifras transcritas.\n\n"
             "3. El ranking por país incluye solo los 27 Estados miembros. El "
             "conjunto también devuelve países de la AELC y candidatos "
-            "—Islandia aparece con una tasa alta—, que quedan fuera porque "
+            "(Islandia aparece con una tasa alta), que quedan fuera porque "
             "el ranking se presenta como europeo comunitario.\n\n"
             "4. No todos los países tienen dato cada año. Los que faltan se "
             "listan en limpio.json como sin_dato; no se estiman ni se "

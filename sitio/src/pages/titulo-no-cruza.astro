@@ -24,6 +24,7 @@ const redondeada = extraUE ? Math.round(extraUE.v2024) : null;
   titulo="El título no cruza"
   tituloSeo="Sobrecualificación de migrantes en Europa (Eurostat): el título no cruza"
   descripcion={`${redondeada} de cada 100 migrantes de fuera de la UE con título universitario trabajan por debajo de su formación. Datos de Eurostat, ${datos.anios[datos.anios.length - 1]}.`}
+  fondo="claro"
 >
   <TituloNoCruza client:load datos={datos} />
   <Relacionado slug="titulo-no-cruza" fondo="claro" />

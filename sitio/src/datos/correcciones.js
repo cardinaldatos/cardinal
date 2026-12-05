@@ -98,11 +98,11 @@ export const CORRECCIONES = [
       "la responsabilidad editorial; las dos condiciones son " +
       "acumulativas. La segunda no se cumplía: el titular declarado era " +
       "«Cardinal Datos», el nombre del proyecto, y un nombre de proyecto " +
-      "no asume responsabilidad de nada. EDITORIAL.md lo decía bien —que " +
-      "el proyecto se apoyaba en declarar y no en la exención— y la " +
+      "no asume responsabilidad de nada. EDITORIAL.md lo decía bien (que " +
+      "el proyecto se apoyaba en declarar y no en la exención) y la " +
       "página se adelantó. Se corrigió el texto de /ia/. En la misma " +
       "revisión se cerró la decisión de autoría que estaba detrás del " +
-      "error: Cardinal Datos lo firma Mafer Córdova, que es desde ahora " +
+      "error: Cardinal Datos lo firma María Córdova, que es desde ahora " +
       "el titular del copyright en LICENSE, quien responde los avisos de " +
       "corrección y quien asume la responsabilidad editorial. Ninguna " +
       "cifra, dato ni método cambió, y ninguna atribución ya publicada " +
@@ -167,7 +167,7 @@ export const CORRECCIONES = [
       "data/<slug>/metodo.md y lo convertía a HTML en cada compilación, " +
       "pero la plantilla nunca dibujaba ese resultado: faltaba el bloque " +
       "que recorre las fichas. El trabajo se hacía y se descartaba. Se " +
-      "añadió el bloque. Ningún dato cambió — lo que faltaba era " +
+      "añadió el bloque. Ningún dato cambió: lo que faltaba era " +
       "publicarlo, que es justo lo que esa página existe para hacer.",
     aviso: null,
   },

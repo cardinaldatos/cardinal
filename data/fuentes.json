@@ -22,7 +22,7 @@
     {
       "id": "banco-mundial",
       "nombre": "Banco Mundial",
-      "organismo": "Banco Mundial — World Development Indicators",
+      "organismo": "Banco Mundial, World Development Indicators",
       "papel": "global",
       "cubre": "Remesas, migración y empleo. Cobertura casi mundial, series largas y comparables.",
       "licencia": "CC BY 4.0",
@@ -40,7 +40,7 @@
     {
       "id": "acnur",
       "nombre": "ACNUR",
-      "organismo": "ACNUR / UNHCR — Refugee Data Finder",
+      "organismo": "ACNUR / UNHCR, Refugee Data Finder",
       "papel": "global",
       "cubre": "Población refugiada, solicitante de asilo y desplazada, por país de origen y de asilo. Serie desde 1951.",
       "licencia": "CC BY 4.0",
@@ -59,7 +59,7 @@
     {
       "id": "oim-portal",
       "nombre": "OIM",
-      "organismo": "OIM — Portal de Datos Migratorios",
+      "organismo": "OIM, Portal de Datos Migratorios",
       "papel": "global",
       "cubre": "Indicadores migratorios de todos los países, con las definiciones y los metadatos de cada uno.",
       "licencia": "Por conjunto de datos; hay que comprobarla en cada uno",
@@ -72,7 +72,7 @@
     {
       "id": "eurostat",
       "nombre": "Eurostat",
-      "organismo": "Eurostat — API Statistics (JSON-stat 2.0)",
+      "organismo": "Eurostat, API Statistics (JSON-stat 2.0)",
       "papel": "regional",
       "cubre": "Los 27 de la UE más AELC. Integración, empleo y educación de personas migrantes.",
       "licencia": "Reuso con atribución",
@@ -90,7 +90,7 @@
     {
       "id": "cepal",
       "nombre": "CEPAL",
-      "organismo": "CEPALSTAT — Comisión Económica para América Latina y el Caribe",
+      "organismo": "CEPALSTAT, Comisión Económica para América Latina y el Caribe",
       "papel": "regional",
       "cubre": "33 países de América Latina y el Caribe. Indicadores demográficos, sociales y económicos comparables entre sí.",
       "licencia": "Reuso con atribución",
@@ -103,7 +103,7 @@
     {
       "id": "r4v",
       "nombre": "R4V",
-      "organismo": "R4V — Plataforma de Coordinación Interagencial para Refugiados y Migrantes de Venezuela (ACNUR y OIM)",
+      "organismo": "R4V, Plataforma de Coordinación Interagencial para Refugiados y Migrantes de Venezuela (ACNUR y OIM)",
       "papel": "regional",
       "cubre": "Personas refugiadas y migrantes de Venezuela en 17 países de acogida de América Latina y el Caribe.",
       "licencia": "Reuso con atribución",
@@ -111,12 +111,12 @@
       "enlace": "https://www.r4v.info",
       "estado": "candidata",
       "sonda": null,
-      "nota": "La cifra canónica de la diáspora venezolana, y la que cita la prensa. Publica en español, así que aquí el trabajo no es traducir sino conectar con el resto. LÍMITE CONOCIDO DE ANTEMANO: sus cifras son las oficiales de cada gobierno de acogida, y cada uno publica con periodicidad distinta — un salto de un mes a otro puede ser un cambio en el sistema de publicación de un país, no un cambio real en las llegadas. Cualquier pieza encima tiene que declararlo. Pendiente comprobar si expone API o solo informes descargables."
+      "nota": "La cifra canónica de la diáspora venezolana, y la que cita la prensa. Publica en español, así que aquí el trabajo no es traducir sino conectar con el resto. LÍMITE CONOCIDO DE ANTEMANO: sus cifras son las oficiales de cada gobierno de acogida, y cada uno publica con periodicidad distinta: un salto de un mes a otro puede ser un cambio en el sistema de publicación de un país, no un cambio real en las llegadas. Cualquier pieza encima tiene que declararlo. Pendiente comprobar si expone API o solo informes descargables."
     },
     {
       "id": "ssb",
       "nombre": "SSB",
-      "organismo": "Statistisk sentralbyrå — oficina estadística de Noruega (PxWebApi v2)",
+      "organismo": "Statistisk sentralbyrå, oficina estadística de Noruega (PxWebApi v2)",
       "papel": "destino",
       "cubre": "Noruega. Población inmigrante, empleo, precios.",
       "licencia": "CC BY 4.0",
@@ -135,12 +135,12 @@
         "meses_tolerados": 4,
         "nota": "Mensual, publicada a mediados del mes siguiente. La 14700 exige ContentsCode: no admite eliminación, a diferencia de VareTjenesteGrp, que se agrega sola al total."
       },
-      "nota": "Estuvo marcada como «en uso» hasta agosto de 2026, pero ninguna pieza publicada se apoya en ella todavía: la sonda comprueba la tabla 14700, que es de precios. Es el caso exacto de «sondeada» — responde, la entendemos, y falta la pieza encima."
+      "nota": "Estuvo marcada como «en uso» hasta agosto de 2026, pero ninguna pieza publicada se apoya en ella todavía: la sonda comprueba la tabla 14700, que es de precios. Es el caso exacto de «sondeada»: responde, la entendemos, y falta la pieza encima."
     },
     {
       "id": "imdi",
       "nombre": "IMDi",
-      "organismo": "IMDi — Direktoratet for integrering og mangfold (Noruega)",
+      "organismo": "IMDi, Direktoratet for integrering og mangfold (Noruega)",
       "papel": "destino",
       "cubre": "Noruega. Integración: asentamiento, programa de introducción, resultados por municipio y por país de origen.",
       "licencia": "Reuso con atribución",
@@ -153,7 +153,7 @@
     {
       "id": "nav",
       "nombre": "NAV",
-      "organismo": "NAV — Arbeids- og velferdsetaten (Noruega)",
+      "organismo": "NAV, Arbeids- og velferdsetaten (Noruega)",
       "papel": "destino",
       "cubre": "Noruega. Empleo, desempleo y prestaciones, con desglose por origen.",
       "licencia": "Reuso con atribución",
@@ -166,7 +166,7 @@
     {
       "id": "datos-colombia",
       "nombre": "Datos Abiertos Colombia",
-      "organismo": "datos.gov.co — portal nacional de datos abiertos (Socrata)",
+      "organismo": "datos.gov.co, portal nacional de datos abiertos (Socrata)",
       "papel": "destino",
       "cubre": "Colombia. Registros administrativos, incluida población migrante venezolana.",
       "licencia": "Por conjunto de datos; hay que comprobarla en cada uno",
@@ -179,7 +179,7 @@
     {
       "id": "ine-espana",
       "nombre": "INE España",
-      "organismo": "INE — Instituto Nacional de Estadística (España)",
+      "organismo": "INE, Instituto Nacional de Estadística (España)",
       "papel": "destino",
       "cubre": "España. Padrón, población extranjera por nacionalidad, flujos migratorios.",
       "licencia": "Reuso con atribución",
@@ -192,7 +192,7 @@
     {
       "id": "ine-venezuela",
       "nombre": "INE Venezuela",
-      "organismo": "INE — Instituto Nacional de Estadística (Venezuela)",
+      "organismo": "INE, Instituto Nacional de Estadística (Venezuela)",
       "papel": "origen",
       "cubre": "Venezuela. Población y estadísticas oficiales del país de origen.",
       "licencia": "Sin licencia de reuso declarada",

@@ -30,7 +30,7 @@ Ejemplo de atribución:
 
 ## Quién licencia
 
-El titular es **Mafer Córdova**, que es lo que declara `LICENSE`. Cardinal
+El titular es **María Córdova**, que es lo que declara `LICENSE`. Cardinal
 Datos es el nombre del proyecto, no el titular de los derechos: un nombre de
 proyecto no es persona física ni entidad registrada, y no puede licenciar
 nada.
@@ -53,7 +53,7 @@ republicar.
 Lo que las licencias cubren es trabajo con decisión humana detrás: qué serie
 se abre, qué se compara, qué se declara como hueco, cómo se ordena y qué se
 publica. Cada texto pasa por lectura humana completa antes de publicarse, y
-la responsabilidad editorial es de Mafer Córdova.
+la responsabilidad editorial es de María Córdova.
 
 Ninguna cifra publicada la escribe un modelo: toda cifra se rastrea hasta un
 archivo que descargó un script, y una comprobación automática vigila que sea

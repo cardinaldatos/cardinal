@@ -579,7 +579,7 @@ def limpiar(crudo):
         })
 
     return {
-        "fuente": "ACNUR — UNHCR Refugee Data Finder, API v1",
+        "fuente": "ACNUR (UNHCR Refugee Data Finder, API v1)",
         "anio_inicio": ANIO_INICIO,
         "anio": anio_ultimo,
         "anios": anios,
@@ -759,7 +759,7 @@ def main():
 
     escribir_metodo(
         SLUG,
-        fuente="ACNUR — UNHCR Refugee Data Finder, API v1, conjunto de "
+        fuente="ACNUR (UNHCR Refugee Data Finder, API v1), conjunto de "
                "población de fin de año por país de origen y de acogida.",
         url=f"{BASE}/population/?coo={PAIS}&coa_all=true&yearFrom={ANIO_INICIO}",
         definicion=(

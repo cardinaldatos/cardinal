@@ -143,7 +143,7 @@ export default function RemesasCostoLatam({ datos }) {
                   {sinIndicador.length > 0 && (
                     <>
                       Sin serie publicada para este indicador:{" "}
-                      {sinIndicador.join(", ")} — la consulta al Banco Mundial
+                      {sinIndicador.join(", ")}: la consulta al Banco Mundial
                       no devuelve ningún registro.{" "}
                     </>
                   )}
@@ -177,7 +177,7 @@ export default function RemesasCostoLatam({ datos }) {
           sobre el que está definido el indicador, no una elección
           editorial. Cifras anuales, no trimestrales: el año más reciente
           disponible es {anioSerie}. El detalle por proveedor, comisión y
-          tipo de cambio no está en esta serie — solo el promedio total de
+          tipo de cambio no está en esta serie, solo el promedio total de
           transacción. Los nombres de país están traducidos por nosotros; el
           original de la fuente queda en el <a href="/metodo/">método</a>, con
           la consulta exacta y los límites declarados.

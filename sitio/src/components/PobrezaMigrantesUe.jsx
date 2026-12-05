@@ -151,7 +151,7 @@ export default function PobrezaMigrantesUe({ datos }) {
                 <b className="dato-central">{coma(tasa)} %</b>
                 {grupo.largo} en riesgo de pobreza o exclusión social en la UE
                 en {punto.anio}
-                {milesGrupo !== null ? ` — cerca de ${personas(milesGrupo)} de personas adultas.` : "."}
+                {milesGrupo !== null ? `, cerca de ${personas(milesGrupo)} de personas adultas.` : "."}
               </p>
 
               <div className="comparativa-anio">
@@ -196,7 +196,7 @@ export default function PobrezaMigrantesUe({ datos }) {
                 <div className="caja">
                   <b>
                     {cambioDesdeInicio === null
-                      ? "—"
+                      ? "Base"
                       : Math.abs(cambioDesdeInicio) < 0.05
                         ? "0,0 pts"
                         : `${cambioDesdeInicio > 0 ? "+" : "−"}${coma(Math.abs(cambioDesdeInicio))} pts`}

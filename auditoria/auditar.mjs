@@ -616,6 +616,41 @@ async function auditarReglaDeOro(piezas, notas) {
 }
 
 /* ==========================================================================
+   7. ESTILO EDITORIAL: sin guiones largos (—) en el texto visible
+
+   Regla de EDITORIAL.md: en el sitio web y en las láminas de Instagram no
+   se usan guiones largos en prosa; en su lugar se usa coma, punto, dos
+   puntos o paréntesis.
+   ========================================================================== */
+
+async function auditarGuionesLargos() {
+  const objetivos = [
+    ...(await archivosDe("sitio/src/pages", [".astro"])),
+    ...(await archivosDe("sitio/src/components", [".astro", ".jsx"])),
+    ...(await archivosDe("sitio/src/layouts", [".astro"])),
+    ...(await archivosDe("instagram", [".mjs"])),
+  ];
+
+  for (const completa of objetivos) {
+    const rel = path.relative(RAIZ, completa);
+    const original = await readFile(completa, "utf-8");
+    const lineas = original.split("\n");
+    const limpio = sinComentarios(original);
+
+    for (const m of limpio.matchAll(/(?<=[A-Za-z0-9"'/])>([^<>{}]+)<(?=[/a-zA-Z])/g)) {
+      const fragmento = m[1];
+      if (!fragmento.includes("—")) continue;
+      const linea = limpio.slice(0, m.index).split("\n").length;
+      const contexto = [lineas[linea - 2] ?? "", lineas[linea - 1] ?? ""].join("\n");
+      if (contexto.includes("auditoria-ok:")) continue;
+
+      const muestra = fragmento.trim().replace(/\s+/g, " ").slice(0, 70);
+      aviso("guion-largo", `${rel}:${linea} — guion largo en texto visible: «${muestra}»`);
+    }
+  }
+}
+
+/* ==========================================================================
    Salida
    ========================================================================== */
 
@@ -638,6 +673,7 @@ async function main() {
   await auditarPobrezaUe();
   await auditarEnlaces();
   await auditarReglaDeOro(piezas, notas);
+  await auditarGuionesLargos();
 
   console.log(
     `Auditoría de Cardinal Datos — ${piezas.length} ${piezas.length === 1 ? "pieza" : "piezas"} y ${notas.length} ${notas.length === 1 ? "nota" : "notas"} revisadas`

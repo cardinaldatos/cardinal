@@ -264,7 +264,7 @@ export default function DesplazamientoVenezolano({ datos }) {
                     <>
                       {" "}
                       De ese total, {miles(origenPorAnio[anio].total)} personas
-                      —{porcentaje(origenPorAnio[anio].parte)}— están
+                      ({porcentaje(origenPorAnio[anio].parte)}) están
                       contabilizadas dentro de Venezuela y no en otro país. El
                       denominador las incluye, porque la consulta pide todos
                       los países de acogida.

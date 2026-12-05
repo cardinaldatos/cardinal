@@ -42,6 +42,7 @@ const vecesOVez = cambiosDeNombre === 1 ? "vez" : "veces";
   titulo="Cuando cambia la etiqueta, cambia el pasado"
   tituloSeo="Desplazamiento venezolano según ACNUR: cuando cambia la etiqueta, cambia el pasado"
   descripcion={`ACNUR cuenta a ${fueraDeRefugio} de cada 100 personas venezolanas desplazadas bajo categorías que no son la de refugiada. La categoría mayoritaria cambió de nombre ${cambiosEnLetra} ${vecesOVez} y la serie se rehízo hasta ${datos.anio_inicio}. Datos de ACNUR, ${datos.anio}.`}
+  fondo="claro"
 >
   <DesplazamientoVenezolano client:load datos={datos} />
   <Relacionado slug="desplazamiento-venezolano" fondo="claro" />

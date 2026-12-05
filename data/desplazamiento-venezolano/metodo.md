@@ -1,6 +1,6 @@
 # Método — desplazamiento-venezolano
 
-**Fuente:** ACNUR — UNHCR Refugee Data Finder, API v1, conjunto de población de fin de año por país de origen y de acogida.
+**Fuente:** ACNUR (UNHCR Refugee Data Finder, API v1), conjunto de población de fin de año por país de origen y de acogida.
 **Consulta:** `https://api.unhcr.org/population/v1/population/?coo=VEN&coa_all=true&yearFrom=2018`
 **Fecha de extracción:** 2026-09-17
 
