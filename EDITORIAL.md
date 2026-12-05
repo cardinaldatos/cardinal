@@ -232,3 +232,11 @@ de cuánto pesan:
 - Fechas visibles de publicación y de última verificación.
 - Previsualización correcta al compartir un enlace: sin ella, en WhatsApp
   —que en Venezuela es *el* canal— el enlace se lee como sospechoso.
+
+## Estilo y puntuación
+
+- **Sin guiones largos (`—`) ni dobles guiones (`--`) en textos editoriales.**
+  En artículos, notas, fichas visibles, láminas y copies de redes sociales no
+  se usan rayas ni guiones largos para incisos o pausas. En su lugar se usa
+  coma, punto, dos puntos o paréntesis según corresponda.
+- **Coma decimal en español** en todas las cifras (`45,3 %`, no `45.3%`).

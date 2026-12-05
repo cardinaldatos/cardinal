@@ -25,7 +25,7 @@ const SALIDA = path.join(import.meta.dirname, "salida");
 const PUBLICO = path.join(RAIZ, "sitio", "public");
 
 const ISOTIPO_PIE = `
-<svg viewBox="0 0 100 100" width="48" height="48" role="img" aria-label="Cardinal">
+<svg viewBox="0 0 100 100" width="62" height="62" role="img" aria-label="Cardinal">
   <g transform="translate(0, 2)">
     <path d="M50 12 L56 46 L50 51 L44 46 Z" fill="#C0392F"/>
     <path d="M88 51 L56 57 L50 51 L56 45 Z" fill="#F1F2EF"/>
@@ -143,10 +143,10 @@ function marco({
   .titular {
     font-family: 'Archivo', sans-serif;
     font-weight: 700;
-    font-size: 92px;
-    line-height: 1.05;
-    letter-spacing: -0.025em;
-    margin-bottom: 32px;
+    font-size: 128px;
+    line-height: 1.02;
+    letter-spacing: -0.028em;
+    margin-bottom: 34px;
   }
 
   .titular em {
@@ -178,10 +178,10 @@ function marco({
   }
 
   .bajada {
-    font-size: 36px;
-    line-height: 1.44;
+    font-size: 40px;
+    line-height: 1.42;
     color: var(--texto-2);
-    max-width: 28ch;
+    max-width: 34ch;
   }
 
   .bajada strong {
@@ -204,7 +204,7 @@ function marco({
 
   .pie-dominio {
     font-family: 'IBM Plex Mono', ui-monospace, monospace;
-    font-size: 25px;
+    font-size: 28px;
     letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--pizarra);
@@ -212,7 +212,7 @@ function marco({
 
   .pie-fuente {
     font-family: 'IBM Plex Mono', ui-monospace, monospace;
-    font-size: 23px;
+    font-size: 25px;
     line-height: 1.35;
     color: var(--pizarra);
     text-align: right;
@@ -279,7 +279,7 @@ function construirLaminas(datos, cssFuentes) {
   const l1 = marco({
     ancho: 1080,
     alto: 1350,
-    padding: "76px 82px 68px",
+    padding: "68px 72px 60px",
     cssFuentes,
     cejilla: "POBREZA UE",
     contador: `1 · ${TOTAL}`,
@@ -287,8 +287,8 @@ function construirLaminas(datos, cssFuentes) {
     cuerpo: `
       <p class="titular">Vivir<br /><em>al borde</em><span class="punto">.</span></p>
       <p class="bajada">
-        El <strong>${coma(extraUe, 1)} %</strong> de los adultos de fuera de la UE
-        —cerca de <strong>${personas(milesExtra)}</strong>— vive en riesgo de
+        El <strong>${coma(extraUe, 1)} %</strong> de los adultos de fuera de la UE,
+        cerca de <strong>${personas(milesExtra)}</strong>, vive en riesgo de
         pobreza o exclusión social. Más del doble que los nacionales
         (<strong>${coma(nat, 1)} %</strong>).
       </p>
@@ -315,23 +315,23 @@ function construirLaminas(datos, cssFuentes) {
   const l2 = marco({
     ancho: 1080,
     alto: 1350,
-    padding: "76px 82px 68px",
+    padding: "68px 72px 60px",
     cssFuentes,
     cejilla: "TASA MÁS ALTA",
     contador: `2 · ${TOTAL}`,
     cuerpo: `
-      <p class="titular" style="margin-bottom: 24px;">
+      <p class="titular" style="margin-bottom: 22px;">
         ${topTasa.pais}:<br /><em>${coma(topTasa.extra_ue, 1)} %</em><span class="punto">.</span>
       </p>
-      <p class="bajada" style="margin-bottom: 48px;">
-        Más de la mitad de los adultos de fuera de la UE — frente a
+      <p class="bajada" style="font-size: 36px; margin-bottom: 36px;">
+        Más de la mitad de los adultos de fuera de la UE, frente a
         <strong>${coma(topTasa.nacionales, 1)} %</strong> en nacionales.
       </p>
       <div>${filasTop5}</div>
     `,
     fuentePie: FUENTE_CORTA,
     cssExtra: `
-      .bar-row { margin-bottom: 24px; }
+      .bar-row { margin-bottom: 20px; }
       .bar-top {
         display: flex;
         justify-content: space-between;
@@ -376,15 +376,15 @@ function construirLaminas(datos, cssFuentes) {
   const l3 = marco({
     ancho: 1080,
     alto: 1350,
-    padding: "76px 82px 68px",
+    padding: "68px 72px 60px",
     cssFuentes,
     cejilla: "MAYOR BRECHA",
     contador: `3 · ${TOTAL}`,
     cuerpo: `
-      <p class="titular" style="margin-bottom: 24px;">
+      <p class="titular" style="margin-bottom: 22px;">
         ${topBrecha.pais}:<br /><em>+${coma(topBrecha.brecha, 1)} pts</em><span class="punto">.</span>
       </p>
-      <p class="bajada" style="margin-bottom: 40px;">
+      <p class="bajada" style="font-size: 36px; margin-bottom: 30px;">
         La mayor distancia frente a locales: <strong>${coma(topBrecha.extra_ue, 1)} %</strong>
         frente a <strong>${coma(topBrecha.nacionales, 1)} %</strong>.
       </p>
@@ -401,7 +401,7 @@ function construirLaminas(datos, cssFuentes) {
         gap: 36px;
         font-size: 27px;
         color: var(--texto-2);
-        margin-bottom: 28px;
+        margin-bottom: 22px;
       }
       .gdot {
         display: inline-block;
@@ -413,7 +413,7 @@ function construirLaminas(datos, cssFuentes) {
       }
       .gdot.ref { background: var(--tinta); border: 3px solid var(--papel); }
       .gdot.pri { background: var(--papel); }
-      .gap-row { margin-bottom: 30px; }
+      .gap-row { margin-bottom: 24px; }
       .gap-top {
         display: flex;
         justify-content: space-between;
@@ -461,7 +461,7 @@ function construirLaminas(datos, cssFuentes) {
   const l4 = marco({
     ancho: 1080,
     alto: 1350,
-    padding: "76px 82px 68px",
+    padding: "68px 72px 60px",
     cssFuentes,
     cejilla: "POR EDAD",
     contador: `4 · ${TOTAL}`,
@@ -469,8 +469,8 @@ function construirLaminas(datos, cssFuentes) {
       <p class="dato-hero">${coma(edad65.extra_ue, 1)} %${edad65.bandera_extra_ue ? `<span class="bandera-hero">[${edad65.bandera_extra_ue}]</span>` : ""}</p>
       <p class="sub-hero">en personas de ${edad65.etiqueta.toLowerCase()} de fuera de la UE.</p>
       <p class="bajada" style="margin-bottom: 44px;">
-        Frente a <strong>${coma(edad65.nacionales, 1)} %</strong> en nacionales de la misma edad
-        — <strong>más del triple</strong> (+${coma(edad65.brecha, 1)} puntos).
+        Frente a <strong>${coma(edad65.nacionales, 1)} %</strong> en nacionales de la misma edad,
+        <strong>más del triple</strong> (+${coma(edad65.brecha, 1)} puntos).
       </p>
       <div class="aviso-box">
         <p class="aviso-txt">
@@ -508,13 +508,13 @@ function construirLaminas(datos, cssFuentes) {
   const l5 = marco({
     ancho: 1080,
     alto: 1350,
-    padding: "76px 82px 68px",
+    padding: "68px 72px 60px",
     cssFuentes,
     cejilla: "MÉTODO",
     contador: `5 · ${TOTAL}`,
     cuerpo: `
-      <p class="titular" style="margin-bottom: 38px;">
-        Cambiar el criterio<br /><em>mueve la cifra</em><span class="punto">.</span>
+      <p class="titular" style="margin-bottom: 32px;">
+        El criterio<br /><em>mueve el dato</em><span class="punto">.</span>
       </p>
       <div class="crit-grid">
         <div class="crit-card rojo">
@@ -570,14 +570,14 @@ function construirLaminas(datos, cssFuentes) {
   const l6 = marco({
     ancho: 1080,
     alto: 1350,
-    padding: "76px 82px 68px",
+    padding: "68px 72px 60px",
     cssFuentes,
     cejilla: "CARDINAL DATOS",
     contador: `${TOTAL} · ${TOTAL}`,
     centrarVertical: true,
     cuerpo: `
-      <p class="titular" style="margin-bottom: 34px;">
-        Los ${totalPaises} países<br /><em>y ${totalAnios} años de serie</em><span class="punto">.</span>
+      <p class="titular" style="margin-bottom: 32px;">
+        Los ${totalPaises} países<br /><em>en ${totalAnios} años</em><span class="punto">.</span>
       </p>
       <p class="bajada" style="margin-bottom: 36px;">
         Explora el deslizador de ${datos.anios[0]} a ${datos.anio}, las banderas

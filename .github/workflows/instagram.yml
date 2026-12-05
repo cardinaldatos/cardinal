@@ -41,6 +41,9 @@ jobs:
       - name: Generar pobreza UE (carrusel e historias)
         run: cd instagram && node generar-pobreza-ue.mjs
 
+      - name: Generar series sobre Cardinal Datos
+        run: cd instagram && node generar-sobre-cardinal.mjs
+
       - name: Guardar imágenes para descargar
         uses: actions/upload-artifact@v7
         with:
