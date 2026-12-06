@@ -40,7 +40,6 @@ on:
       - "Construir sobrecualificación"
       - "Construir remesas"
       - "Construir pobreza UE"
-      - "Construir sobrecualificación Noruega"
     types: [completed]
     branches: [main]
 

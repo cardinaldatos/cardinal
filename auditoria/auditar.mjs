@@ -461,50 +461,6 @@ async function auditarPobrezaUe() {
   }
 }
 
-async function auditarSobrecualificacionNoruega() {
-  const ruta = enRaiz("data", "sobrecualificacion-noruega", "limpio.json");
-  if (!(await existe(ruta))) return;
-  const d = await leerJson(ruta);
-
-  if (!Array.isArray(d.serie) || d.serie.length === 0) {
-    error("datos", "sobrecualificacion-noruega: falta la serie histórica");
-    return;
-  }
-
-  for (const punto of d.serie) {
-    for (const [sexo, bloque] of Object.entries(punto.por_sexo ?? {})) {
-      const comprobar = (et, b) => {
-        if (!b || b.total === null) return;
-        if (b.profesionales !== null && b.otros !== null && b.profesionales + b.otros !== b.total) {
-          error(
-            "datos",
-            `sobrecualificacion-noruega ${punto.anio} (${sexo}, ${et}): profesionales + otros != total`
-          );
-        }
-        if (b.tasa_sobrecual !== null && b.otros !== null && b.total > 0) {
-          const calc = (b.otros / b.total) * 100;
-          if (Math.abs(calc - b.tasa_sobrecual) > 0.1) {
-            error(
-              "datos",
-              `sobrecualificacion-noruega ${punto.anio} (${sexo}, ${et}): tasa_sobrecual (${b.tasa_sobrecual}) no cuadra con ${calc.toFixed(2)}`
-            );
-          }
-        }
-      };
-      comprobar("abc", bloque.abc);
-      for (const o of d.origenes ?? []) {
-        for (const tramo of ["total", "02-09", "10+"]) {
-          comprobar(`${o.id}/${tramo}`, bloque[o.id]?.[tramo]);
-        }
-      }
-    }
-  }
-
-  if (!Array.isArray(d.sectores_ultimo) || d.sectores_ultimo.length === 0) {
-    error("datos", "sobrecualificacion-noruega: falta el desglose por sectores");
-  }
-}
-
 /* ==========================================================================
    5. ENLACES INTERNOS
 
@@ -716,7 +672,6 @@ async function main() {
   await auditarSobrecualificacion();
   await auditarDesplazamiento();
   await auditarPobrezaUe();
-  await auditarSobrecualificacionNoruega();
   await auditarEnlaces();
   await auditarReglaDeOro(piezas, notas);
   await auditarGuionesLargos();

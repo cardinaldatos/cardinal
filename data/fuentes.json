@@ -118,11 +118,11 @@
       "nombre": "SSB",
       "organismo": "Statistisk sentralbyrå, oficina estadística de Noruega (PxWebApi v2)",
       "papel": "destino",
-      "cubre": "Noruega. Población inmigrante, empleo, sobrecualificación, salarios y precios.",
+      "cubre": "Noruega. Población inmigrante, empleo, precios.",
       "licencia": "CC BY 4.0",
       "clave_de_acceso": false,
       "enlace": "https://www.ssb.no/en",
-      "estado": "en uso",
+      "estado": "sondeada",
       "sonda": {
         "url": "https://data.ssb.no/api/pxwebapi/v2/tables/14700/data",
         "params": {
@@ -135,7 +135,7 @@
         "meses_tolerados": 4,
         "nota": "Mensual, publicada a mediados del mes siguiente. La 14700 exige ContentsCode: no admite eliminación, a diferencia de VareTjenesteGrp, que se agrega sola al total."
       },
-      "nota": "Sostiene la pieza de sobrecualificación y salarios de migrantes universitarios en Noruega (tablas 13652 y 13651, registros administrativos completos, 2015 a 2025)."
+      "nota": "Estuvo marcada como «en uso» hasta agosto de 2026, pero ninguna pieza publicada se apoya en ella todavía: la sonda comprueba la tabla 14700, que es de precios. Es el caso exacto de «sondeada»: responde, la entendemos, y falta la pieza encima."
     },
     {
       "id": "imdi",
