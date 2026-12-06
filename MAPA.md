@@ -32,14 +32,14 @@ contenido del árbol, así que dos huellas distintas son dos árboles
 distintos.
 
 
-**96 archivos indexados, 1669331 bytes en total.**
+**96 archivos indexados, 1669686 bytes en total.**
 
-**Huella del repositorio: `0ea24390335e90b7`**
+**Huella del repositorio: `b3787923ee54e805`**
 
 
 ## Raíz
 
-- [EDITORIAL.md](https://github.com/cardinaldatos/cardinal/blob/main/EDITORIAL.md) — 12123 B · `50c525e7`
+- [EDITORIAL.md](https://github.com/cardinaldatos/cardinal/blob/main/EDITORIAL.md) — 12478 B · `cafcfa43`
 - [LICENCIA.md](https://github.com/cardinaldatos/cardinal/blob/main/LICENCIA.md) — 3328 B · `73220b79`
 - [LICENSE](https://github.com/cardinaldatos/cardinal/blob/main/LICENSE) — 1072 B · `d8dd0101`
 - [README.md](https://github.com/cardinaldatos/cardinal/blob/main/README.md) — 11076 B · `eef5d8c2`
