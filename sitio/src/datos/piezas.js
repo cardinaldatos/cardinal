@@ -33,6 +33,17 @@
 
 export const PIEZAS = [
   {
+    slug: "diez-anos-despues-noruega",
+    titulo: "Diez años después, el título sigue sin cruzar",
+    resumen:
+      "En Noruega, más de la mitad de los universitarios inmigrantes de América Latina, África, Asia y Europa no UE con pocos años en el país trabaja fuera de su profesión. Diez años después la tasa baja, pero sigue multiplicando la local. Quienes logran entrar a puestos profesionales ganan casi lo mismo que los noruegos.",
+    fuente: "SSB",
+    anio: "2025",
+    publicado: "2026-12-16",
+    metodo: "sobrecualificacion-noruega",
+    script: "pipeline/sobrecualificacion_noruega.py",
+  },
+  {
     slug: "pobreza-migrantes-ue",
     titulo: "Vivir al borde",
     resumen:
