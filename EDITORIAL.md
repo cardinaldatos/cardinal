@@ -243,4 +243,9 @@ de cuánto pesan:
 - **Fechas y revisión visibles en cada pieza y nota.** Toda pieza publicada
   muestra su fecha de publicación, su última actualización (solo cuando es
   posterior a la publicación) y la firma «Revisado por María Córdova».
+- **Cadencia editorial.** Las piezas nuevas se publican los **miércoles, cada
+  dos semanas** (programadas a las 08:00 UTC-4 con el workflow de publicación
+  programada). Las dos semanas siguientes se dedican a difundir esa pieza en
+  Instagram (carrusel, historias y ángulos secundarios) e intercalar láminas
+  sobre Cardinal o notas metodológicas.
 - **Coma decimal en español** en todas las cifras (`45,3 %`, no `45.3%`).
