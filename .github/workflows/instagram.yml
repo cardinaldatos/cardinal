@@ -41,6 +41,9 @@ jobs:
       - name: Generar pobreza UE (carrusel e historias)
         run: cd instagram && node generar-pobreza-ue.mjs
 
+      - name: Generar pobreza UE (segundo carrusel)
+        run: cd instagram && node generar-pobreza-ue-extra.mjs
+
       - name: Generar series sobre Cardinal Datos
         run: cd instagram && node generar-sobre-cardinal.mjs
 

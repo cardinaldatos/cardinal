@@ -5,6 +5,7 @@
   "scripts": {
     "generar": "node generar.mjs",
     "pobreza-ue": "node generar-pobreza-ue.mjs",
+    "pobreza-ue-extra": "node generar-pobreza-ue-extra.mjs",
     "sobre-cardinal": "node generar-sobre-cardinal.mjs"
   },
   "dependencies": {
