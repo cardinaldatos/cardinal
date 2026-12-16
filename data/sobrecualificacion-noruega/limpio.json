@@ -1,0 +1,3606 @@
+{
+  "tablas": {
+    "residencia": "13652",
+    "sectores": "13651"
+  },
+  "actualizado_fuente": "2026-08-25",
+  "moneda": "NOK",
+  "edad": "20-66",
+  "anio": 2025,
+  "anio_salario_comparable": 2016,
+  "anios": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "origenes": [
+    {
+      "id": "eee",
+      "corto": "América Latina, África, Asia y Europa no UE",
+      "breve": "América Latina, África y Asia"
+    },
+    {
+      "id": "ddd",
+      "corto": "UE/AELC, nórdicos, EE. UU. y otros",
+      "breve": "UE, nórdicos y EE. UU."
+    },
+    {
+      "id": "zzz",
+      "corto": "Todos los inmigrantes",
+      "breve": "Todos los inmigrantes"
+    }
+  ],
+  "sexos": [
+    {
+      "id": "0",
+      "etiqueta": "Total"
+    },
+    {
+      "id": "2",
+      "etiqueta": "Mujeres"
+    },
+    {
+      "id": "1",
+      "etiqueta": "Hombres"
+    }
+  ],
+  "serie": [
+    {
+      "anio": 2015,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 801669,
+            "profesionales": 691270,
+            "otros": 110399,
+            "tasa_sobrecual": 13.8,
+            "mediana_total": 44850,
+            "mediana_prof": 45830,
+            "mediana_otros": 34980
+          },
+          "eee": {
+            "total": {
+              "total": 57448,
+              "profesionales": 32361,
+              "otros": 25087,
+              "tasa_sobrecual": 43.7,
+              "mediana_total": 38950,
+              "mediana_prof": 44160,
+              "mediana_otros": 30590
+            },
+            "02-09": {
+              "total": 24756,
+              "profesionales": 11322,
+              "otros": 13434,
+              "tasa_sobrecual": 54.3,
+              "mediana_total": 36530,
+              "mediana_prof": 45440,
+              "mediana_otros": 28670
+            },
+            "10+": {
+              "total": 32692,
+              "profesionales": 21039,
+              "otros": 11653,
+              "tasa_sobrecual": 35.6,
+              "mediana_total": 40130,
+              "mediana_prof": 43750,
+              "mediana_otros": 32240
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 79034,
+              "profesionales": 46921,
+              "otros": 32113,
+              "tasa_sobrecual": 40.6,
+              "mediana_total": 40550,
+              "mediana_prof": 47450,
+              "mediana_otros": 30640
+            },
+            "02-09": {
+              "total": 49717,
+              "profesionales": 23073,
+              "otros": 26644,
+              "tasa_sobrecual": 53.6,
+              "mediana_total": 36250,
+              "mediana_prof": 46250,
+              "mediana_otros": 30040
+            },
+            "10+": {
+              "total": 29317,
+              "profesionales": 23848,
+              "otros": 5469,
+              "tasa_sobrecual": 18.7,
+              "mediana_total": 45840,
+              "mediana_prof": 48430,
+              "mediana_otros": 34170
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 136482,
+              "profesionales": 79282,
+              "otros": 57200,
+              "tasa_sobrecual": 41.9,
+              "mediana_total": 39860,
+              "mediana_prof": 45850,
+              "mediana_otros": 30610
+            },
+            "02-09": {
+              "total": 74473,
+              "profesionales": 34395,
+              "otros": 40078,
+              "tasa_sobrecual": 53.8,
+              "mediana_total": 36350,
+              "mediana_prof": 45910,
+              "mediana_otros": 29650
+            },
+            "10+": {
+              "total": 62009,
+              "profesionales": 44887,
+              "otros": 17122,
+              "tasa_sobrecual": 27.6,
+              "mediana_total": 42690,
+              "mediana_prof": 45840,
+              "mediana_otros": 32750
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 338796,
+            "profesionales": 298315,
+            "otros": 40481,
+            "tasa_sobrecual": 11.9,
+            "mediana_total": 50890,
+            "mediana_prof": 52500,
+            "mediana_otros": 36170
+          },
+          "eee": {
+            "total": {
+              "total": 26044,
+              "profesionales": 15364,
+              "otros": 10680,
+              "tasa_sobrecual": 41,
+              "mediana_total": 41000,
+              "mediana_prof": 48080,
+              "mediana_otros": 31450
+            },
+            "02-09": {
+              "total": 11754,
+              "profesionales": 6259,
+              "otros": 5495,
+              "tasa_sobrecual": 46.8,
+              "mediana_total": 39410,
+              "mediana_prof": 49510,
+              "mediana_otros": 29300
+            },
+            "10+": {
+              "total": 14290,
+              "profesionales": 9105,
+              "otros": 5185,
+              "tasa_sobrecual": 36.3,
+              "mediana_total": 41750,
+              "mediana_prof": 46970,
+              "mediana_otros": 33330
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 39563,
+              "profesionales": 22737,
+              "otros": 16826,
+              "tasa_sobrecual": 42.5,
+              "mediana_total": 42130,
+              "mediana_prof": 52940,
+              "mediana_otros": 31830
+            },
+            "02-09": {
+              "total": 26804,
+              "profesionales": 12388,
+              "otros": 14416,
+              "tasa_sobrecual": 53.8,
+              "mediana_total": 37760,
+              "mediana_prof": 50710,
+              "mediana_otros": 31410
+            },
+            "10+": {
+              "total": 12759,
+              "profesionales": 10349,
+              "otros": 2410,
+              "tasa_sobrecual": 18.9,
+              "mediana_total": 51440,
+              "mediana_prof": 56400,
+              "mediana_otros": 35170
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 65607,
+              "profesionales": 38101,
+              "otros": 27506,
+              "tasa_sobrecual": 41.9,
+              "mediana_total": 41670,
+              "mediana_prof": 50640,
+              "mediana_otros": 31700
+            },
+            "02-09": {
+              "total": 38558,
+              "profesionales": 18647,
+              "otros": 19911,
+              "tasa_sobrecual": 51.6,
+              "mediana_total": 38280,
+              "mediana_prof": 50210,
+              "mediana_otros": 30910
+            },
+            "10+": {
+              "total": 27049,
+              "profesionales": 19454,
+              "otros": 7595,
+              "tasa_sobrecual": 28.1,
+              "mediana_total": 45790,
+              "mediana_prof": 51200,
+              "mediana_otros": 33910
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 462873,
+            "profesionales": 392955,
+            "otros": 69918,
+            "tasa_sobrecual": 15.1,
+            "mediana_total": 42060,
+            "mediana_prof": 42830,
+            "mediana_otros": 34160
+          },
+          "eee": {
+            "total": {
+              "total": 31404,
+              "profesionales": 16997,
+              "otros": 14407,
+              "tasa_sobrecual": 45.9,
+              "mediana_total": 37500,
+              "mediana_prof": 41840,
+              "mediana_otros": 29950
+            },
+            "02-09": {
+              "total": 13002,
+              "profesionales": 5063,
+              "otros": 7939,
+              "tasa_sobrecual": 61.1,
+              "mediana_total": 33750,
+              "mediana_prof": 41750,
+              "mediana_otros": 28360
+            },
+            "10+": {
+              "total": 18402,
+              "profesionales": 11934,
+              "otros": 6468,
+              "tasa_sobrecual": 35.1,
+              "mediana_total": 39060,
+              "mediana_prof": 41910,
+              "mediana_otros": 31520
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 39471,
+              "profesionales": 24184,
+              "otros": 15287,
+              "tasa_sobrecual": 38.7,
+              "mediana_total": 39290,
+              "mediana_prof": 43770,
+              "mediana_otros": 29010
+            },
+            "02-09": {
+              "total": 22913,
+              "profesionales": 10685,
+              "otros": 12228,
+              "tasa_sobrecual": 53.4,
+              "mediana_total": 34450,
+              "mediana_prof": 42130,
+              "mediana_otros": 28370
+            },
+            "10+": {
+              "total": 16558,
+              "profesionales": 13499,
+              "otros": 3059,
+              "tasa_sobrecual": 18.5,
+              "mediana_total": 43390,
+              "mediana_prof": 44970,
+              "mediana_otros": 33290
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 70875,
+              "profesionales": 41181,
+              "otros": 29694,
+              "tasa_sobrecual": 41.9,
+              "mediana_total": 38370,
+              "mediana_prof": 42990,
+              "mediana_otros": 29240
+            },
+            "02-09": {
+              "total": 35915,
+              "profesionales": 15748,
+              "otros": 20167,
+              "tasa_sobrecual": 56.2,
+              "mediana_total": 34180,
+              "mediana_prof": 42000,
+              "mediana_otros": 28370
+            },
+            "10+": {
+              "total": 34960,
+              "profesionales": 25433,
+              "otros": 9527,
+              "tasa_sobrecual": 27.3,
+              "mediana_total": 41160,
+              "mediana_prof": 43440,
+              "mediana_otros": 31990
+            }
+          }
+        }
+      }
+    },
+    {
+      "anio": 2016,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 820154,
+            "profesionales": 702808,
+            "otros": 117346,
+            "tasa_sobrecual": 14.3,
+            "mediana_total": 45710,
+            "mediana_prof": 46910,
+            "mediana_otros": 35420
+          },
+          "eee": {
+            "total": {
+              "total": 61197,
+              "profesionales": 34188,
+              "otros": 27009,
+              "tasa_sobrecual": 44.1,
+              "mediana_total": 39600,
+              "mediana_prof": 44920,
+              "mediana_otros": 31630
+            },
+            "02-09": {
+              "total": 26016,
+              "profesionales": 11480,
+              "otros": 14536,
+              "tasa_sobrecual": 55.9,
+              "mediana_total": 36670,
+              "mediana_prof": 45030,
+              "mediana_otros": 29500
+            },
+            "10+": {
+              "total": 35181,
+              "profesionales": 22708,
+              "otros": 12473,
+              "tasa_sobrecual": 35.5,
+              "mediana_total": 41210,
+              "mediana_prof": 44830,
+              "mediana_otros": 33030
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 83889,
+              "profesionales": 49291,
+              "otros": 34598,
+              "tasa_sobrecual": 41.2,
+              "mediana_total": 40880,
+              "mediana_prof": 48080,
+              "mediana_otros": 31540
+            },
+            "02-09": {
+              "total": 51966,
+              "profesionales": 23883,
+              "otros": 28083,
+              "tasa_sobrecual": 54,
+              "mediana_total": 36530,
+              "mediana_prof": 46080,
+              "mediana_otros": 30850
+            },
+            "10+": {
+              "total": 31923,
+              "profesionales": 25408,
+              "otros": 6515,
+              "tasa_sobrecual": 20.4,
+              "mediana_total": 46750,
+              "mediana_prof": 49850,
+              "mediana_otros": 34750
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 145086,
+              "profesionales": 83479,
+              "otros": 61607,
+              "tasa_sobrecual": 42.5,
+              "mediana_total": 40270,
+              "mediana_prof": 46600,
+              "mediana_otros": 31580
+            },
+            "02-09": {
+              "total": 77982,
+              "profesionales": 35363,
+              "otros": 42619,
+              "tasa_sobrecual": 54.7,
+              "mediana_total": 36540,
+              "mediana_prof": 45790,
+              "mediana_otros": 30490
+            },
+            "10+": {
+              "total": 67104,
+              "profesionales": 48116,
+              "otros": 18988,
+              "tasa_sobrecual": 28.3,
+              "mediana_total": 43700,
+              "mediana_prof": 47120,
+              "mediana_otros": 33540
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 343583,
+            "profesionales": 299992,
+            "otros": 43591,
+            "tasa_sobrecual": 12.7,
+            "mediana_total": 51670,
+            "mediana_prof": 53580,
+            "mediana_otros": 36620
+          },
+          "eee": {
+            "total": {
+              "total": 27744,
+              "profesionales": 16198,
+              "otros": 11546,
+              "tasa_sobrecual": 41.6,
+              "mediana_total": 41500,
+              "mediana_prof": 48270,
+              "mediana_otros": 32380
+            },
+            "02-09": {
+              "total": 12566,
+              "profesionales": 6386,
+              "otros": 6180,
+              "tasa_sobrecual": 49.2,
+              "mediana_total": 39120,
+              "mediana_prof": 48820,
+              "mediana_otros": 30220
+            },
+            "10+": {
+              "total": 15178,
+              "profesionales": 9812,
+              "otros": 5366,
+              "tasa_sobrecual": 35.4,
+              "mediana_total": 42860,
+              "mediana_prof": 47920,
+              "mediana_otros": 34230
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 41848,
+              "profesionales": 23850,
+              "otros": 17998,
+              "tasa_sobrecual": 43,
+              "mediana_total": 42140,
+              "mediana_prof": 53080,
+              "mediana_otros": 32600
+            },
+            "02-09": {
+              "total": 27723,
+              "profesionales": 12746,
+              "otros": 14977,
+              "tasa_sobrecual": 54,
+              "mediana_total": 37600,
+              "mediana_prof": 50000,
+              "mediana_otros": 32310
+            },
+            "10+": {
+              "total": 14125,
+              "profesionales": 11104,
+              "otros": 3021,
+              "tasa_sobrecual": 21.4,
+              "mediana_total": 51780,
+              "mediana_prof": 57260,
+              "mediana_otros": 35710
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 69592,
+              "profesionales": 40048,
+              "otros": 29544,
+              "tasa_sobrecual": 42.5,
+              "mediana_total": 41870,
+              "mediana_prof": 50880,
+              "mediana_otros": 32500
+            },
+            "02-09": {
+              "total": 40289,
+              "profesionales": 19132,
+              "otros": 21157,
+              "tasa_sobrecual": 52.5,
+              "mediana_total": 38100,
+              "mediana_prof": 49850,
+              "mediana_otros": 31830
+            },
+            "10+": {
+              "total": 29303,
+              "profesionales": 20916,
+              "otros": 8387,
+              "tasa_sobrecual": 28.6,
+              "mediana_total": 46550,
+              "mediana_prof": 52190,
+              "mediana_otros": 34820
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 476571,
+            "profesionales": 402816,
+            "otros": 73755,
+            "tasa_sobrecual": 15.5,
+            "mediana_total": 43030,
+            "mediana_prof": 43880,
+            "mediana_otros": 34650
+          },
+          "eee": {
+            "total": {
+              "total": 33453,
+              "profesionales": 17990,
+              "otros": 15463,
+              "tasa_sobrecual": 46.2,
+              "mediana_total": 38350,
+              "mediana_prof": 42830,
+              "mediana_otros": 30840
+            },
+            "02-09": {
+              "total": 13450,
+              "profesionales": 5094,
+              "otros": 8356,
+              "tasa_sobrecual": 62.1,
+              "mediana_total": 34270,
+              "mediana_prof": 41920,
+              "mediana_otros": 28960
+            },
+            "10+": {
+              "total": 20003,
+              "profesionales": 12896,
+              "otros": 7107,
+              "tasa_sobrecual": 35.5,
+              "mediana_total": 40080,
+              "mediana_prof": 43160,
+              "mediana_otros": 32400
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 42041,
+              "profesionales": 25441,
+              "otros": 16600,
+              "tasa_sobrecual": 39.5,
+              "mediana_total": 39960,
+              "mediana_prof": 44780,
+              "mediana_otros": 29870
+            },
+            "02-09": {
+              "total": 24243,
+              "profesionales": 11137,
+              "otros": 13106,
+              "tasa_sobrecual": 54.1,
+              "mediana_total": 34820,
+              "mediana_prof": 42720,
+              "mediana_otros": 29010
+            },
+            "10+": {
+              "total": 17798,
+              "profesionales": 14304,
+              "otros": 3494,
+              "tasa_sobrecual": 19.6,
+              "mediana_total": 44440,
+              "mediana_prof": 46210,
+              "mediana_otros": 33610
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 75494,
+              "profesionales": 43431,
+              "otros": 32063,
+              "tasa_sobrecual": 42.5,
+              "mediana_total": 39170,
+              "mediana_prof": 43860,
+              "mediana_otros": 30000
+            },
+            "02-09": {
+              "total": 37693,
+              "profesionales": 16231,
+              "otros": 21462,
+              "tasa_sobrecual": 56.9,
+              "mediana_total": 34590,
+              "mediana_prof": 42500,
+              "mediana_otros": 28980
+            },
+            "10+": {
+              "total": 37801,
+              "profesionales": 27200,
+              "otros": 10601,
+              "tasa_sobrecual": 28,
+              "mediana_total": 42190,
+              "mediana_prof": 44680,
+              "mediana_otros": 32680
+            }
+          }
+        }
+      }
+    },
+    {
+      "anio": 2017,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 841556,
+            "profesionales": 720122,
+            "otros": 121434,
+            "tasa_sobrecual": 14.4,
+            "mediana_total": 46930,
+            "mediana_prof": 48210,
+            "mediana_otros": 36240
+          },
+          "eee": {
+            "total": {
+              "total": 65995,
+              "profesionales": 36729,
+              "otros": 29266,
+              "tasa_sobrecual": 44.3,
+              "mediana_total": 40460,
+              "mediana_prof": 46120,
+              "mediana_otros": 32310
+            },
+            "02-09": {
+              "total": 27184,
+              "profesionales": 11714,
+              "otros": 15470,
+              "tasa_sobrecual": 56.9,
+              "mediana_total": 36960,
+              "mediana_prof": 45560,
+              "mediana_otros": 30000
+            },
+            "10+": {
+              "total": 38811,
+              "profesionales": 25015,
+              "otros": 13796,
+              "tasa_sobrecual": 35.5,
+              "mediana_total": 42400,
+              "mediana_prof": 46400,
+              "mediana_otros": 33730
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 88013,
+              "profesionales": 51106,
+              "otros": 36907,
+              "tasa_sobrecual": 41.9,
+              "mediana_total": 41690,
+              "mediana_prof": 49410,
+              "mediana_otros": 32480
+            },
+            "02-09": {
+              "total": 51676,
+              "profesionales": 23372,
+              "otros": 28304,
+              "tasa_sobrecual": 54.8,
+              "mediana_total": 37180,
+              "mediana_prof": 46960,
+              "mediana_otros": 31720
+            },
+            "10+": {
+              "total": 36337,
+              "profesionales": 27734,
+              "otros": 8603,
+              "tasa_sobrecual": 23.7,
+              "mediana_total": 47580,
+              "mediana_prof": 51210,
+              "mediana_otros": 35090
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 154008,
+              "profesionales": 87835,
+              "otros": 66173,
+              "tasa_sobrecual": 43,
+              "mediana_total": 41190,
+              "mediana_prof": 47920,
+              "mediana_otros": 32480
+            },
+            "02-09": {
+              "total": 78860,
+              "profesionales": 35086,
+              "otros": 43774,
+              "tasa_sobrecual": 55.5,
+              "mediana_total": 37100,
+              "mediana_prof": 46480,
+              "mediana_otros": 31260
+            },
+            "10+": {
+              "total": 75148,
+              "profesionales": 52749,
+              "otros": 22399,
+              "tasa_sobrecual": 29.8,
+              "mediana_total": 44860,
+              "mediana_prof": 48740,
+              "mediana_otros": 34240
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 351415,
+            "profesionales": 305933,
+            "otros": 45482,
+            "tasa_sobrecual": 12.9,
+            "mediana_total": 52820,
+            "mediana_prof": 54750,
+            "mediana_otros": 37500
+          },
+          "eee": {
+            "total": {
+              "total": 29783,
+              "profesionales": 17271,
+              "otros": 12512,
+              "tasa_sobrecual": 42,
+              "mediana_total": 42370,
+              "mediana_prof": 49850,
+              "mediana_otros": 32930
+            },
+            "02-09": {
+              "total": 13090,
+              "profesionales": 6434,
+              "otros": 6656,
+              "tasa_sobrecual": 50.8,
+              "mediana_total": 39110,
+              "mediana_prof": 49220,
+              "mediana_otros": 30850
+            },
+            "10+": {
+              "total": 16693,
+              "profesionales": 10837,
+              "otros": 5856,
+              "tasa_sobrecual": 35.1,
+              "mediana_total": 44250,
+              "mediana_prof": 50000,
+              "mediana_otros": 34820
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 43676,
+              "profesionales": 24399,
+              "otros": 19277,
+              "tasa_sobrecual": 44.1,
+              "mediana_total": 42880,
+              "mediana_prof": 54550,
+              "mediana_otros": 33750
+            },
+            "02-09": {
+              "total": 27080,
+              "profesionales": 12115,
+              "otros": 14965,
+              "tasa_sobrecual": 55.3,
+              "mediana_total": 38170,
+              "mediana_prof": 50950,
+              "mediana_otros": 33100
+            },
+            "10+": {
+              "total": 16596,
+              "profesionales": 12284,
+              "otros": 4312,
+              "tasa_sobrecual": 26,
+              "mediana_total": 51570,
+              "mediana_prof": 58700,
+              "mediana_otros": 36220
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 73459,
+              "profesionales": 41670,
+              "otros": 31789,
+              "tasa_sobrecual": 43.3,
+              "mediana_total": 42620,
+              "mediana_prof": 52250,
+              "mediana_otros": 33430
+            },
+            "02-09": {
+              "total": 40170,
+              "profesionales": 18549,
+              "otros": 21621,
+              "tasa_sobrecual": 53.8,
+              "mediana_total": 38530,
+              "mediana_prof": 50310,
+              "mediana_otros": 32530
+            },
+            "10+": {
+              "total": 33289,
+              "profesionales": 23121,
+              "otros": 10168,
+              "tasa_sobrecual": 30.5,
+              "mediana_total": 47580,
+              "mediana_prof": 54000,
+              "mediana_otros": 35440
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 490141,
+            "profesionales": 414189,
+            "otros": 75952,
+            "tasa_sobrecual": 15.5,
+            "mediana_total": 44330,
+            "mediana_prof": 45230,
+            "mediana_otros": 35470
+          },
+          "eee": {
+            "total": {
+              "total": 36212,
+              "profesionales": 19458,
+              "otros": 16754,
+              "tasa_sobrecual": 46.3,
+              "mediana_total": 39280,
+              "mediana_prof": 44050,
+              "mediana_otros": 31430
+            },
+            "02-09": {
+              "total": 14094,
+              "profesionales": 5280,
+              "otros": 8814,
+              "tasa_sobrecual": 62.5,
+              "mediana_total": 34900,
+              "mediana_prof": 42500,
+              "mediana_otros": 29410
+            },
+            "10+": {
+              "total": 22118,
+              "profesionales": 14178,
+              "otros": 7940,
+              "tasa_sobrecual": 35.9,
+              "mediana_total": 41250,
+              "mediana_prof": 44650,
+              "mediana_otros": 33020
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 44337,
+              "profesionales": 26707,
+              "otros": 17630,
+              "tasa_sobrecual": 39.8,
+              "mediana_total": 40880,
+              "mediana_prof": 45990,
+              "mediana_otros": 30500
+            },
+            "02-09": {
+              "total": 24596,
+              "profesionales": 11257,
+              "otros": 13339,
+              "tasa_sobrecual": 54.2,
+              "mediana_total": 35610,
+              "mediana_prof": 43630,
+              "mediana_otros": 29850
+            },
+            "10+": {
+              "total": 19741,
+              "profesionales": 15450,
+              "otros": 4291,
+              "tasa_sobrecual": 21.7,
+              "mediana_total": 45480,
+              "mediana_prof": 47630,
+              "mediana_otros": 33780
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 80549,
+              "profesionales": 46165,
+              "otros": 34384,
+              "tasa_sobrecual": 42.7,
+              "mediana_total": 40020,
+              "mediana_prof": 45150,
+              "mediana_otros": 30850
+            },
+            "02-09": {
+              "total": 38690,
+              "profesionales": 16537,
+              "otros": 22153,
+              "tasa_sobrecual": 57.3,
+              "mediana_total": 35260,
+              "mediana_prof": 43220,
+              "mediana_otros": 29670
+            },
+            "10+": {
+              "total": 41859,
+              "profesionales": 29628,
+              "otros": 12231,
+              "tasa_sobrecual": 29.2,
+              "mediana_total": 43230,
+              "mediana_prof": 46040,
+              "mediana_otros": 33320
+            }
+          }
+        }
+      }
+    },
+    {
+      "anio": 2018,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 863686,
+            "profesionales": 739675,
+            "otros": 124011,
+            "tasa_sobrecual": 14.4,
+            "mediana_total": 48300,
+            "mediana_prof": 49520,
+            "mediana_otros": 37340
+          },
+          "eee": {
+            "total": {
+              "total": 71746,
+              "profesionales": 40093,
+              "otros": 31653,
+              "tasa_sobrecual": 44.1,
+              "mediana_total": 41590,
+              "mediana_prof": 47670,
+              "mediana_otros": 33020
+            },
+            "02-09": {
+              "total": 28589,
+              "profesionales": 12122,
+              "otros": 16467,
+              "tasa_sobrecual": 57.6,
+              "mediana_total": 37420,
+              "mediana_prof": 46750,
+              "mediana_otros": 30650
+            },
+            "10+": {
+              "total": 43157,
+              "profesionales": 27971,
+              "otros": 15186,
+              "tasa_sobrecual": 35.2,
+              "mediana_total": 43750,
+              "mediana_prof": 47980,
+              "mediana_otros": 34650
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 91570,
+              "profesionales": 53340,
+              "otros": 38230,
+              "tasa_sobrecual": 41.7,
+              "mediana_total": 42950,
+              "mediana_prof": 50710,
+              "mediana_otros": 33590
+            },
+            "02-09": {
+              "total": 50135,
+              "profesionales": 22836,
+              "otros": 27299,
+              "tasa_sobrecual": 54.5,
+              "mediana_total": 38230,
+              "mediana_prof": 47980,
+              "mediana_otros": 32780
+            },
+            "10+": {
+              "total": 41435,
+              "profesionales": 30504,
+              "otros": 10931,
+              "tasa_sobrecual": 26.4,
+              "mediana_total": 48550,
+              "mediana_prof": 52890,
+              "mediana_otros": 35830
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 163316,
+              "profesionales": 93433,
+              "otros": 69883,
+              "tasa_sobrecual": 42.8,
+              "mediana_total": 42260,
+              "mediana_prof": 49520,
+              "mediana_otros": 33330
+            },
+            "02-09": {
+              "total": 78724,
+              "profesionales": 34958,
+              "otros": 43766,
+              "tasa_sobrecual": 55.6,
+              "mediana_total": 38000,
+              "mediana_prof": 47580,
+              "mediana_otros": 32300
+            },
+            "10+": {
+              "total": 84592,
+              "profesionales": 58475,
+              "otros": 26117,
+              "tasa_sobrecual": 30.9,
+              "mediana_total": 45930,
+              "mediana_prof": 50290,
+              "mediana_otros": 35090
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 359555,
+            "profesionales": 312683,
+            "otros": 46872,
+            "tasa_sobrecual": 13,
+            "mediana_total": 54260,
+            "mediana_prof": 56270,
+            "mediana_otros": 38560
+          },
+          "eee": {
+            "total": {
+              "total": 32574,
+              "profesionales": 18760,
+              "otros": 13814,
+              "tasa_sobrecual": 42.4,
+              "mediana_total": 43380,
+              "mediana_prof": 51550,
+              "mediana_otros": 33710
+            },
+            "02-09": {
+              "total": 14026,
+              "profesionales": 6560,
+              "otros": 7466,
+              "tasa_sobrecual": 53.2,
+              "mediana_total": 39040,
+              "mediana_prof": 50350,
+              "mediana_otros": 31300
+            },
+            "10+": {
+              "total": 18548,
+              "profesionales": 12200,
+              "otros": 6348,
+              "tasa_sobrecual": 34.2,
+              "mediana_total": 46000,
+              "mediana_prof": 52110,
+              "mediana_otros": 35740
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 45217,
+              "profesionales": 25305,
+              "otros": 19912,
+              "tasa_sobrecual": 44,
+              "mediana_total": 44200,
+              "mediana_prof": 56020,
+              "mediana_otros": 35120
+            },
+            "02-09": {
+              "total": 25936,
+              "profesionales": 11607,
+              "otros": 14329,
+              "tasa_sobrecual": 55.2,
+              "mediana_total": 39330,
+              "mediana_prof": 52000,
+              "mediana_otros": 34470
+            },
+            "10+": {
+              "total": 19281,
+              "profesionales": 13698,
+              "otros": 5583,
+              "tasa_sobrecual": 29,
+              "mediana_total": 52100,
+              "mediana_prof": 60140,
+              "mediana_otros": 37180
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 77791,
+              "profesionales": 44065,
+              "otros": 33726,
+              "tasa_sobrecual": 43.4,
+              "mediana_total": 43840,
+              "mediana_prof": 54080,
+              "mediana_otros": 34680
+            },
+            "02-09": {
+              "total": 39962,
+              "profesionales": 18167,
+              "otros": 21795,
+              "tasa_sobrecual": 54.5,
+              "mediana_total": 39290,
+              "mediana_prof": 51580,
+              "mediana_otros": 33680
+            },
+            "10+": {
+              "total": 37829,
+              "profesionales": 25898,
+              "otros": 11931,
+              "tasa_sobrecual": 31.5,
+              "mediana_total": 49040,
+              "mediana_prof": 55870,
+              "mediana_otros": 36530
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 504131,
+            "profesionales": 426992,
+            "otros": 77139,
+            "tasa_sobrecual": 15.3,
+            "mediana_total": 45530,
+            "mediana_prof": 46440,
+            "mediana_otros": 36540
+          },
+          "eee": {
+            "total": {
+              "total": 39172,
+              "profesionales": 21333,
+              "otros": 17839,
+              "tasa_sobrecual": 45.5,
+              "mediana_total": 40380,
+              "mediana_prof": 45410,
+              "mediana_otros": 32480
+            },
+            "02-09": {
+              "total": 14563,
+              "profesionales": 5562,
+              "otros": 9001,
+              "tasa_sobrecual": 61.8,
+              "mediana_total": 35810,
+              "mediana_prof": 43750,
+              "mediana_otros": 30050
+            },
+            "10+": {
+              "total": 24609,
+              "profesionales": 15771,
+              "otros": 8838,
+              "tasa_sobrecual": 35.9,
+              "mediana_total": 42360,
+              "mediana_prof": 45940,
+              "mediana_otros": 33820
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 46353,
+              "profesionales": 28035,
+              "otros": 18318,
+              "tasa_sobrecual": 39.5,
+              "mediana_total": 41960,
+              "mediana_prof": 47450,
+              "mediana_otros": 31400
+            },
+            "02-09": {
+              "total": 24199,
+              "profesionales": 11229,
+              "otros": 12970,
+              "tasa_sobrecual": 53.6,
+              "mediana_total": 36780,
+              "mediana_prof": 44800,
+              "mediana_otros": 30640
+            },
+            "10+": {
+              "total": 22154,
+              "profesionales": 16806,
+              "otros": 5348,
+              "tasa_sobrecual": 24.1,
+              "mediana_total": 46440,
+              "mediana_prof": 49130,
+              "mediana_otros": 34370
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 85525,
+              "profesionales": 49368,
+              "otros": 36157,
+              "tasa_sobrecual": 42.3,
+              "mediana_total": 41200,
+              "mediana_prof": 46510,
+              "mediana_otros": 31820
+            },
+            "02-09": {
+              "total": 38762,
+              "profesionales": 16791,
+              "otros": 21971,
+              "tasa_sobrecual": 56.7,
+              "mediana_total": 36370,
+              "mediana_prof": 44480,
+              "mediana_otros": 30460
+            },
+            "10+": {
+              "total": 46763,
+              "profesionales": 32577,
+              "otros": 14186,
+              "tasa_sobrecual": 30.3,
+              "mediana_total": 44230,
+              "mediana_prof": 47500,
+              "mediana_otros": 34080
+            }
+          }
+        }
+      }
+    },
+    {
+      "anio": 2019,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 884512,
+            "profesionales": 760083,
+            "otros": 124429,
+            "tasa_sobrecual": 14.1,
+            "mediana_total": 49980,
+            "mediana_prof": 51020,
+            "mediana_otros": 38560
+          },
+          "eee": {
+            "total": {
+              "total": 76676,
+              "profesionales": 43580,
+              "otros": 33096,
+              "tasa_sobrecual": 43.2,
+              "mediana_total": 43360,
+              "mediana_prof": 49760,
+              "mediana_otros": 34070
+            },
+            "02-09": {
+              "total": 29865,
+              "profesionales": 13061,
+              "otros": 16804,
+              "tasa_sobrecual": 56.3,
+              "mediana_total": 39240,
+              "mediana_prof": 48590,
+              "mediana_otros": 31990
+            },
+            "10+": {
+              "total": 46811,
+              "profesionales": 30519,
+              "otros": 16292,
+              "tasa_sobrecual": 34.8,
+              "mediana_total": 45530,
+              "mediana_prof": 50000,
+              "mediana_otros": 35820
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 89340,
+              "profesionales": 54532,
+              "otros": 34808,
+              "tasa_sobrecual": 39,
+              "mediana_total": 45490,
+              "mediana_prof": 52830,
+              "mediana_otros": 35000
+            },
+            "02-09": {
+              "total": 44821,
+              "profesionales": 21784,
+              "otros": 23037,
+              "tasa_sobrecual": 51.4,
+              "mediana_total": 40590,
+              "mediana_prof": 50010,
+              "mediana_otros": 33920
+            },
+            "10+": {
+              "total": 44519,
+              "profesionales": 32748,
+              "otros": 11771,
+              "tasa_sobrecual": 26.4,
+              "mediana_total": 50000,
+              "mediana_prof": 54740,
+              "mediana_otros": 37060
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 166016,
+              "profesionales": 98112,
+              "otros": 67904,
+              "tasa_sobrecual": 40.9,
+              "mediana_total": 44550,
+              "mediana_prof": 51310,
+              "mediana_otros": 34560
+            },
+            "02-09": {
+              "total": 74686,
+              "profesionales": 34845,
+              "otros": 39841,
+              "tasa_sobrecual": 53.3,
+              "mediana_total": 40000,
+              "mediana_prof": 49740,
+              "mediana_otros": 33230
+            },
+            "10+": {
+              "total": 91330,
+              "profesionales": 63267,
+              "otros": 28063,
+              "tasa_sobrecual": 30.7,
+              "mediana_total": 47730,
+              "mediana_prof": 52280,
+              "mediana_otros": 36210
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 367754,
+            "profesionales": 320383,
+            "otros": 47371,
+            "tasa_sobrecual": 12.9,
+            "mediana_total": 56160,
+            "mediana_prof": 58310,
+            "mediana_otros": 40000
+          },
+          "eee": {
+            "total": {
+              "total": 34580,
+              "profesionales": 20362,
+              "otros": 14218,
+              "tasa_sobrecual": 41.1,
+              "mediana_total": 45410,
+              "mediana_prof": 54000,
+              "mediana_otros": 34890
+            },
+            "02-09": {
+              "total": 14678,
+              "profesionales": 7066,
+              "otros": 7612,
+              "tasa_sobrecual": 51.9,
+              "mediana_total": 40630,
+              "mediana_prof": 52650,
+              "mediana_otros": 32530
+            },
+            "10+": {
+              "total": 19902,
+              "profesionales": 13296,
+              "otros": 6606,
+              "tasa_sobrecual": 33.2,
+              "mediana_total": 48090,
+              "mediana_prof": 54560,
+              "mediana_otros": 36900
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 42495,
+              "profesionales": 25489,
+              "otros": 17006,
+              "tasa_sobrecual": 40,
+              "mediana_total": 47690,
+              "mediana_prof": 58710,
+              "mediana_otros": 36720
+            },
+            "02-09": {
+              "total": 22175,
+              "profesionales": 10867,
+              "otros": 11308,
+              "tasa_sobrecual": 51,
+              "mediana_total": 42080,
+              "mediana_prof": 54510,
+              "mediana_otros": 35800
+            },
+            "10+": {
+              "total": 20320,
+              "profesionales": 14622,
+              "otros": 5698,
+              "tasa_sobrecual": 28,
+              "mediana_total": 54380,
+              "mediana_prof": 62500,
+              "mediana_otros": 38640
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 77075,
+              "profesionales": 45851,
+              "otros": 31224,
+              "tasa_sobrecual": 40.5,
+              "mediana_total": 46510,
+              "mediana_prof": 56480,
+              "mediana_otros": 35910
+            },
+            "02-09": {
+              "total": 36853,
+              "profesionales": 17933,
+              "otros": 18920,
+              "tasa_sobrecual": 51.3,
+              "mediana_total": 41670,
+              "mediana_prof": 53960,
+              "mediana_otros": 34910
+            },
+            "10+": {
+              "total": 40222,
+              "profesionales": 27918,
+              "otros": 12304,
+              "tasa_sobrecual": 30.6,
+              "mediana_total": 50870,
+              "mediana_prof": 58330,
+              "mediana_otros": 37720
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 516758,
+            "profesionales": 439700,
+            "otros": 77058,
+            "tasa_sobrecual": 14.9,
+            "mediana_total": 47170,
+            "mediana_prof": 48080,
+            "mediana_otros": 37640
+          },
+          "eee": {
+            "total": {
+              "total": 42096,
+              "profesionales": 23218,
+              "otros": 18878,
+              "tasa_sobrecual": 44.8,
+              "mediana_total": 42080,
+              "mediana_prof": 47290,
+              "mediana_otros": 33690
+            },
+            "02-09": {
+              "total": 15187,
+              "profesionales": 5995,
+              "otros": 9192,
+              "tasa_sobrecual": 60.5,
+              "mediana_total": 37470,
+              "mediana_prof": 45470,
+              "mediana_otros": 31110
+            },
+            "10+": {
+              "total": 26909,
+              "profesionales": 17223,
+              "otros": 9686,
+              "tasa_sobrecual": 36,
+              "mediana_total": 44170,
+              "mediana_prof": 47920,
+              "mediana_otros": 35000
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 46845,
+              "profesionales": 29043,
+              "otros": 17802,
+              "tasa_sobrecual": 38,
+              "mediana_total": 44170,
+              "mediana_prof": 49440,
+              "mediana_otros": 32790
+            },
+            "02-09": {
+              "total": 22646,
+              "profesionales": 10917,
+              "otros": 11729,
+              "tasa_sobrecual": 51.8,
+              "mediana_total": 38650,
+              "mediana_prof": 46930,
+              "mediana_otros": 31770
+            },
+            "10+": {
+              "total": 24199,
+              "profesionales": 18126,
+              "otros": 6073,
+              "tasa_sobrecual": 25.1,
+              "mediana_total": 47920,
+              "mediana_prof": 50690,
+              "mediana_otros": 35420
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 88941,
+              "profesionales": 52261,
+              "otros": 36680,
+              "tasa_sobrecual": 41.2,
+              "mediana_total": 43080,
+              "mediana_prof": 48430,
+              "mediana_otros": 33240
+            },
+            "02-09": {
+              "total": 37833,
+              "profesionales": 16912,
+              "otros": 20921,
+              "tasa_sobrecual": 55.3,
+              "mediana_total": 38100,
+              "mediana_prof": 46280,
+              "mediana_otros": 31520
+            },
+            "10+": {
+              "total": 51108,
+              "profesionales": 35349,
+              "otros": 15759,
+              "tasa_sobrecual": 30.8,
+              "mediana_total": 45830,
+              "mediana_prof": 49280,
+              "mediana_otros": 35070
+            }
+          }
+        }
+      }
+    },
+    {
+      "anio": 2020,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 899728,
+            "profesionales": 772095,
+            "otros": 127633,
+            "tasa_sobrecual": 14.2,
+            "mediana_total": 50340,
+            "mediana_prof": 51500,
+            "mediana_otros": 39280
+          },
+          "eee": {
+            "total": {
+              "total": 79687,
+              "profesionales": 46075,
+              "otros": 33612,
+              "tasa_sobrecual": 42.2,
+              "mediana_total": 44490,
+              "mediana_prof": 50390,
+              "mediana_otros": 34870
+            },
+            "02-09": {
+              "total": 29574,
+              "profesionales": 13439,
+              "otros": 16135,
+              "tasa_sobrecual": 54.6,
+              "mediana_total": 40630,
+              "mediana_prof": 49940,
+              "mediana_otros": 32480
+            },
+            "10+": {
+              "total": 50113,
+              "profesionales": 32636,
+              "otros": 17477,
+              "tasa_sobrecual": 34.9,
+              "mediana_total": 46280,
+              "mediana_prof": 50630,
+              "mediana_otros": 36140
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 90891,
+              "profesionales": 56564,
+              "otros": 34327,
+              "tasa_sobrecual": 37.8,
+              "mediana_total": 46570,
+              "mediana_prof": 53700,
+              "mediana_otros": 35780
+            },
+            "02-09": {
+              "total": 41277,
+              "profesionales": 21041,
+              "otros": 20236,
+              "tasa_sobrecual": 49,
+              "mediana_total": 41940,
+              "mediana_prof": 51000,
+              "mediana_otros": 34640
+            },
+            "10+": {
+              "total": 49614,
+              "profesionales": 35523,
+              "otros": 14091,
+              "tasa_sobrecual": 28.4,
+              "mediana_total": 50000,
+              "mediana_prof": 55210,
+              "mediana_otros": 37390
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 170578,
+              "profesionales": 102639,
+              "otros": 67939,
+              "tasa_sobrecual": 39.8,
+              "mediana_total": 45500,
+              "mediana_prof": 52080,
+              "mediana_otros": 35360
+            },
+            "02-09": {
+              "total": 70851,
+              "profesionales": 34480,
+              "otros": 36371,
+              "tasa_sobrecual": 51.3,
+              "mediana_total": 41420,
+              "mediana_prof": 50480,
+              "mediana_otros": 34000
+            },
+            "10+": {
+              "total": 99727,
+              "profesionales": 68159,
+              "otros": 31568,
+              "tasa_sobrecual": 31.7,
+              "mediana_total": 48060,
+              "mediana_prof": 52810,
+              "mediana_otros": 36670
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 372802,
+            "profesionales": 323776,
+            "otros": 49026,
+            "tasa_sobrecual": 13.2,
+            "mediana_total": 56780,
+            "mediana_prof": 58870,
+            "mediana_otros": 40590
+          },
+          "eee": {
+            "total": {
+              "total": 35715,
+              "profesionales": 21434,
+              "otros": 14281,
+              "tasa_sobrecual": 40,
+              "mediana_total": 46680,
+              "mediana_prof": 54740,
+              "mediana_otros": 35720
+            },
+            "02-09": {
+              "total": 14668,
+              "profesionales": 7314,
+              "otros": 7354,
+              "tasa_sobrecual": 50.1,
+              "mediana_total": 42190,
+              "mediana_prof": 53870,
+              "mediana_otros": 33760
+            },
+            "10+": {
+              "total": 21047,
+              "profesionales": 14120,
+              "otros": 6927,
+              "tasa_sobrecual": 32.9,
+              "mediana_total": 49170,
+              "mediana_prof": 55130,
+              "mediana_otros": 37460
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 43310,
+              "profesionales": 26437,
+              "otros": 16873,
+              "tasa_sobrecual": 39,
+              "mediana_total": 49160,
+              "mediana_prof": 59990,
+              "mediana_otros": 37670
+            },
+            "02-09": {
+              "total": 20581,
+              "profesionales": 10553,
+              "otros": 10028,
+              "tasa_sobrecual": 48.7,
+              "mediana_total": 43760,
+              "mediana_prof": 55810,
+              "mediana_otros": 36800
+            },
+            "10+": {
+              "total": 22729,
+              "profesionales": 15884,
+              "otros": 6845,
+              "tasa_sobrecual": 30.1,
+              "mediana_total": 54170,
+              "mediana_prof": 63130,
+              "mediana_otros": 39030
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 79025,
+              "profesionales": 47871,
+              "otros": 31154,
+              "tasa_sobrecual": 39.4,
+              "mediana_total": 47970,
+              "mediana_prof": 57420,
+              "mediana_otros": 36900
+            },
+            "02-09": {
+              "total": 35249,
+              "profesionales": 17867,
+              "otros": 17382,
+              "tasa_sobrecual": 49.3,
+              "mediana_total": 43180,
+              "mediana_prof": 55000,
+              "mediana_otros": 35720
+            },
+            "10+": {
+              "total": 43776,
+              "profesionales": 30004,
+              "otros": 13772,
+              "tasa_sobrecual": 31.5,
+              "mediana_total": 51330,
+              "mediana_prof": 58890,
+              "mediana_otros": 38330
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 526926,
+            "profesionales": 448319,
+            "otros": 78607,
+            "tasa_sobrecual": 14.9,
+            "mediana_total": 47730,
+            "mediana_prof": 48580,
+            "mediana_otros": 38320
+          },
+          "eee": {
+            "total": {
+              "total": 43972,
+              "profesionales": 24641,
+              "otros": 19331,
+              "tasa_sobrecual": 44,
+              "mediana_total": 42920,
+              "mediana_prof": 48050,
+              "mediana_otros": 34100
+            },
+            "02-09": {
+              "total": 14906,
+              "profesionales": 6125,
+              "otros": 8781,
+              "tasa_sobrecual": 58.9,
+              "mediana_total": 38740,
+              "mediana_prof": 46280,
+              "mediana_otros": 31570
+            },
+            "10+": {
+              "total": 29066,
+              "profesionales": 18516,
+              "otros": 10550,
+              "tasa_sobrecual": 36.3,
+              "mediana_total": 44690,
+              "mediana_prof": 48480,
+              "mediana_otros": 35490
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 47581,
+              "profesionales": 30127,
+              "otros": 17454,
+              "tasa_sobrecual": 36.7,
+              "mediana_total": 45000,
+              "mediana_prof": 49960,
+              "mediana_otros": 33630
+            },
+            "02-09": {
+              "total": 20696,
+              "profesionales": 10488,
+              "otros": 10208,
+              "tasa_sobrecual": 49.3,
+              "mediana_total": 40130,
+              "mediana_prof": 47580,
+              "mediana_otros": 32110
+            },
+            "10+": {
+              "total": 26885,
+              "profesionales": 19639,
+              "otros": 7246,
+              "tasa_sobrecual": 27,
+              "mediana_total": 47930,
+              "mediana_prof": 50990,
+              "mediana_otros": 35650
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 91553,
+              "profesionales": 54768,
+              "otros": 36785,
+              "tasa_sobrecual": 40.2,
+              "mediana_total": 44030,
+              "mediana_prof": 49020,
+              "mediana_otros": 33870
+            },
+            "02-09": {
+              "total": 35602,
+              "profesionales": 16613,
+              "otros": 18989,
+              "tasa_sobrecual": 53.3,
+              "mediana_total": 39780,
+              "mediana_prof": 47110,
+              "mediana_otros": 32050
+            },
+            "10+": {
+              "total": 55951,
+              "profesionales": 38155,
+              "otros": 17796,
+              "tasa_sobrecual": 31.8,
+              "mediana_total": 46220,
+              "mediana_prof": 49780,
+              "mediana_otros": 35560
+            }
+          }
+        }
+      }
+    },
+    {
+      "anio": 2021,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 929005,
+            "profesionales": 797782,
+            "otros": 131223,
+            "tasa_sobrecual": 14.1,
+            "mediana_total": 52710,
+            "mediana_prof": 54050,
+            "mediana_otros": 40900
+          },
+          "eee": {
+            "total": {
+              "total": 88809,
+              "profesionales": 51500,
+              "otros": 37309,
+              "tasa_sobrecual": 42,
+              "mediana_total": 46170,
+              "mediana_prof": 52770,
+              "mediana_otros": 36110
+            },
+            "02-09": {
+              "total": 32431,
+              "profesionales": 15080,
+              "otros": 17351,
+              "tasa_sobrecual": 53.5,
+              "mediana_total": 42270,
+              "mediana_prof": 51670,
+              "mediana_otros": 34050
+            },
+            "10+": {
+              "total": 56378,
+              "profesionales": 36420,
+              "otros": 19958,
+              "tasa_sobrecual": 35.4,
+              "mediana_total": 48220,
+              "mediana_prof": 53100,
+              "mediana_otros": 37510
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 95854,
+              "profesionales": 59853,
+              "otros": 36001,
+              "tasa_sobrecual": 37.6,
+              "mediana_total": 48610,
+              "mediana_prof": 56160,
+              "mediana_otros": 37350
+            },
+            "02-09": {
+              "total": 39899,
+              "profesionales": 20785,
+              "otros": 19114,
+              "tasa_sobrecual": 47.9,
+              "mediana_total": 43840,
+              "mediana_prof": 53370,
+              "mediana_otros": 36000
+            },
+            "10+": {
+              "total": 55955,
+              "profesionales": 39068,
+              "otros": 16887,
+              "tasa_sobrecual": 30.2,
+              "mediana_total": 51630,
+              "mediana_prof": 57580,
+              "mediana_otros": 38810
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 184663,
+              "profesionales": 111353,
+              "otros": 73310,
+              "tasa_sobrecual": 39.7,
+              "mediana_total": 47460,
+              "mediana_prof": 54420,
+              "mediana_otros": 36760
+            },
+            "02-09": {
+              "total": 72330,
+              "profesionales": 35865,
+              "otros": 36465,
+              "tasa_sobrecual": 50.4,
+              "mediana_total": 43010,
+              "mediana_prof": 52690,
+              "mediana_otros": 35190
+            },
+            "10+": {
+              "total": 112333,
+              "profesionales": 75488,
+              "otros": 36845,
+              "tasa_sobrecual": 32.8,
+              "mediana_total": 50000,
+              "mediana_prof": 55250,
+              "mediana_otros": 38000
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 384455,
+            "profesionales": 333637,
+            "otros": 50818,
+            "tasa_sobrecual": 13.2,
+            "mediana_total": 59050,
+            "mediana_prof": 61180,
+            "mediana_otros": 42110
+          },
+          "eee": {
+            "total": {
+              "total": 39637,
+              "profesionales": 24111,
+              "otros": 15526,
+              "tasa_sobrecual": 39.2,
+              "mediana_total": 48830,
+              "mediana_prof": 57340,
+              "mediana_otros": 37350
+            },
+            "02-09": {
+              "total": 16122,
+              "profesionales": 8310,
+              "otros": 7812,
+              "tasa_sobrecual": 48.5,
+              "mediana_total": 44170,
+              "mediana_prof": 55690,
+              "mediana_otros": 35700
+            },
+            "10+": {
+              "total": 23515,
+              "profesionales": 15801,
+              "otros": 7714,
+              "tasa_sobrecual": 32.8,
+              "mediana_total": 51350,
+              "mediana_prof": 58180,
+              "mediana_otros": 38810
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 45235,
+              "profesionales": 27825,
+              "otros": 17410,
+              "tasa_sobrecual": 38.5,
+              "mediana_total": 51030,
+              "mediana_prof": 62410,
+              "mediana_otros": 39370
+            },
+            "02-09": {
+              "total": 19490,
+              "profesionales": 10277,
+              "otros": 9213,
+              "tasa_sobrecual": 47.3,
+              "mediana_total": 45830,
+              "mediana_prof": 58330,
+              "mediana_otros": 38350
+            },
+            "10+": {
+              "total": 25745,
+              "profesionales": 17548,
+              "otros": 8197,
+              "tasa_sobrecual": 31.8,
+              "mediana_total": 55440,
+              "mediana_prof": 65470,
+              "mediana_otros": 40590
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 84872,
+              "profesionales": 51936,
+              "otros": 32936,
+              "tasa_sobrecual": 38.8,
+              "mediana_total": 50000,
+              "mediana_prof": 59940,
+              "mediana_otros": 38520
+            },
+            "02-09": {
+              "total": 35612,
+              "profesionales": 18587,
+              "otros": 17025,
+              "tasa_sobrecual": 47.8,
+              "mediana_total": 45100,
+              "mediana_prof": 57190,
+              "mediana_otros": 37350
+            },
+            "10+": {
+              "total": 49260,
+              "profesionales": 33349,
+              "otros": 15911,
+              "tasa_sobrecual": 32.3,
+              "mediana_total": 53300,
+              "mediana_prof": 61340,
+              "mediana_otros": 39860
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 544550,
+            "profesionales": 464145,
+            "otros": 80405,
+            "tasa_sobrecual": 14.8,
+            "mediana_total": 50000,
+            "mediana_prof": 50950,
+            "mediana_otros": 40000
+          },
+          "eee": {
+            "total": {
+              "total": 49172,
+              "profesionales": 27389,
+              "otros": 21783,
+              "tasa_sobrecual": 44.3,
+              "mediana_total": 44530,
+              "mediana_prof": 50150,
+              "mediana_otros": 35180
+            },
+            "02-09": {
+              "total": 16309,
+              "profesionales": 6770,
+              "otros": 9539,
+              "tasa_sobrecual": 58.5,
+              "mediana_total": 40000,
+              "mediana_prof": 48330,
+              "mediana_otros": 32480
+            },
+            "10+": {
+              "total": 32863,
+              "profesionales": 20619,
+              "otros": 12244,
+              "tasa_sobrecual": 37.3,
+              "mediana_total": 46300,
+              "mediana_prof": 50680,
+              "mediana_otros": 36600
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 50619,
+              "profesionales": 32028,
+              "otros": 18591,
+              "tasa_sobrecual": 36.7,
+              "mediana_total": 46890,
+              "mediana_prof": 52150,
+              "mediana_otros": 35000
+            },
+            "02-09": {
+              "total": 20409,
+              "profesionales": 10508,
+              "otros": 9901,
+              "tasa_sobrecual": 48.5,
+              "mediana_total": 42080,
+              "mediana_prof": 49760,
+              "mediana_otros": 33470
+            },
+            "10+": {
+              "total": 30210,
+              "profesionales": 21520,
+              "otros": 8690,
+              "tasa_sobrecual": 28.8,
+              "mediana_total": 49620,
+              "mediana_prof": 53340,
+              "mediana_otros": 36830
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 99791,
+              "profesionales": 59417,
+              "otros": 40374,
+              "tasa_sobrecual": 40.5,
+              "mediana_total": 45760,
+              "mediana_prof": 51250,
+              "mediana_otros": 35070
+            },
+            "02-09": {
+              "total": 36718,
+              "profesionales": 17278,
+              "otros": 19440,
+              "tasa_sobrecual": 52.9,
+              "mediana_total": 41140,
+              "mediana_prof": 49280,
+              "mediana_otros": 33220
+            },
+            "10+": {
+              "total": 63073,
+              "profesionales": 42139,
+              "otros": 20934,
+              "tasa_sobrecual": 33.2,
+              "mediana_total": 47860,
+              "mediana_prof": 51970,
+              "mediana_otros": 36700
+            }
+          }
+        }
+      }
+    },
+    {
+      "anio": 2022,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 949279,
+            "profesionales": 817532,
+            "otros": 131747,
+            "tasa_sobrecual": 13.9,
+            "mediana_total": 54540,
+            "mediana_prof": 56010,
+            "mediana_otros": 42850
+          },
+          "eee": {
+            "total": {
+              "total": 95881,
+              "profesionales": 56542,
+              "otros": 39339,
+              "tasa_sobrecual": 41,
+              "mediana_total": 48230,
+              "mediana_prof": 55050,
+              "mediana_otros": 37700
+            },
+            "02-09": {
+              "total": 33195,
+              "profesionales": 16083,
+              "otros": 17112,
+              "tasa_sobrecual": 51.5,
+              "mediana_total": 44240,
+              "mediana_prof": 53790,
+              "mediana_otros": 35660
+            },
+            "10+": {
+              "total": 62686,
+              "profesionales": 40459,
+              "otros": 22227,
+              "tasa_sobrecual": 35.5,
+              "mediana_total": 50020,
+              "mediana_prof": 55550,
+              "mediana_otros": 39090
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 99292,
+              "profesionales": 62782,
+              "otros": 36510,
+              "tasa_sobrecual": 36.8,
+              "mediana_total": 50500,
+              "mediana_prof": 58390,
+              "mediana_otros": 39140
+            },
+            "02-09": {
+              "total": 37871,
+              "profesionales": 20404,
+              "otros": 17467,
+              "tasa_sobrecual": 46.1,
+              "mediana_total": 45970,
+              "mediana_prof": 55440,
+              "mediana_otros": 37710
+            },
+            "10+": {
+              "total": 61421,
+              "profesionales": 42378,
+              "otros": 19043,
+              "tasa_sobrecual": 31,
+              "mediana_total": 53330,
+              "mediana_prof": 59920,
+              "mediana_otros": 40450
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 195173,
+              "profesionales": 119324,
+              "otros": 75849,
+              "tasa_sobrecual": 38.9,
+              "mediana_total": 49490,
+              "mediana_prof": 56830,
+              "mediana_otros": 38430
+            },
+            "02-09": {
+              "total": 71066,
+              "profesionales": 36487,
+              "otros": 34579,
+              "tasa_sobrecual": 48.7,
+              "mediana_total": 45150,
+              "mediana_prof": 54690,
+              "mediana_otros": 36790
+            },
+            "10+": {
+              "total": 124107,
+              "profesionales": 82837,
+              "otros": 41270,
+              "tasa_sobrecual": 33.3,
+              "mediana_total": 51620,
+              "mediana_prof": 57770,
+              "mediana_otros": 39720
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 392979,
+            "profesionales": 341938,
+            "otros": 51041,
+            "tasa_sobrecual": 13,
+            "mediana_total": 61560,
+            "mediana_prof": 63930,
+            "mediana_otros": 44170
+          },
+          "eee": {
+            "total": {
+              "total": 42474,
+              "profesionales": 26440,
+              "otros": 16034,
+              "tasa_sobrecual": 37.8,
+              "mediana_total": 51000,
+              "mediana_prof": 60000,
+              "mediana_otros": 39210
+            },
+            "02-09": {
+              "total": 16414,
+              "profesionales": 8790,
+              "otros": 7624,
+              "tasa_sobrecual": 46.4,
+              "mediana_total": 46480,
+              "mediana_prof": 58020,
+              "mediana_otros": 37410
+            },
+            "10+": {
+              "total": 26060,
+              "profesionales": 17650,
+              "otros": 8410,
+              "tasa_sobrecual": 32.3,
+              "mediana_total": 53830,
+              "mediana_prof": 60890,
+              "mediana_otros": 40590
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 46582,
+              "profesionales": 29046,
+              "otros": 17536,
+              "tasa_sobrecual": 37.6,
+              "mediana_total": 53760,
+              "mediana_prof": 65750,
+              "mediana_otros": 41420
+            },
+            "02-09": {
+              "total": 18311,
+              "profesionales": 10013,
+              "otros": 8298,
+              "tasa_sobrecual": 45.3,
+              "mediana_total": 48320,
+              "mediana_prof": 60650,
+              "mediana_otros": 40590
+            },
+            "10+": {
+              "total": 28271,
+              "profesionales": 19033,
+              "otros": 9238,
+              "tasa_sobrecual": 32.7,
+              "mediana_total": 57660,
+              "mediana_prof": 68820,
+              "mediana_otros": 42380
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 89056,
+              "profesionales": 55486,
+              "otros": 33570,
+              "tasa_sobrecual": 37.7,
+              "mediana_total": 52430,
+              "mediana_prof": 62520,
+              "mediana_otros": 40590
+            },
+            "02-09": {
+              "total": 34725,
+              "profesionales": 18803,
+              "otros": 15922,
+              "tasa_sobrecual": 45.9,
+              "mediana_total": 47500,
+              "mediana_prof": 59490,
+              "mediana_otros": 39260
+            },
+            "10+": {
+              "total": 54331,
+              "profesionales": 36683,
+              "otros": 17648,
+              "tasa_sobrecual": 32.5,
+              "mediana_total": 55530,
+              "mediana_prof": 64630,
+              "mediana_otros": 41670
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 556300,
+            "profesionales": 475594,
+            "otros": 80706,
+            "tasa_sobrecual": 14.5,
+            "mediana_total": 51660,
+            "mediana_prof": 52560,
+            "mediana_otros": 41810
+          },
+          "eee": {
+            "total": {
+              "total": 53407,
+              "profesionales": 30102,
+              "otros": 23305,
+              "tasa_sobrecual": 43.6,
+              "mediana_total": 46260,
+              "mediana_prof": 52140,
+              "mediana_otros": 36570
+            },
+            "02-09": {
+              "total": 16781,
+              "profesionales": 7293,
+              "otros": 9488,
+              "tasa_sobrecual": 56.5,
+              "mediana_total": 41730,
+              "mediana_prof": 50000,
+              "mediana_otros": 33880
+            },
+            "10+": {
+              "total": 36626,
+              "profesionales": 22809,
+              "otros": 13817,
+              "tasa_sobrecual": 37.7,
+              "mediana_total": 48030,
+              "mediana_prof": 52770,
+              "mediana_otros": 38170
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 52710,
+              "profesionales": 33736,
+              "otros": 18974,
+              "tasa_sobrecual": 36,
+              "mediana_total": 48610,
+              "mediana_prof": 54130,
+              "mediana_otros": 36580
+            },
+            "02-09": {
+              "total": 19560,
+              "profesionales": 10391,
+              "otros": 9169,
+              "tasa_sobrecual": 46.9,
+              "mediana_total": 44080,
+              "mediana_prof": 51630,
+              "mediana_otros": 35040
+            },
+            "10+": {
+              "total": 33150,
+              "profesionales": 23345,
+              "otros": 9805,
+              "tasa_sobrecual": 29.6,
+              "mediana_total": 50890,
+              "mediana_prof": 55200,
+              "mediana_otros": 38070
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 106117,
+              "profesionales": 63838,
+              "otros": 42279,
+              "tasa_sobrecual": 39.8,
+              "mediana_total": 47470,
+              "mediana_prof": 53130,
+              "mediana_otros": 36570
+            },
+            "02-09": {
+              "total": 36341,
+              "profesionales": 17684,
+              "otros": 18657,
+              "tasa_sobrecual": 51.3,
+              "mediana_total": 43030,
+              "mediana_prof": 50840,
+              "mediana_otros": 34830
+            },
+            "10+": {
+              "total": 69776,
+              "profesionales": 46154,
+              "otros": 23622,
+              "tasa_sobrecual": 33.9,
+              "mediana_total": 49480,
+              "mediana_prof": 53950,
+              "mediana_otros": 38150
+            }
+          }
+        }
+      }
+    },
+    {
+      "anio": 2023,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 964590,
+            "profesionales": 832268,
+            "otros": 132322,
+            "tasa_sobrecual": 13.7,
+            "mediana_total": 58310,
+            "mediana_prof": 59670,
+            "mediana_otros": 45470
+          },
+          "eee": {
+            "total": {
+              "total": 101421,
+              "profesionales": 60861,
+              "otros": 40560,
+              "tasa_sobrecual": 40,
+              "mediana_total": 51300,
+              "mediana_prof": 58530,
+              "mediana_otros": 40000
+            },
+            "02-09": {
+              "total": 34258,
+              "profesionales": 17185,
+              "otros": 17073,
+              "tasa_sobrecual": 49.8,
+              "mediana_total": 46930,
+              "mediana_prof": 56810,
+              "mediana_otros": 37680
+            },
+            "10+": {
+              "total": 67163,
+              "profesionales": 43676,
+              "otros": 23487,
+              "tasa_sobrecual": 35,
+              "mediana_total": 53380,
+              "mediana_prof": 59170,
+              "mediana_otros": 41330
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 102693,
+              "profesionales": 65656,
+              "otros": 37037,
+              "tasa_sobrecual": 36.1,
+              "mediana_total": 54090,
+              "mediana_prof": 62000,
+              "mediana_otros": 41310
+            },
+            "02-09": {
+              "total": 36554,
+              "profesionales": 20100,
+              "otros": 16454,
+              "tasa_sobrecual": 45,
+              "mediana_total": 48840,
+              "mediana_prof": 58330,
+              "mediana_otros": 39870
+            },
+            "10+": {
+              "total": 66139,
+              "profesionales": 45556,
+              "otros": 20583,
+              "tasa_sobrecual": 31.1,
+              "mediana_total": 56670,
+              "mediana_prof": 63450,
+              "mediana_otros": 42500
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 204114,
+              "profesionales": 126517,
+              "otros": 77597,
+              "tasa_sobrecual": 38,
+              "mediana_total": 52600,
+              "mediana_prof": 60170,
+              "mediana_otros": 40630
+            },
+            "02-09": {
+              "total": 70812,
+              "profesionales": 37285,
+              "otros": 33527,
+              "tasa_sobrecual": 47.3,
+              "mediana_total": 48000,
+              "mediana_prof": 57780,
+              "mediana_otros": 38890
+            },
+            "10+": {
+              "total": 133302,
+              "profesionales": 89232,
+              "otros": 44070,
+              "tasa_sobrecual": 33.1,
+              "mediana_total": 54960,
+              "mediana_prof": 61330,
+              "mediana_otros": 41860
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 398618,
+            "profesionales": 347039,
+            "otros": 51579,
+            "tasa_sobrecual": 12.9,
+            "mediana_total": 65190,
+            "mediana_prof": 67550,
+            "mediana_otros": 46690
+          },
+          "eee": {
+            "total": {
+              "total": 44955,
+              "profesionales": 28552,
+              "otros": 16403,
+              "tasa_sobrecual": 36.5,
+              "mediana_total": 54720,
+              "mediana_prof": 63650,
+              "mediana_otros": 41310
+            },
+            "02-09": {
+              "total": 17065,
+              "profesionales": 9535,
+              "otros": 7530,
+              "tasa_sobrecual": 44.1,
+              "mediana_total": 49500,
+              "mediana_prof": 60830,
+              "mediana_otros": 39300
+            },
+            "10+": {
+              "total": 27890,
+              "profesionales": 19017,
+              "otros": 8873,
+              "tasa_sobrecual": 31.8,
+              "mediana_total": 57420,
+              "mediana_prof": 64970,
+              "mediana_otros": 42920
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 47929,
+              "profesionales": 30326,
+              "otros": 17603,
+              "tasa_sobrecual": 36.7,
+              "mediana_total": 57320,
+              "mediana_prof": 69220,
+              "mediana_otros": 43760
+            },
+            "02-09": {
+              "total": 17643,
+              "profesionales": 9900,
+              "otros": 7743,
+              "tasa_sobrecual": 43.9,
+              "mediana_total": 51110,
+              "mediana_prof": 63710,
+              "mediana_otros": 42300
+            },
+            "10+": {
+              "total": 30286,
+              "profesionales": 20426,
+              "otros": 9860,
+              "tasa_sobrecual": 32.6,
+              "mediana_total": 61060,
+              "mediana_prof": 72180,
+              "mediana_otros": 44920
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 92884,
+              "profesionales": 58878,
+              "otros": 34006,
+              "tasa_sobrecual": 36.6,
+              "mediana_total": 56020,
+              "mediana_prof": 66330,
+              "mediana_otros": 42630
+            },
+            "02-09": {
+              "total": 34708,
+              "profesionales": 19435,
+              "otros": 15273,
+              "tasa_sobrecual": 44,
+              "mediana_total": 50120,
+              "mediana_prof": 62500,
+              "mediana_otros": 41080
+            },
+            "10+": {
+              "total": 58176,
+              "profesionales": 39443,
+              "otros": 18733,
+              "tasa_sobrecual": 32.2,
+              "mediana_total": 59210,
+              "mediana_prof": 68330,
+              "mediana_otros": 44030
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 565972,
+            "profesionales": 485229,
+            "otros": 80743,
+            "tasa_sobrecual": 14.3,
+            "mediana_total": 55180,
+            "mediana_prof": 56240,
+            "mediana_otros": 44520
+          },
+          "eee": {
+            "total": {
+              "total": 56466,
+              "profesionales": 32309,
+              "otros": 24157,
+              "tasa_sobrecual": 42.8,
+              "mediana_total": 49410,
+              "mediana_prof": 55460,
+              "mediana_otros": 39000
+            },
+            "02-09": {
+              "total": 17193,
+              "profesionales": 7650,
+              "otros": 9543,
+              "tasa_sobrecual": 55.5,
+              "mediana_total": 44390,
+              "mediana_prof": 52920,
+              "mediana_otros": 36060
+            },
+            "10+": {
+              "total": 39273,
+              "profesionales": 24659,
+              "otros": 14614,
+              "tasa_sobrecual": 37.2,
+              "mediana_total": 51040,
+              "mediana_prof": 56040,
+              "mediana_otros": 40610
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 54764,
+              "profesionales": 35330,
+              "otros": 19434,
+              "tasa_sobrecual": 35.5,
+              "mediana_total": 51680,
+              "mediana_prof": 57500,
+              "mediana_otros": 38930
+            },
+            "02-09": {
+              "total": 18911,
+              "profesionales": 10200,
+              "otros": 8711,
+              "tasa_sobrecual": 46.1,
+              "mediana_total": 46750,
+              "mediana_prof": 54550,
+              "mediana_otros": 37300
+            },
+            "10+": {
+              "total": 35853,
+              "profesionales": 25130,
+              "otros": 10723,
+              "tasa_sobrecual": 29.9,
+              "mediana_total": 54170,
+              "mediana_prof": 58610,
+              "mediana_otros": 40460
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 111230,
+              "profesionales": 67639,
+              "otros": 43591,
+              "tasa_sobrecual": 39.2,
+              "mediana_total": 50430,
+              "mediana_prof": 56560,
+              "mediana_otros": 38970
+            },
+            "02-09": {
+              "total": 36104,
+              "profesionales": 17850,
+              "otros": 18254,
+              "tasa_sobrecual": 50.6,
+              "mediana_total": 45710,
+              "mediana_prof": 54000,
+              "mediana_otros": 36760
+            },
+            "10+": {
+              "total": 75126,
+              "profesionales": 49789,
+              "otros": 25337,
+              "tasa_sobrecual": 33.7,
+              "mediana_total": 52480,
+              "mediana_prof": 57300,
+              "mediana_otros": 40550
+            }
+          }
+        }
+      }
+    },
+    {
+      "anio": 2024,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 978787,
+            "profesionales": 844428,
+            "otros": 134359,
+            "tasa_sobrecual": 13.7,
+            "mediana_total": 61160,
+            "mediana_prof": 62520,
+            "mediana_otros": 47600
+          },
+          "eee": {
+            "total": {
+              "total": 114783,
+              "profesionales": 66403,
+              "otros": 48380,
+              "tasa_sobrecual": 42.1,
+              "mediana_total": 53070,
+              "mediana_prof": 61440,
+              "mediana_otros": 41390
+            },
+            "02-09": {
+              "total": 43507,
+              "profesionales": 19806,
+              "otros": 23701,
+              "tasa_sobrecual": 54.5,
+              "mediana_total": 47090,
+              "mediana_prof": 59270,
+              "mediana_otros": 38680
+            },
+            "10+": {
+              "total": 71276,
+              "profesionales": 46597,
+              "otros": 24679,
+              "tasa_sobrecual": 34.6,
+              "mediana_total": 56190,
+              "mediana_prof": 62140,
+              "mediana_otros": 43650
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 106092,
+              "profesionales": 68529,
+              "otros": 37563,
+              "tasa_sobrecual": 35.4,
+              "mediana_total": 57080,
+              "mediana_prof": 65000,
+              "mediana_otros": 43440
+            },
+            "02-09": {
+              "total": 36022,
+              "profesionales": 20275,
+              "otros": 15747,
+              "tasa_sobrecual": 43.7,
+              "mediana_total": 51590,
+              "mediana_prof": 61640,
+              "mediana_otros": 41730
+            },
+            "10+": {
+              "total": 70070,
+              "profesionales": 48254,
+              "otros": 21816,
+              "tasa_sobrecual": 31.1,
+              "mediana_total": 59500,
+              "mediana_prof": 66620,
+              "mediana_otros": 44760
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 220875,
+              "profesionales": 134932,
+              "otros": 85943,
+              "tasa_sobrecual": 38.9,
+              "mediana_total": 55000,
+              "mediana_prof": 63170,
+              "mediana_otros": 42420
+            },
+            "02-09": {
+              "total": 79529,
+              "profesionales": 40081,
+              "otros": 39448,
+              "tasa_sobrecual": 49.6,
+              "mediana_total": 49170,
+              "mediana_prof": 60500,
+              "mediana_otros": 40000
+            },
+            "10+": {
+              "total": 141346,
+              "profesionales": 94851,
+              "otros": 46495,
+              "tasa_sobrecual": 32.9,
+              "mediana_total": 57840,
+              "mediana_prof": 64340,
+              "mediana_otros": 44120
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 404222,
+            "profesionales": 351358,
+            "otros": 52864,
+            "tasa_sobrecual": 13.1,
+            "mediana_total": 68300,
+            "mediana_prof": 70680,
+            "mediana_otros": 48910
+          },
+          "eee": {
+            "total": {
+              "total": 50155,
+              "profesionales": 30985,
+              "otros": 19170,
+              "tasa_sobrecual": 38.2,
+              "mediana_total": 56720,
+              "mediana_prof": 66670,
+              "mediana_otros": 42820
+            },
+            "02-09": {
+              "total": 20528,
+              "profesionales": 10721,
+              "otros": 9807,
+              "tasa_sobrecual": 47.8,
+              "mediana_total": 50050,
+              "mediana_prof": 63750,
+              "mediana_otros": 40590
+            },
+            "10+": {
+              "total": 29627,
+              "profesionales": 20264,
+              "otros": 9363,
+              "tasa_sobrecual": 31.6,
+              "mediana_total": 60110,
+              "mediana_prof": 68150,
+              "mediana_otros": 45170
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 49246,
+              "profesionales": 31664,
+              "otros": 17582,
+              "tasa_sobrecual": 35.7,
+              "mediana_total": 60750,
+              "mediana_prof": 72490,
+              "mediana_otros": 45970
+            },
+            "02-09": {
+              "total": 17406,
+              "profesionales": 10085,
+              "otros": 7321,
+              "tasa_sobrecual": 42.1,
+              "mediana_total": 54460,
+              "mediana_prof": 66670,
+              "mediana_otros": 44430
+            },
+            "10+": {
+              "total": 31840,
+              "profesionales": 21579,
+              "otros": 10261,
+              "tasa_sobrecual": 32.2,
+              "mediana_total": 64220,
+              "mediana_prof": 75670,
+              "mediana_otros": 47230
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 99401,
+              "profesionales": 62649,
+              "otros": 36752,
+              "tasa_sobrecual": 37,
+              "mediana_total": 58770,
+              "mediana_prof": 69480,
+              "mediana_otros": 44540
+            },
+            "02-09": {
+              "total": 37934,
+              "profesionales": 20806,
+              "otros": 17128,
+              "tasa_sobrecual": 45.2,
+              "mediana_total": 52180,
+              "mediana_prof": 65130,
+              "mediana_otros": 42330
+            },
+            "10+": {
+              "total": 61467,
+              "profesionales": 41843,
+              "otros": 19624,
+              "tasa_sobrecual": 31.9,
+              "mediana_total": 62090,
+              "mediana_prof": 71640,
+              "mediana_otros": 46300
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 574565,
+            "profesionales": 493070,
+            "otros": 81495,
+            "tasa_sobrecual": 14.2,
+            "mediana_total": 58120,
+            "mediana_prof": 59160,
+            "mediana_otros": 46670
+          },
+          "eee": {
+            "total": {
+              "total": 64628,
+              "profesionales": 35418,
+              "otros": 29210,
+              "tasa_sobrecual": 45.2,
+              "mediana_total": 50880,
+              "mediana_prof": 58260,
+              "mediana_otros": 40310
+            },
+            "02-09": {
+              "total": 22979,
+              "profesionales": 9085,
+              "otros": 13894,
+              "tasa_sobrecual": 60.5,
+              "mediana_total": 44000,
+              "mediana_prof": 54780,
+              "mediana_otros": 37330
+            },
+            "10+": {
+              "total": 41649,
+              "profesionales": 26333,
+              "otros": 15316,
+              "tasa_sobrecual": 36.8,
+              "mediana_total": 53810,
+              "mediana_prof": 59080,
+              "mediana_otros": 42890
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 56846,
+              "profesionales": 36865,
+              "otros": 19981,
+              "tasa_sobrecual": 35.1,
+              "mediana_total": 54400,
+              "mediana_prof": 60410,
+              "mediana_otros": 41030
+            },
+            "02-09": {
+              "total": 18616,
+              "profesionales": 10190,
+              "otros": 8426,
+              "tasa_sobrecual": 45.3,
+              "mediana_total": 49060,
+              "mediana_prof": 57580,
+              "mediana_otros": 39080
+            },
+            "10+": {
+              "total": 38230,
+              "profesionales": 26675,
+              "otros": 11555,
+              "tasa_sobrecual": 30.2,
+              "mediana_total": 56770,
+              "mediana_prof": 61500,
+              "mediana_otros": 42530
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 121474,
+              "profesionales": 72283,
+              "otros": 49191,
+              "tasa_sobrecual": 40.5,
+              "mediana_total": 52550,
+              "mediana_prof": 59320,
+              "mediana_otros": 40600
+            },
+            "02-09": {
+              "total": 41595,
+              "profesionales": 19275,
+              "otros": 22320,
+              "tasa_sobrecual": 53.7,
+              "mediana_total": 46350,
+              "mediana_prof": 56390,
+              "mediana_otros": 38220
+            },
+            "10+": {
+              "total": 79879,
+              "profesionales": 53008,
+              "otros": 26871,
+              "tasa_sobrecual": 33.6,
+              "mediana_total": 55160,
+              "mediana_prof": 60210,
+              "mediana_otros": 42760
+            }
+          }
+        }
+      }
+    },
+    {
+      "anio": 2025,
+      "por_sexo": {
+        "0": {
+          "abc": {
+            "total": 991798,
+            "profesionales": 855092,
+            "otros": 136706,
+            "tasa_sobrecual": 13.8,
+            "mediana_total": 63670,
+            "mediana_prof": 65250,
+            "mediana_otros": 49340
+          },
+          "eee": {
+            "total": {
+              "total": 125154,
+              "profesionales": 69948,
+              "otros": 55206,
+              "tasa_sobrecual": 44.1,
+              "mediana_total": 54680,
+              "mediana_prof": 64290,
+              "mediana_otros": 42550
+            },
+            "02-09": {
+              "total": 49430,
+              "profesionales": 20614,
+              "otros": 28816,
+              "tasa_sobrecual": 58.3,
+              "mediana_total": 47670,
+              "mediana_prof": 62500,
+              "mediana_otros": 40050
+            },
+            "10+": {
+              "total": 75724,
+              "profesionales": 49334,
+              "otros": 26390,
+              "tasa_sobrecual": 34.9,
+              "mediana_total": 58460,
+              "mediana_prof": 64920,
+              "mediana_otros": 45280
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 108183,
+              "profesionales": 70077,
+              "otros": 38106,
+              "tasa_sobrecual": 35.2,
+              "mediana_total": 59620,
+              "mediana_prof": 67920,
+              "mediana_otros": 45300
+            },
+            "02-09": {
+              "total": 34895,
+              "profesionales": 19817,
+              "otros": 15078,
+              "tasa_sobrecual": 43.2,
+              "mediana_total": 53910,
+              "mediana_prof": 64360,
+              "mediana_otros": 43250
+            },
+            "10+": {
+              "total": 73288,
+              "profesionales": 50260,
+              "otros": 23028,
+              "tasa_sobrecual": 31.4,
+              "mediana_total": 61830,
+              "mediana_prof": 69470,
+              "mediana_otros": 46600
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 233337,
+              "profesionales": 140025,
+              "otros": 93312,
+              "tasa_sobrecual": 40,
+              "mediana_total": 57010,
+              "mediana_prof": 66150,
+              "mediana_otros": 43840
+            },
+            "02-09": {
+              "total": 84325,
+              "profesionales": 40431,
+              "otros": 43894,
+              "tasa_sobrecual": 52.1,
+              "mediana_total": 50170,
+              "mediana_prof": 63490,
+              "mediana_otros": 41180
+            },
+            "10+": {
+              "total": 149012,
+              "profesionales": 99594,
+              "otros": 49418,
+              "tasa_sobrecual": 33.2,
+              "mediana_total": 60050,
+              "mediana_prof": 67130,
+              "mediana_otros": 45890
+            }
+          }
+        },
+        "1": {
+          "abc": {
+            "total": 409340,
+            "profesionales": 355349,
+            "otros": 53991,
+            "tasa_sobrecual": 13.2,
+            "mediana_total": 71160,
+            "mediana_prof": 73930,
+            "mediana_otros": 50680
+          },
+          "eee": {
+            "total": {
+              "total": 54686,
+              "profesionales": 32588,
+              "otros": 22098,
+              "tasa_sobrecual": 40.4,
+              "mediana_total": 58350,
+              "mediana_prof": 70000,
+              "mediana_otros": 43980
+            },
+            "02-09": {
+              "total": 23126,
+              "profesionales": 11100,
+              "otros": 12026,
+              "tasa_sobrecual": 52,
+              "mediana_total": 50790,
+              "mediana_prof": 67690,
+              "mediana_otros": 41680
+            },
+            "10+": {
+              "total": 31560,
+              "profesionales": 21488,
+              "otros": 10072,
+              "tasa_sobrecual": 31.9,
+              "mediana_total": 62620,
+              "mediana_prof": 71120,
+              "mediana_otros": 47050
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 49932,
+              "profesionales": 32344,
+              "otros": 17588,
+              "tasa_sobrecual": 35.2,
+              "mediana_total": 63750,
+              "mediana_prof": 75770,
+              "mediana_otros": 48080
+            },
+            "02-09": {
+              "total": 16951,
+              "profesionales": 9959,
+              "otros": 6992,
+              "tasa_sobrecual": 41.2,
+              "mediana_total": 57220,
+              "mediana_prof": 69800,
+              "mediana_otros": 46210
+            },
+            "10+": {
+              "total": 32981,
+              "profesionales": 22385,
+              "otros": 10596,
+              "tasa_sobrecual": 32.1,
+              "mediana_total": 67230,
+              "mediana_prof": 79070,
+              "mediana_otros": 49450
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 104618,
+              "profesionales": 64932,
+              "otros": 39686,
+              "tasa_sobrecual": 37.9,
+              "mediana_total": 60830,
+              "mediana_prof": 72680,
+              "mediana_otros": 45950
+            },
+            "02-09": {
+              "total": 40077,
+              "profesionales": 21059,
+              "otros": 19018,
+              "tasa_sobrecual": 47.5,
+              "mediana_total": 53530,
+              "mediana_prof": 68720,
+              "mediana_otros": 43440
+            },
+            "10+": {
+              "total": 64541,
+              "profesionales": 43873,
+              "otros": 20668,
+              "tasa_sobrecual": 32,
+              "mediana_total": 64920,
+              "mediana_prof": 75000,
+              "mediana_otros": 48410
+            }
+          }
+        },
+        "2": {
+          "abc": {
+            "total": 582458,
+            "profesionales": 499743,
+            "otros": 82715,
+            "tasa_sobrecual": 14.2,
+            "mediana_total": 60400,
+            "mediana_prof": 61530,
+            "mediana_otros": 48300
+          },
+          "eee": {
+            "total": {
+              "total": 70468,
+              "profesionales": 37360,
+              "otros": 33108,
+              "tasa_sobrecual": 47,
+              "mediana_total": 52440,
+              "mediana_prof": 60750,
+              "mediana_otros": 41610
+            },
+            "02-09": {
+              "total": 26304,
+              "profesionales": 9514,
+              "otros": 16790,
+              "tasa_sobrecual": 63.8,
+              "mediana_total": 44330,
+              "mediana_prof": 57470,
+              "mediana_otros": 38660
+            },
+            "10+": {
+              "total": 44164,
+              "profesionales": 27846,
+              "otros": 16318,
+              "tasa_sobrecual": 36.9,
+              "mediana_total": 55970,
+              "mediana_prof": 61530,
+              "mediana_otros": 44440
+            }
+          },
+          "ddd": {
+            "total": {
+              "total": 58251,
+              "profesionales": 37733,
+              "otros": 20518,
+              "tasa_sobrecual": 35.2,
+              "mediana_total": 56770,
+              "mediana_prof": 63050,
+              "mediana_otros": 42780
+            },
+            "02-09": {
+              "total": 17944,
+              "profesionales": 9858,
+              "otros": 8086,
+              "tasa_sobrecual": 45.1,
+              "mediana_total": 51090,
+              "mediana_prof": 60000,
+              "mediana_otros": 40600
+            },
+            "10+": {
+              "total": 40307,
+              "profesionales": 27875,
+              "otros": 12432,
+              "tasa_sobrecual": 30.8,
+              "mediana_total": 58890,
+              "mediana_prof": 64190,
+              "mediana_otros": 44360
+            }
+          },
+          "zzz": {
+            "total": {
+              "total": 128719,
+              "profesionales": 75093,
+              "otros": 53626,
+              "tasa_sobrecual": 41.7,
+              "mediana_total": 54340,
+              "mediana_prof": 61890,
+              "mediana_otros": 42050
+            },
+            "02-09": {
+              "total": 44248,
+              "profesionales": 19372,
+              "otros": 24876,
+              "tasa_sobrecual": 56.2,
+              "mediana_total": 47330,
+              "mediana_prof": 58780,
+              "mediana_otros": 39420
+            },
+            "10+": {
+              "total": 84471,
+              "profesionales": 55721,
+              "otros": 28750,
+              "tasa_sobrecual": 34,
+              "mediana_total": 57350,
+              "mediana_prof": 62630,
+              "mediana_otros": 44420
+            }
+          }
+        }
+      }
+    }
+  ],
+  "sectores_ultimo": [
+    {
+      "codigo": "GI",
+      "etiqueta": "Comercio, transporte y hostelería",
+      "original": "45-56 Trade, tourism and related industries",
+      "por_origen": {
+        "abc": {
+          "total": 89973,
+          "profesionales": 47857,
+          "otros": 42116,
+          "tasa_sobrecual": 46.8,
+          "mediana_total": 61410,
+          "mediana_prof": 74000,
+          "mediana_otros": 45020
+        },
+        "eee": {
+          "total": 25703,
+          "profesionales": 6492,
+          "otros": 19211,
+          "tasa_sobrecual": 74.7,
+          "mediana_total": 44000,
+          "mediana_prof": 58150,
+          "mediana_otros": 40800
+        },
+        "ddd": {
+          "total": 18531,
+          "profesionales": 6634,
+          "otros": 11897,
+          "tasa_sobrecual": 64.2,
+          "mediana_total": 48450,
+          "mediana_prof": 64170,
+          "mediana_otros": 43810
+        },
+        "zzz": {
+          "total": 44234,
+          "profesionales": 13126,
+          "otros": 31108,
+          "tasa_sobrecual": 70.3,
+          "mediana_total": 45790,
+          "mediana_prof": 60760,
+          "mediana_otros": 42180
+        }
+      }
+    },
+    {
+      "codigo": "QQ",
+      "etiqueta": "Salud y trabajo social",
+      "original": "86-88 Human health and social work activities",
+      "por_origen": {
+        "abc": {
+          "total": 266153,
+          "profesionales": 231391,
+          "otros": 34762,
+          "tasa_sobrecual": 13.1,
+          "mediana_total": 58380,
+          "mediana_prof": 59230,
+          "mediana_otros": 47740
+        },
+        "eee": {
+          "total": 34165,
+          "profesionales": 18427,
+          "otros": 15738,
+          "tasa_sobrecual": 46.1,
+          "mediana_total": 53830,
+          "mediana_prof": 60220,
+          "mediana_otros": 44670
+        },
+        "ddd": {
+          "total": 20830,
+          "profesionales": 15384,
+          "otros": 5446,
+          "tasa_sobrecual": 26.1,
+          "mediana_total": 58780,
+          "mediana_prof": 62370,
+          "mediana_otros": 44280
+        },
+        "zzz": {
+          "total": 54995,
+          "profesionales": 33811,
+          "otros": 21184,
+          "tasa_sobrecual": 38.5,
+          "mediana_total": 55780,
+          "mediana_prof": 61130,
+          "mediana_otros": 44520
+        }
+      }
+    },
+    {
+      "codigo": "BF",
+      "etiqueta": "Industria, energía y construcción",
+      "original": "05-43 Manufacturing, energy, construction and related industries",
+      "por_origen": {
+        "abc": {
+          "total": 98977,
+          "profesionales": 84026,
+          "otros": 14951,
+          "tasa_sobrecual": 15.1,
+          "mediana_total": 82830,
+          "mediana_prof": 87500,
+          "mediana_otros": 56330
+        },
+        "eee": {
+          "total": 17178,
+          "profesionales": 10090,
+          "otros": 7088,
+          "tasa_sobrecual": 41.3,
+          "mediana_total": 64280,
+          "mediana_prof": 78750,
+          "mediana_otros": 44900
+        },
+        "ddd": {
+          "total": 21581,
+          "profesionales": 10930,
+          "otros": 10651,
+          "tasa_sobrecual": 49.4,
+          "mediana_total": 60000,
+          "mediana_prof": 82700,
+          "mediana_otros": 48710
+        },
+        "zzz": {
+          "total": 38759,
+          "profesionales": 21020,
+          "otros": 17739,
+          "tasa_sobrecual": 45.8,
+          "mediana_total": 61830,
+          "mediana_prof": 80430,
+          "mediana_otros": 47290
+        }
+      }
+    },
+    {
+      "codigo": "ZZ",
+      "etiqueta": "Otros sectores",
+      "original": "Other industries",
+      "por_origen": {
+        "abc": {
+          "total": 269171,
+          "profesionales": 238952,
+          "otros": 30219,
+          "tasa_sobrecual": 11.2,
+          "mediana_total": 71670,
+          "mediana_prof": 74220,
+          "mediana_otros": 50550
+        },
+        "eee": {
+          "total": 31345,
+          "profesionales": 20981,
+          "otros": 10364,
+          "tasa_sobrecual": 33.1,
+          "mediana_total": 62880,
+          "mediana_prof": 72080,
+          "mediana_otros": 41250
+        },
+        "ddd": {
+          "total": 31488,
+          "profesionales": 22725,
+          "otros": 8763,
+          "tasa_sobrecual": 27.8,
+          "mediana_total": 66550,
+          "mediana_prof": 74500,
+          "mediana_otros": 43330
+        },
+        "zzz": {
+          "total": 62833,
+          "profesionales": 43706,
+          "otros": 19127,
+          "tasa_sobrecual": 30.4,
+          "mediana_total": 64830,
+          "mediana_prof": 73200,
+          "mediana_otros": 42130
+        }
+      }
+    },
+    {
+      "codigo": "PP",
+      "etiqueta": "Educación",
+      "original": "85 Education",
+      "por_origen": {
+        "abc": {
+          "total": 154844,
+          "profesionales": 146312,
+          "otros": 8532,
+          "tasa_sobrecual": 5.5,
+          "mediana_total": 60180,
+          "mediana_prof": 60530,
+          "mediana_otros": 48710
+        },
+        "eee": {
+          "total": 11326,
+          "profesionales": 9213,
+          "otros": 2113,
+          "tasa_sobrecual": 18.7,
+          "mediana_total": 54720,
+          "mediana_prof": 56850,
+          "mediana_otros": 41940
+        },
+        "ddd": {
+          "total": 11513,
+          "profesionales": 10533,
+          "otros": 980,
+          "tasa_sobrecual": 8.5,
+          "mediana_total": 60250,
+          "mediana_prof": 61310,
+          "mediana_otros": 44170
+        },
+        "zzz": {
+          "total": 22839,
+          "profesionales": 19746,
+          "otros": 3093,
+          "tasa_sobrecual": 13.5,
+          "mediana_total": 57430,
+          "mediana_prof": 59220,
+          "mediana_otros": 42660
+        }
+      }
+    },
+    {
+      "codigo": "OO",
+      "etiqueta": "Administración pública",
+      "original": "84 Public administration",
+      "por_origen": {
+        "abc": {
+          "total": 112680,
+          "profesionales": 106554,
+          "otros": 6126,
+          "tasa_sobrecual": 5.4,
+          "mediana_total": 66210,
+          "mediana_prof": 66810,
+          "mediana_otros": 54590
+        },
+        "eee": {
+          "total": 5437,
+          "profesionales": 4745,
+          "otros": 692,
+          "tasa_sobrecual": 12.7,
+          "mediana_total": 58520,
+          "mediana_prof": 60380,
+          "mediana_otros": 44940
+        },
+        "ddd": {
+          "total": 4240,
+          "profesionales": 3871,
+          "otros": 369,
+          "tasa_sobrecual": 8.7,
+          "mediana_total": 62690,
+          "mediana_prof": 63920,
+          "mediana_otros": 47600
+        },
+        "zzz": {
+          "total": 9677,
+          "profesionales": 8616,
+          "otros": 1061,
+          "tasa_sobrecual": 11,
+          "mediana_total": 60550,
+          "mediana_prof": 61860,
+          "mediana_otros": 45920
+        }
+      }
+    }
+  ]
+}
